@@ -6,7 +6,7 @@
   "subtitle": "20 Generations Across Castile, Popayán, Cali, Turin, Cheshire, Lübeck, Curaçao, Syria, Pennsylvania, Ohio, Minnesota & Arizona (c. 1344-2026)",
   "probandId": "p_001",
   "projectionMode": "public-strict",
-  "generatedAt": "2026-12-28T22:22:38.537Z",
+  "generatedAt": "2026-12-28T22:47:39.305Z",
   "people": [
     {
       "id": "p_001",
@@ -274,12 +274,9 @@
       "id": "p_014",
       "generation": 3,
       "ahnentafel": 6,
-      "displayName": "Gustavo Eduardo 'Gino' Grampp II",
-      "givenName": "Gustavo Eduardo Grampp",
-      "surname": "II",
-      "nameVariants": [
-        "Grandpa Gino Grampp"
-      ],
+      "displayName": "Gustavo Eduardo Grampp",
+      "givenName": "Gustavo Eduardo",
+      "surname": "Grampp",
       "sex": "M",
       "branch": "Grampp-Mosquera",
       "isLiving": false,
@@ -309,7 +306,6 @@
       "epistemic": "strongly_supported",
       "researchStatus": "partial",
       "confidence": "medium",
-      "summary": "Born January 16, 1939 in Cali, Colombia to Gustavo Ernesto Grampp and Blanca Ayala Lalinde, 'Grandpa Gino' studied at Bachillerato San Luis Gonzaga in Cali, Munro College ('the King of England's Monroe School') in Jamaica, and Geneseo High School in Illinois (hosted by Dr. Washington and Lois Schmelzel). At Iowa State University (BS in Industrial Administration) he met Joan Urban Loeb; they wed at La Catedral de San Pedro Apóstol in Cali on April 28, 1962. After working at his father's John Deere dealership Agrocol, SA in Cali, he moved his young family to Geneseo, IL in 1965 (John Deere; earning an MBA in Marketing & Management from the University of Iowa), Fairhope, AL in 1972 (OPICO), and Waukesha, WI in 1975 (Allis-Chalmers / Deutz-Allis). Famous for thoughtful 'regalitos' and colorful cowboy histories - whose audio interviews Jordan transcribed in January 2025 - he passed away on December 21, 2024 at age 85 and was laid to rest at Ascension Cemetery in Lake Forest, CA.",
       "warmWith": "Wave 2 verified Walter Charles ('Wal') Eder's Columbia College Class of 1923 (Zeta Psi, basketball, Senior Committee), Carlos Eder's Jul 15, 1872 Palmira birth, Caldas-Lalinde double sibling marriage, Deportivo Cali 1912 founders, and Florida Historical Quarterly (1963) on Gen. Miller Hallowes. 9 Gino oral items remain flagged for Grandma Joan's firsthand check. Check with Grandma Joan on: (1) Grace Lines voyage, Don Julio's surname & Walter Eder's June 1923 honors / post-1962 death year; (2) Papi Gus's c. 1933 arrival, naturalization & German bonds holder; (3) early-1960s Popayan museum visit, Cipriano Cei portrait backing & Blanca's legal surname order.",
       "sourceIds": [
         "src_014",
@@ -338,16 +334,6 @@
           "status": "resolved",
           "sourceIds": [
             "src_034"
-          ]
-        },
-        {
-          "id": "contra_02",
-          "title": "The Last Marshal Left Town: Don Julio's Shifting Name, El Guabito Spelling & 'Last Town Marshal' Before Policia Nacional",
-          "claim": "Gino named El Guavito's majordomo 'Don Mario' (2005 email) then 'Don Julio Mario' and 'Don Mario Julio' (edited draft), claiming he had killed 24 men in fair pistol duels and had been Colombia's last 'town Marshal' before the central government abolished town Marshals and created the Policia Nacional.",
-          "resolution": "Real Guabito majordomo confirmed by Abuela Joannie (1962); police history & gunfighter tallies dramatized for SASS readers: Joan Urban Loeb Grampp confirmed on Jan 26, 2026: 'This story is true. Gino exaggerates a little, but what's new? I met Don Julio at Guavito in 1962... The small town where the incident occurred was in a remote area.' Historically, Colombia's Policia Nacional was founded decades earlier by Decree 1000 of Nov 5, 1891, though autonomous departmental and municipal police forces persisted until La Violencia, when Decree 1814 (July 10, 1953) and Law 193 (1959/1960) fully nationalized them. Colombia had rural inspectores de policia and comisarios rather than U.S.-style 'Town Marshals' (adapted for SHOOT Magazine / SASS readers). Official Colombian registries spell the La Paila/Zarzal ranch 'Hacienda El Guabito' (not 'El Guavito'), and the 2005 email typo '.765 mm' Walther PP was corrected to '7.65 mm' in the edited draft.",
-          "status": "resolved",
-          "sourceIds": [
-            "src_041"
           ]
         },
         {
@@ -451,7 +437,7 @@
       "epistemic": "candidate",
       "researchStatus": "open",
       "confidence": "unverified",
-      "summary": "Younger sister of Grandpa Gino Grampp II, born August 21, 1942 in Cali, Colombia, where she practiced as an industrial psychologist and business consultant and painted the red-and-orange sunset canvas prioritized by Jordan in the 2021 family heirloom inventory.",
+      "summary": "Younger sister of Gustavo Eduardo Grampp, born August 21, 1942 in Cali, Colombia, where she practiced as an industrial psychologist and business consultant and painted the red-and-orange sunset canvas prioritized by Jordan in the 2021 family heirloom inventory.",
       "notableHighlight": "Maternal Great-Aunt"
     },
     {
@@ -620,7 +606,7 @@
       "epistemic": "verified",
       "researchStatus": "complete",
       "confidence": "high",
-      "summary": "Born July 25, 1909 in Perugia, Italy to Eduardo Grampp and Emma Cerruti Davies, 'Papi Gus' lost his father at age 9 (1918) and his mother in 1932. Fluent in Italian, Spanish, English, and French, he was invited to Colombia after World War I through his aunt Italia Cerruti Davies Eder and cousin Mary Eder - starting out as a working cowboy and manager on the Eder family's vast Cauca Valley cattle estates (Hacienda García, ~1933). On November 16, 1936 he married Blanca Ayala Lalinde in Cali, rose to senior executive at A. Aristizábal Import & Export (coffee, platinum, quinine), and founded the Cali John Deere agricultural dealership Agrocol S.A. Timeline check: born July 25, 1909, he arrived in Colombia c. 1933 at age 23-24 (correcting the 2015 oral slip of age 33, which fell six years after his Nov 16, 1936 Cali wedding). Upgraded to Court-Primary verified via two declassified 1976 U.S. Department of State diplomatic cables from the American Consulate in Cali (1976CALI00262 of July 12, 1976, EXH-PRI-0130, and 1976CALI00311 of August 3, 1976, EXH-PRI-0131, NARA RG 59) explicitly naming 'GUSTAVO GRAMPP C.' (Gustavo Ernesto Grampp Cerruti) as Manager of AGROCOL, S.A. (Carrera 8 No. 27-43, Cali, established 1961, 111 employees, 115M COP annual sales, rated 'EXCELLENT'). The consular cables also document AGROCOL's direct trade relationships with John Deere Intercontinental Ltd. (Moline, IL) and Oppenheimer Intercontinental Corp. (OPICO, Mobile, AL), illuminating the exact agricultural-machinery network connecting his Cali firm to his son Gustavo Eduardo 'Gino' Grampp II's U.S. career in Moline/Geneseo, Mobile/Fairhope, and Wisconsin.",
+      "summary": "Born July 25, 1909 in Perugia, Italy to Eduardo Grampp and Emma Cerruti Davies, 'Papi Gus' lost his father at age 9 (1918) and his mother in 1932. Fluent in Italian, Spanish, English, and French, he was invited to Colombia after World War I through his aunt Italia Cerruti Davies Eder and cousin Mary Eder - starting out as a working cowboy and manager on the Eder family's vast Cauca Valley cattle estates (Hacienda García, ~1933). On November 16, 1936 he married Blanca Ayala Lalinde in Cali, rose to senior executive at A. Aristizábal Import & Export (coffee, platinum, quinine), and founded the Cali John Deere agricultural dealership Agrocol S.A. Timeline check: born July 25, 1909, he arrived in Colombia c. 1933 at age 23-24 (correcting the 2015 oral slip of age 33, which fell six years after his Nov 16, 1936 Cali wedding). Upgraded to Court-Primary verified via two declassified 1976 U.S. Department of State diplomatic cables from the American Consulate in Cali (1976CALI00262 of July 12, 1976, EXH-PRI-0130, and 1976CALI00311 of August 3, 1976, EXH-PRI-0131, NARA RG 59) explicitly naming 'GUSTAVO GRAMPP C.' (Gustavo Ernesto Grampp Cerruti) as Manager of AGROCOL, S.A. (Carrera 8 No. 27-43, Cali, established 1961, 111 employees, 115M COP annual sales, rated 'EXCELLENT'). The consular cables also document AGROCOL's direct trade relationships with John Deere Intercontinental Ltd. (Moline, IL) and Oppenheimer Intercontinental Corp. (OPICO, Mobile, AL), illuminating the exact agricultural-machinery network connecting his Cali firm to his son Gustavo Eduardo Grampp's U.S. career in Moline/Geneseo, Mobile/Fairhope, and Wisconsin.",
       "sourceIds": [
         "src_014",
         "src_026",
@@ -805,7 +791,6 @@
       "epistemic": "verified",
       "researchStatus": "complete",
       "confidence": "high",
-      "summary": "Born July 11, 1915 into the ten-child household of John and Katherine Urban in Fort Atkinson, Wisconsin, Rosemary Frances Urban married Frederic W. Loeb, raised eight accomplished children (including Joan Urban Loeb Grampp, three PhDs/MDs, and Scottsdale physician Dr. Jim Loeb), and inspired Grandpa Gino's famous year-2000 written family history letters (' Davies history to Rosemary'). She passed away May 12, 2006 at age 90. Primary 1930 U.S. Federal Census (Fort Atkinson, ED 28-7, Sheet 4A, Line 16) reveals that Rosemary ('Rose Mary', age 14) and four of her siblings (John N., Mathew J., Lillian H., and Frances C.) were all born in Illinois between c. 1911 and c. 1919 before the Urban family returned to Fort Atkinson, Wisconsin by 1921. Primary-verified on the 1950 U.S. Federal Census for Guthrie Center, Guthrie County, Iowa (ED 39-29, Sheet 18, EXH-PRI-0206) as 'Loeb, Rosemary U.', wife of Frederic W. Loeb, age 34, born Illinois, keeping house (corroborating her July 1915 Illinois birthplace alongside her 1930 Fort Atkinson, WI census EXH-PRI-0506).",
       "sourceIds": [
         "src_016",
         "src_027",
@@ -826,8 +811,8 @@
       "generation": 5,
       "ahnentafel": 16,
       "displayName": "Victor Fouche / Fourcher Sr.",
-      "givenName": "Victor Fouche / Fourcher",
-      "surname": "Sr.",
+      "givenName": "Victor Fouche /",
+      "surname": "Fourcher",
       "nameVariants": [
         "Victor Fourcher"
       ],
@@ -1089,7 +1074,7 @@
       "epistemic": "strongly_supported",
       "researchStatus": "partial",
       "confidence": "medium",
-      "summary": "Daughter of Fernando Ayala and María de la Paz Herrera, Rafaela Ayala Herrera lived until July 22, 1970 in Cali - within her grandson Grandpa Gino's adulthood and her great-granddaughter Adriana's early childhood. Her sister Lila Irma Ayala Herrera gifted her the antique barometer clock that Jordan selected in the 2021 family bequest list.",
+      "summary": "Daughter of Fernando Ayala and María de la Paz Herrera, Rafaela Ayala Herrera lived until July 22, 1970 in Cali - within her grandson Gino Grampp's adulthood and her great-granddaughter Adriana's early childhood. Her sister Lila Irma Ayala Herrera gifted her the antique barometer clock that Jordan selected in the 2021 family bequest list.",
       "sourceIds": [
         "src_011"
       ],
@@ -1229,8 +1214,8 @@
       "generation": 6,
       "ahnentafel": 33,
       "displayName": "Susan Fourche / Fouche (later Lynnes)",
-      "givenName": "Susan Fourche / Fouche (later",
-      "surname": "Lynnes)",
+      "givenName": "Susan Fourche /",
+      "surname": "Fouche",
       "nameVariants": [
         "Susan Fourche"
       ],
@@ -1656,7 +1641,7 @@
       "generation": 7,
       "ahnentafel": 102,
       "displayName": "Thomas Henry ('Tomás') Davies",
-      "givenName": "Thomas Henry ( )",
+      "givenName": "Thomas Henry",
       "surname": "Davies",
       "nameVariants": [
         "Thomas Davies"
@@ -2035,8 +2020,8 @@
       "generation": 8,
       "ahnentafel": 207,
       "displayName": "María Rodríguez (Elorza / Lorza)",
-      "givenName": "María Rodríguez (Elorza /",
-      "surname": "Lorza)",
+      "givenName": "María",
+      "surname": "Rodríguez",
       "nameVariants": [
         "María Rodríguez Elorza"
       ],
@@ -2695,8 +2680,8 @@
       "generation": 11,
       "ahnentafel": 1648,
       "displayName": "Cristóbal de Mosquera y Figueroa y Silva IV",
-      "givenName": "Cristóbal de Mosquera y Figueroa y Silva",
-      "surname": "IV",
+      "givenName": "Cristóbal de Mosquera y Figueroa y",
+      "surname": "Silva",
       "nameVariants": [
         "Cristóbal de Mosquera IV"
       ],
@@ -2790,8 +2775,8 @@
       "generation": 12,
       "ahnentafel": 3296,
       "displayName": "Cristóbal de Mosquera y Figueroa del Campo III",
-      "givenName": "Cristóbal de Mosquera y Figueroa del Campo",
-      "surname": "III",
+      "givenName": "Cristóbal de Mosquera y Figueroa del",
+      "surname": "Campo",
       "nameVariants": [
         "Cristóbal de Mosquera III"
       ],
@@ -2887,8 +2872,8 @@
       "generation": 13,
       "ahnentafel": 6592,
       "displayName": "Capitán Cristóbal de Mosquera y Figueroa Rengifo II",
-      "givenName": "Capitán Cristóbal de Mosquera y Figueroa Rengifo",
-      "surname": "II",
+      "givenName": "Capitán Cristóbal de Mosquera y Figueroa",
+      "surname": "Rengifo",
       "nameVariants": [
         "Capt. Cristóbal Mosquera II"
       ],
@@ -3223,8 +3208,8 @@
       "generation": 16,
       "ahnentafel": 52736,
       "displayName": "Juan Diosdado Figueroa ('Juan de la Parra')",
-      "givenName": "Juan Diosdado Figueroa (",
-      "surname": ")",
+      "givenName": "Juan Diosdado",
+      "surname": "Figueroa",
       "nameVariants": [
         "Juan Diosdado Figueroa"
       ],
@@ -3415,8 +3400,8 @@
       "generation": 17,
       "ahnentafel": 105497,
       "displayName": "Isabel de Mosquera y Enríquez (Isabel de Moscoso)",
-      "givenName": "Isabel de Mosquera y Enríquez (Isabel de",
-      "surname": "Moscoso)",
+      "givenName": "Isabel de Mosquera y",
+      "surname": "Enríquez",
       "nameVariants": [
         "Isabel de Mosquera"
       ],
@@ -3538,7 +3523,7 @@
       "epistemic": "strongly_supported",
       "researchStatus": "partial",
       "confidence": "medium",
-      "summary": "Brother (recorded in Castilian chronicles as twin) of Lorenzo II Suárez de Figueroa, 1st Count of Feria. Served at the Castilian court as doncel (royal page) to King John II of Castile and Ambassador to the Republic of Venice for King Henry IV, marrying Blanca de Sotomayor - with whom he stands as grandfather of Renaissance poet Garcilaso de la Vega as well as ancestor of the Popayán Mosquera-Figueroa line.",
+      "summary": "Direct bloodline ancestor on the Figueroa-Mosquera-Grampp line, and younger son (recorded in Castilian chronicles as twin) of Gómez I Suárez de Figueroa and Elvira Lasso de Mendoza alongside elder brother Lorenzo II (1st Count of Feria) and sisters Sor Isabel and Sor Leonor of Santa Clara of Zafra. Served at the Castilian court as doncel (royal page) to King John II of Castile and Ambassador to the Republic of Venice for King Henry IV, marrying Blanca de Sotomayor, with whom he stands as grandfather of Renaissance poet Garcilaso de la Vega as well as direct ancestor of the Badajoz and Popayán Mosquera-Figueroa line.",
       "sourceIds": [
         "src_001"
       ],
@@ -3695,7 +3680,7 @@
       "epistemic": "strongly_supported",
       "researchStatus": "partial",
       "confidence": "medium",
-      "summary": "Daughter of High Admiral of Castile Diego Hurtado de Mendoza and Leonor de la Vega, and full sister of Renaissance poet Íñigo López de Mendoza, 1st Marquis of Santillana. Widowed in 1429, she governed the Lordship of Feria and Zafra for thirty years, leaving her surviving August 25, 1459 testament that anchors the entire Figueroa-Mosquera descent.",
+      "summary": "Daughter of High Admiral of Castile Diego Hurtado de Mendoza and Leonor Lasso de la Vega, and full sister of Renaissance poet Íñigo López de Mendoza, 1st Marquis of Santillana. With her husband Gómez I Suárez de Figueroa, she endowed the Monastery of Santa María del Valle (Convent of Santa Clara) in Zafra in 1428 as the family pantheon and to support the religious vocations of their daughters Sor Isabel and Sor Leonor de Figueroa (Spanish Leonor is sometimes mistranslated as 'Leonard' in English summaries). Widowed in 1429, she governed the Lordship of Feria and Zafra for thirty years until her August 25, 1459 testament. Direct line note: of her children, son Pedro Suárez de Figueroa y Lasso de la Vega (Lord of El Cañaveral) is our direct bloodline ancestor leading down to the Popayán Mosquera and Cali Grampp line, whereas eldest son Lorenzo II (1st Count of Feria) and daughters Isabel and Leonor are collateral great-uncles and great-aunts.",
       "sourceIds": [
         "src_001",
         "src_019"
@@ -3712,7 +3697,7 @@
       "id": "p_092",
       "generation": 3,
       "displayName": "Lillian 'Betty' B. (Gorringe) Fourcher",
-      "givenName": "Lillian B. (Gorringe)",
+      "givenName": "Lillian B.",
       "surname": "Fourcher",
       "nameVariants": [
         "Betty Fourcher"
@@ -3758,8 +3743,8 @@
       "id": "p_093",
       "generation": 3,
       "displayName": "Harry E. Fourcher Jr., CPA",
-      "givenName": "Harry E. Fourcher Jr.,",
-      "surname": "CPA",
+      "givenName": "Harry E.",
+      "surname": "Fourcher",
       "nameVariants": [
         "Harry E. Fourcher Jr."
       ],
@@ -3950,7 +3935,6 @@
       "epistemic": "verified",
       "researchStatus": "complete",
       "confidence": "high",
-      "summary": "Sister of Abuela Joannie (Joan Urban Loeb Grampp) who partnered with cousin Hamilton M. Loeb and German historian Helmut Schmahl to publish the 156-page November 1997 monograph 'From Rhein-Hessen to Chicago: Loeb footprints in time, 1765–1997' - preserving eight generations of Loeb history from Bechtheim wine merchants to Chicago, Iowa, and Wisconsin. Primary-verified on the 1950 U.S. Federal Census for Guthrie Center, Guthrie County, Iowa (ED 39-29, Sheet 18, Line 9, EXH-PRI-0206) as 'Loeb, Francis A.', daughter of Frederic W. Loeb and Rosemary Urban Loeb, age 6 (born c. 1943-1944 in Illinois), enumerated on Sample Line 9 confirming the family lived in the same Guthrie Center home one year earlier. Later resided in Brookfield, WI and documented the Loeb-Mannheimer lineage with German archives and Leo Baeck Institute researchers.",
       "sourceIds": [
         "src_029",
         "src_152"
@@ -4110,7 +4094,7 @@
       "id": "p_102",
       "generation": 4,
       "displayName": "Dr. Washington G. Schmelzel, DDS & Lois B. Schmelzel",
-      "givenName": "Dr. Washington G. Schmelzel, DDS & Lois B.",
+      "givenName": "Dr. Washington G.",
       "surname": "Schmelzel",
       "nameVariants": [
         "Dr. W. & Lois Schmelzel"
@@ -4138,16 +4122,16 @@
       },
       "birthPlaceId": "pl_012",
       "deathPlaceId": "pl_012",
-      "occupation": "Geneseo Dentist & Civic Host Family Who Welcomed Gino Grampp II in 1956",
+      "occupation": "Geneseo Dentist & Civic Host Family Who Welcomed Gustavo Eduardo Grampp in 1956",
       "epistemic": "verified",
       "researchStatus": "complete",
       "confidence": "high",
-      "summary": "Geneseo, Illinois dentist Dr. Washington G. Schmelzel (d. May 7, 1990) and his wife Lois B. Schmelzel (July 15, 1907 – Aug 2, 1997) opened their home to young Colombian exchange student Gustavo Eduardo 'Gino' Grampp II so he could graduate from Geneseo High School before attending Iowa State - honored lifelong by Gino as his 'American parents.' Primary-verified on the 1930 U.S. Federal Census (EXH-PRI-0217, New Athens Village, St. Clair County, IL, ED 82-91, Sheet 6B, Apr 7, 1930): Washington Schmelzel (age 25, b. IL, son of George and Elizabeth Gilbert Schmelzel, Washington University School of Dental Medicine Class of 1928, practicing Doctor of Dentistry on own account) and wife Lois B. (Fiedler) Schmelzel (age 22, b. IL, public school teacher, married c. 1929 at ages 24 and 21) residing with Lois's parents, public school teacher George L. Fiedler and Winona R. Fiedler, prior to establishing their long-standing dental practice and home in Geneseo, Henry County, IL.",
+      "summary": "Geneseo, Illinois dentist Dr. Washington G. Schmelzel (d. May 7, 1990) and his wife Lois B. Schmelzel (July 15, 1907 – Aug 2, 1997) opened their home to young Colombian exchange student Gustavo Eduardo Grampp so he could graduate from Geneseo High School before attending Iowa State - honored lifelong by Gino as his 'American parents.' Primary-verified on the 1930 U.S. Federal Census (EXH-PRI-0217, New Athens Village, St. Clair County, IL, ED 82-91, Sheet 6B, Apr 7, 1930): Washington Schmelzel (age 25, b. IL, son of George and Elizabeth Gilbert Schmelzel, Washington University School of Dental Medicine Class of 1928, practicing Doctor of Dentistry on own account) and wife Lois B. (Fiedler) Schmelzel (age 22, b. IL, public school teacher, married c. 1929 at ages 24 and 21) residing with Lois's parents, public school teacher George L. Fiedler and Winona R. Fiedler, prior to establishing their long-standing dental practice and home in Geneseo, Henry County, IL.",
       "sourceIds": [
         "src_028",
         "src_233"
       ],
-      "notableHighlight": "Grandpa Gino's Host 'American Parents' in Geneseo, IL"
+      "notableHighlight": "Gino Grampp's Host 'American Parents' in Geneseo, IL"
     },
     {
       "id": "p_103",
@@ -4250,8 +4234,8 @@
       "generation": 6,
       "ahnentafel": 56,
       "displayName": "Brevet Captain William Loeb (Wilhelm Loeb)",
-      "givenName": "Brevet Captain William Loeb (Wilhelm",
-      "surname": "Loeb)",
+      "givenName": "Brevet Captain William",
+      "surname": "Loeb",
       "nameVariants": [
         "Capt. William Loeb"
       ],
@@ -4356,8 +4340,8 @@
       "generation": 7,
       "ahnentafel": 112,
       "displayName": "Jakob Loeb (born Seeligman)",
-      "givenName": "Jakob Loeb (born",
-      "surname": "Seeligman)",
+      "givenName": "Jakob",
+      "surname": "Loeb",
       "nameVariants": [
         "Jakob Loeb"
       ],
@@ -4424,8 +4408,8 @@
       "generation": 7,
       "ahnentafel": 114,
       "displayName": "Dr. Moritz (Moses) Mannheimer, M.D.",
-      "givenName": "Dr. Moritz (Moses) Mannheimer,",
-      "surname": "M.D.",
+      "givenName": "Dr. Moritz",
+      "surname": "Mannheimer",
       "nameVariants": [
         "Dr. Moritz Mannheimer"
       ],
@@ -4530,8 +4514,8 @@
       "generation": 8,
       "ahnentafel": 228,
       "displayName": "Ruben Michael (Ruben Cohen Mannheimer)",
-      "givenName": "Ruben Michael (Ruben Cohen",
-      "surname": "Mannheimer)",
+      "givenName": "Ruben",
+      "surname": "Michael",
       "nameVariants": [
         "Ruben Mannheimer"
       ],
@@ -4582,7 +4566,7 @@
       "generation": 8,
       "ahnentafel": 229,
       "displayName": "Berl ('Perl' / Baerl) Sulzbacher Mannheimer",
-      "givenName": "Berl ( / Baerl) Sulzbacher",
+      "givenName": "Berl Sulzbacher",
       "surname": "Mannheimer",
       "nameVariants": [
         "Berl Mannheimer"
@@ -4634,8 +4618,8 @@
       "generation": 8,
       "ahnentafel": 230,
       "displayName": "Loew Gabriel Lindenthal (Candidate Link)",
-      "givenName": "Loew Gabriel Lindenthal (Candidate",
-      "surname": "Link)",
+      "givenName": "Loew Gabriel",
+      "surname": "Lindenthal",
       "nameVariants": [
         "Loew Lindenthal"
       ],
@@ -4684,8 +4668,8 @@
       "generation": 8,
       "ahnentafel": 231,
       "displayName": "Fanny Lindenthal (Candidate Link)",
-      "givenName": "Fanny Lindenthal (Candidate",
-      "surname": "Link)",
+      "givenName": "Fanny",
+      "surname": "Lindenthal",
       "nameVariants": [
         "Fanny Lindenthal"
       ],
@@ -4860,8 +4844,8 @@
       "id": "p_118",
       "generation": 6,
       "displayName": "Santiago Martín Eder Kaiser ('El Fundador')",
-      "givenName": "Santiago Martín Eder Kaiser (",
-      "surname": ")",
+      "givenName": "Santiago Martín Eder",
+      "surname": "Kaiser",
       "nameVariants": [
         "Santiago M. Eder"
       ],
@@ -4917,8 +4901,8 @@
       "id": "p_119",
       "generation": 8,
       "displayName": "Francisco José de Caldas ('El Sabio Caldas')",
-      "givenName": "Francisco José de Caldas (",
-      "surname": ")",
+      "givenName": "Francisco José de",
+      "surname": "Caldas",
       "nameVariants": [
         "El Sabio Caldas"
       ],
@@ -5112,8 +5096,8 @@
       "id": "p_124",
       "generation": 11,
       "displayName": "Carlos de Gaviria y Troconis (Basque Founder)",
-      "givenName": "Carlos de Gaviria y Troconis (Basque",
-      "surname": "Founder)",
+      "givenName": "Carlos de Gaviria y",
+      "surname": "Troconis",
       "nameVariants": [
         "Carlos de Gaviria"
       ],
@@ -5166,8 +5150,8 @@
       "id": "p_126",
       "generation": 11,
       "displayName": "Martín de Uribe Echavarría (Basque Founder)",
-      "givenName": "Martín de Uribe Echavarría (Basque",
-      "surname": "Founder)",
+      "givenName": "Martín de Uribe",
+      "surname": "Echavarría",
       "nameVariants": [
         "Martín de Uribe"
       ],
@@ -5372,8 +5356,8 @@
       "id": "p_132",
       "generation": 11,
       "displayName": "Juan Vélez de Rivero (Cantabrian Founder)",
-      "givenName": "Juan Vélez de Rivero (Cantabrian",
-      "surname": "Founder)",
+      "givenName": "Juan Vélez de",
+      "surname": "Rivero",
       "nameVariants": [
         "Juan Vélez de Rivero"
       ],
@@ -6433,8 +6417,8 @@
       "generation": 20,
       "ahnentafel": 843968,
       "displayName": "Lorenzo I Suárez de Figueroa (37th Master of Santiago)",
-      "givenName": "Lorenzo I Suárez de Figueroa (37th Master of",
-      "surname": "Santiago)",
+      "givenName": "Lorenzo I Suárez de",
+      "surname": "Figueroa",
       "nameVariants": [
         "Lorenzo I de Figueroa"
       ],
@@ -6778,8 +6762,8 @@
       "id": "p_167",
       "generation": 3,
       "displayName": "Dr. Kenneth R. Fourcher, M.D.",
-      "givenName": "Dr. Kenneth R. Fourcher,",
-      "surname": "M.D.",
+      "givenName": "Dr. Kenneth R.",
+      "surname": "Fourcher",
       "nameVariants": [
         "Dr. Kenneth R. Fourcher"
       ],
@@ -6879,7 +6863,7 @@
       "epistemic": "strongly_supported",
       "researchStatus": "partial",
       "confidence": "medium",
-      "summary": "Immortalized in Grandpa Gino's 2005 story 'The Last Marshal Left Town': a cum laude Columbia University graduate and card-counting Bridge prodigy who wore a crisp hand-starched white linen suit, refused ever to own a car ('if he couldn't talk to it, he wouldn't have anything to do with it'), pioneered Shorthorn/Zebu Brahman cattle breeding, Texas Quarter Horses, and vaquero ranch schools across his 10,000-acre El Guavito estate near Zarzal, and hired Colombia's last Town Marshal Don Julio Mario as his majordomo. Archival clarification: third-generation Cauca Valley Eder leader (son of Carlos Eder Benjamin & Italia Cerruti) who managed Ingenio Manuelita in the late 1920s and owned Hacienda El Guabito (La Paila, Zarzal); the New York law firm Hardin, Hess & Eder belonged to his uncle Phanor James Eder (1880-1971). Wave 2 verification (Columbia College Today Vols. 1 & 4-8, 1954-1961; Columbia Daily Spectator 1920-1923): confirmed Columbia College Class of 1923 alumnus (Zeta Psi on West 114th St., basketball 1920/1922, Junior Prom & Senior Class Committees; NYC home on West 95th St. with grandfather James Martin Eder), returning c. 1924 to manage Ingenio Manuelita and Compania Agricola Caucana alongside cousin Harold H. Eder (alive through at least 1962). Corroborated by two Columbia University alumni publications in Columbia College Today (Vol. 1, November 1954, p. 8, EXH-PRI-0133; and Vol. 4, January 1957, p. 35, EXH-PRI-0134), both listing 'Walter C. Eder' in the Columbia College Class of 1923 (also echoed in Vols. 6-8, 1959-1961). Retained at strongly_supported pending civil vital record or NARA passenger arrival manifest scan.",
+      "summary": "Immortalized in Gino Grampp's 2005 story 'The Last Marshal Left Town': a cum laude Columbia University graduate and card-counting Bridge prodigy who wore a crisp hand-starched white linen suit, refused ever to own a car ('if he couldn't talk to it, he wouldn't have anything to do with it'), pioneered Shorthorn/Zebu Brahman cattle breeding, Texas Quarter Horses, and vaquero ranch schools across his 10,000-acre El Guavito estate near Zarzal, and hired Colombia's last Town Marshal Don Julio Mario as his majordomo. Archival clarification: third-generation Cauca Valley Eder leader (son of Carlos Eder Benjamin & Italia Cerruti) who managed Ingenio Manuelita in the late 1920s and owned Hacienda El Guabito (La Paila, Zarzal); the New York law firm Hardin, Hess & Eder belonged to his uncle Phanor James Eder (1880-1971). Wave 2 verification (Columbia College Today Vols. 1 & 4-8, 1954-1961; Columbia Daily Spectator 1920-1923): confirmed Columbia College Class of 1923 alumnus (Zeta Psi on West 114th St., basketball 1920/1922, Junior Prom & Senior Class Committees; NYC home on West 95th St. with grandfather James Martin Eder), returning c. 1924 to manage Ingenio Manuelita and Compania Agricola Caucana alongside cousin Harold H. Eder (alive through at least 1962). Corroborated by two Columbia University alumni publications in Columbia College Today (Vol. 1, November 1954, p. 8, EXH-PRI-0133; and Vol. 4, January 1957, p. 35, EXH-PRI-0134), both listing 'Walter C. Eder' in the Columbia College Class of 1923 (also echoed in Vols. 6-8, 1959-1961). Retained at strongly_supported pending civil vital record or NARA passenger arrival manifest scan.",
       "sourceIds": [
         "src_034",
         "src_041",
@@ -6952,11 +6936,11 @@
       "epistemic": "strongly_supported",
       "researchStatus": "partial",
       "confidence": "medium",
-      "summary": "Lifelong friend and 2nd cousin of Grandpa Gino (both great-grandchildren of Ernesto Cerruti & Emma Davies Mosquera); inherited Tío Walter's walled block-wide home across the street from Papi Gus's house in Cali, where he and his wife Loti hosted Jordan and family for lunch.",
+      "summary": "Lifelong friend and 2nd cousin of Gino Grampp (both great-grandchildren of Ernesto Cerruti & Emma Davies Mosquera); inherited Tío Walter's walled block-wide home across the street from Papi Gus's house in Cali, where he and his wife Loti hosted Jordan and family for lunch.",
       "sourceIds": [
         "src_034"
       ],
-      "notableHighlight": "Maternal 2nd Cousin of Grandpa Gino (Cali Host)",
+      "notableHighlight": "Maternal 2nd Cousin of Gino Grampp (Cali Host)",
       "significance": {
         "tier": 1,
         "label": "Marquee Historical Figure",
@@ -6968,8 +6952,8 @@
       "id": "p_172",
       "generation": 4,
       "displayName": "Don Julio Mario (Majordomo of El Guavito)",
-      "givenName": "Don Julio Mario (Majordomo of El",
-      "surname": "Guavito)",
+      "givenName": "Don Julio",
+      "surname": "Mario",
       "nameVariants": [
         "Don Julio Mario"
       ],
@@ -7289,8 +7273,8 @@
       "generation": 5,
       "ahnentafel": 17,
       "displayName": "Rosita A. Fourcher (Broad St., Augusta)",
-      "givenName": "Rosita A. Fourcher (Broad St.,",
-      "surname": "Augusta)",
+      "givenName": "Rosita A.",
+      "surname": "Fourcher",
       "nameVariants": [
         "Rosita A. Fourcher"
       ],
@@ -7391,8 +7375,8 @@
       "id": "p_187",
       "generation": 2,
       "displayName": "Jordan Scott Cronenweth, ASC",
-      "givenName": "Jordan Scott Cronenweth,",
-      "surname": "ASC",
+      "givenName": "Jordan Scott",
+      "surname": "Cronenweth",
       "nameVariants": [
         "Jordan Cronenweth, ASC"
       ],
@@ -7533,8 +7517,8 @@
       "id": "p_191",
       "generation": 2,
       "displayName": "Dr. Louis Arthur Fourcher, Ph.D.",
-      "givenName": "Dr. Louis Arthur Fourcher,",
-      "surname": "Ph.D.",
+      "givenName": "Dr. Louis Arthur",
+      "surname": "Fourcher",
       "nameVariants": [
         "Dr. Louis A. Fourcher"
       ],
@@ -7624,7 +7608,7 @@
       "generation": 6,
       "ahnentafel": 48,
       "displayName": "Conrad Gustav ('Corrado Gustavo') Grampp",
-      "givenName": "Conrad Gustav ( )",
+      "givenName": "Conrad Gustav",
       "surname": "Grampp",
       "nameVariants": [
         "Conrad G. Grampp"
@@ -7858,7 +7842,7 @@
       "generation": 7,
       "ahnentafel": 98,
       "displayName": "Edward ('Eduard') Schotborgh Penny",
-      "givenName": "Edward ( ) Schotborgh",
+      "givenName": "Edward Schotborgh",
       "surname": "Penny",
       "nameVariants": [
         "Eduard S. Penny"
@@ -7957,8 +7941,8 @@
       "generation": 8,
       "ahnentafel": 196,
       "displayName": "Edward ('Eduard') Brooke Penny Jr.",
-      "givenName": "Edward ( ) Brooke Penny",
-      "surname": "Jr.",
+      "givenName": "Edward Brooke",
+      "surname": "Penny",
       "nameVariants": [
         "Edward Brooke Penny"
       ],
@@ -8138,8 +8122,8 @@
       "generation": 9,
       "ahnentafel": 392,
       "displayName": "Edward Brooke Penny Sr.",
-      "givenName": "Edward Brooke Penny",
-      "surname": "Sr.",
+      "givenName": "Edward Brooke",
+      "surname": "Penny",
       "nameVariants": [
         "Edward B. Penny Sr."
       ],
@@ -8433,8 +8417,8 @@
       "id": "p_209",
       "generation": 6,
       "displayName": "Eduard Brooke Penny Santacilia ('of Genoa')",
-      "givenName": "Eduard Brooke Penny Santacilia (",
-      "surname": ")",
+      "givenName": "Eduard Brooke Penny",
+      "surname": "Santacilia",
       "nameVariants": [
         "Eduard Penny (1851)"
       ],
@@ -8465,8 +8449,8 @@
       "id": "p_210",
       "generation": 5,
       "displayName": "Dr. Eduardo Penny Andrade, M.D.",
-      "givenName": "Dr. Eduardo Penny Andrade,",
-      "surname": "M.D.",
+      "givenName": "Dr. Eduardo Penny",
+      "surname": "Andrade",
       "nameVariants": [
         "Dr. Eduardo P. Andrade"
       ],
@@ -8599,8 +8583,8 @@
       "id": "p_213",
       "generation": 9,
       "displayName": "Governor Abraham de Veer (Son of Gov. Johannes de Veer)",
-      "givenName": "Governor Abraham de Veer (Son of Gov. Johannes de",
-      "surname": "Veer)",
+      "givenName": "Governor Abraham de",
+      "surname": "Veer",
       "nameVariants": [
         "Gov. Abraham de Veer"
       ],
@@ -8938,8 +8922,8 @@
       "id": "p_229",
       "generation": 2,
       "displayName": "John Robert Nichols Jr.",
-      "givenName": "John Robert Nichols",
-      "surname": "Jr.",
+      "givenName": "John Robert",
+      "surname": "Nichols",
       "nameVariants": [
         "John Nichols Jr."
       ],
@@ -9108,7 +9092,7 @@
       "id": "p_243",
       "generation": 3,
       "displayName": "Sarah Ellen 'Sally' (Corbett) Reed",
-      "givenName": "Sarah Ellen (Corbett)",
+      "givenName": "Sarah Ellen",
       "surname": "Reed",
       "nameVariants": [
         "Sally Reed"
@@ -9201,8 +9185,8 @@
       "id": "p_245",
       "generation": 3,
       "displayName": "John Robert 'Nick' Nichols Sr.",
-      "givenName": "John Robert Nichols",
-      "surname": "Sr.",
+      "givenName": "John Robert",
+      "surname": "Nichols",
       "nameVariants": [
         "Nick Nichols Sr."
       ],
@@ -9440,7 +9424,7 @@
       "id": "p_256",
       "generation": 3,
       "displayName": "Patricia Kay 'Patty' (Reed) Bolitho",
-      "givenName": "Patricia Kay (Reed)",
+      "givenName": "Patricia Kay",
       "surname": "Bolitho",
       "nameVariants": [
         "Patty Bolitho"
@@ -9487,7 +9471,7 @@
       "id": "p_257",
       "generation": 3,
       "displayName": "Barbara Lee (Nichols) Shuffield",
-      "givenName": "Barbara Lee (Nichols)",
+      "givenName": "Barbara Lee",
       "surname": "Shuffield",
       "nameVariants": [
         "Barbara Shuffield"
@@ -9543,7 +9527,7 @@
       "id": "p_259",
       "generation": 3,
       "displayName": "Avanel Louann (Edwards) Wolfley",
-      "givenName": "Avanel Louann (Edwards)",
+      "givenName": "Avanel Louann",
       "surname": "Wolfley",
       "nameVariants": [
         "Avanel Wolfley"
@@ -9637,7 +9621,7 @@
       "id": "p_261",
       "generation": 4,
       "displayName": "Margaret Audrey (Cole) Corbett",
-      "givenName": "Margaret Audrey (Cole)",
+      "givenName": "Margaret Audrey",
       "surname": "Corbett",
       "nameVariants": [
         "Audrey Cole Corbett"
@@ -9771,7 +9755,7 @@
       "id": "p_263",
       "generation": 4,
       "displayName": "Mary (Watson) Reed",
-      "givenName": "Mary (Watson)",
+      "givenName": "Mary",
       "surname": "Reed",
       "nameVariants": [
         "Mary Watson Reed"
@@ -9900,8 +9884,8 @@
       "id": "p_266",
       "generation": 4,
       "displayName": "Louis A. 'Lou' Edwards (born Ellis / Elias Assad)",
-      "givenName": "Louis A. Edwards (born Ellis / Elias",
-      "surname": "Assad)",
+      "givenName": "Louis A.",
+      "surname": "Edwards",
       "nameVariants": [
         "Lou Edwards"
       ],
@@ -9972,7 +9956,7 @@
       "id": "p_267",
       "generation": 4,
       "displayName": "Lois (Hawkins) Edwards",
-      "givenName": "Lois (Hawkins)",
+      "givenName": "Lois",
       "surname": "Edwards",
       "nameVariants": [
         "Lois Hawkins Edwards"
@@ -10013,9 +9997,9 @@
     {
       "id": "p_268",
       "generation": 4,
-      "displayName": "Richard Maack Sr.",
-      "givenName": "Richard Maack",
-      "surname": "Sr.",
+      "displayName": "Unnamed Relative",
+      "givenName": "Richard",
+      "surname": "Maack",
       "sex": "M",
       "branch": "Nichols-Reed-Corbett",
       "isLiving": false,
@@ -10058,7 +10042,7 @@
       "id": "p_269",
       "generation": 4,
       "displayName": "Dorothy Jean 'Dottie' (Dawson) Maack",
-      "givenName": "Dorothy Jean (Dawson)",
+      "givenName": "Dorothy Jean",
       "surname": "Maack",
       "nameVariants": [
         "Dottie Maack"
@@ -10171,7 +10155,7 @@
       "id": "p_271",
       "generation": 5,
       "displayName": "Pearl Elizabeth (McKay) Corbett",
-      "givenName": "Pearl Elizabeth (McKay)",
+      "givenName": "Pearl Elizabeth",
       "surname": "Corbett",
       "nameVariants": [
         "Pearl McKay Corbett"
@@ -10225,8 +10209,8 @@
       "id": "p_272",
       "generation": 5,
       "displayName": "Edwin Emmett Reed Sr.",
-      "givenName": "Edwin Emmett Reed",
-      "surname": "Sr.",
+      "givenName": "Edwin Emmett",
+      "surname": "Reed",
       "nameVariants": [
         "Edwin E. Reed Sr."
       ],
@@ -10287,7 +10271,7 @@
       "id": "p_273",
       "generation": 5,
       "displayName": "Mabel Ocea (Johnston) Reed",
-      "givenName": "Mabel Ocea (Johnston)",
+      "givenName": "Mabel Ocea",
       "surname": "Reed",
       "nameVariants": [
         "Mabel Johnston Reed"
@@ -10424,7 +10408,7 @@
       "id": "p_275",
       "generation": 6,
       "displayName": "Ella E. (Wyman) McKay",
-      "givenName": "Ella E. (Wyman)",
+      "givenName": "Ella E.",
       "surname": "McKay",
       "nameVariants": [
         "Ella Wyman McKay"
@@ -10558,7 +10542,7 @@
       "id": "p_277",
       "generation": 6,
       "displayName": "Isabell (Hains) Reed",
-      "givenName": "Isabell (Hains)",
+      "givenName": "Isabell",
       "surname": "Reed",
       "nameVariants": [
         "Isabell Hains Reed"
@@ -10603,7 +10587,7 @@
       "id": "p_278",
       "generation": 5,
       "displayName": "Naef ('Nayiff') Assad",
-      "givenName": "Naef ( )",
+      "givenName": "Naef",
       "surname": "Assad",
       "nameVariants": [
         "Naef Assad"
@@ -10665,7 +10649,7 @@
       "id": "p_279",
       "generation": 5,
       "displayName": "Tamara ('Tamra' / 'Nora') Assad",
-      "givenName": "Tamara ( / )",
+      "givenName": "Tamara",
       "surname": "Assad",
       "nameVariants": [
         "Tamara Assad"
@@ -10709,7 +10693,7 @@
       "id": "p_280",
       "generation": 4,
       "displayName": "Louise ('Nageba' / Najiba Assad) Milkie",
-      "givenName": "Louise ( / Najiba Assad)",
+      "givenName": "Louise",
       "surname": "Milkie",
       "nameVariants": [
         "Louise Milkie"
@@ -10755,8 +10739,8 @@
       "id": "p_281",
       "generation": 4,
       "displayName": "Fred Milkie Sr.",
-      "givenName": "Fred Milkie",
-      "surname": "Sr.",
+      "givenName": "Fred",
+      "surname": "Milkie",
       "sex": "M",
       "branch": "Nichols-Reed-Corbett",
       "isLiving": false,
@@ -10868,8 +10852,8 @@
       "id": "p_284",
       "generation": 5,
       "displayName": "Dr. Herman Burgess Cole, M.D.",
-      "givenName": "Dr. Herman Burgess Cole,",
-      "surname": "M.D.",
+      "givenName": "Dr. Herman Burgess",
+      "surname": "Cole",
       "nameVariants": [
         "Dr. Herman B. Cole"
       ],
@@ -10914,7 +10898,7 @@
       "id": "p_285",
       "generation": 5,
       "displayName": "Ella Mary (McCue) Cole",
-      "givenName": "Ella Mary (McCue)",
+      "givenName": "Ella Mary",
       "surname": "Cole",
       "nameVariants": [
         "Ella McCue Cole"
@@ -11001,7 +10985,7 @@
       "id": "p_287",
       "generation": 6,
       "displayName": "Josephine V. (Blackmar) Cole",
-      "givenName": "Josephine V. (Blackmar)",
+      "givenName": "Josephine V.",
       "surname": "Cole",
       "nameVariants": [
         "Josephine Blackmar"
@@ -11080,7 +11064,7 @@
       "id": "p_289",
       "generation": 6,
       "displayName": "Margaret (Cleary) McCue",
-      "givenName": "Margaret (Cleary)",
+      "givenName": "Margaret",
       "surname": "McCue",
       "nameVariants": [
         "Margaret Cleary"
@@ -11160,7 +11144,7 @@
       "id": "p_291",
       "generation": 6,
       "displayName": "Sarah M. (Quirk) Corbett",
-      "givenName": "Sarah M. (Quirk)",
+      "givenName": "Sarah M.",
       "surname": "Corbett",
       "nameVariants": [
         "Sarah Quirk Corbett"
@@ -11255,7 +11239,7 @@
       "id": "p_293",
       "generation": 7,
       "displayName": "Hancy (Hudson) McKay",
-      "givenName": "Hancy (Hudson)",
+      "givenName": "Hancy",
       "surname": "McKay",
       "nameVariants": [
         "Hancy Hudson McKay"
@@ -11300,8 +11284,8 @@
       "id": "p_294",
       "generation": 8,
       "displayName": "Alexander McKay Sr.",
-      "givenName": "Alexander McKay",
-      "surname": "Sr.",
+      "givenName": "Alexander",
+      "surname": "McKay",
       "sex": "M",
       "branch": "Nichols-Reed-Corbett",
       "isLiving": false,
@@ -11362,7 +11346,7 @@
       "id": "p_295",
       "generation": 8,
       "displayName": "Elizabeth (McMaster) McKay",
-      "givenName": "Elizabeth (McMaster)",
+      "givenName": "Elizabeth",
       "surname": "McKay",
       "nameVariants": [
         "Elizabeth McMaster"
@@ -11468,7 +11452,7 @@
       "id": "p_297",
       "generation": 6,
       "displayName": "Mary Jane (Cullison) Johnston",
-      "givenName": "Mary Jane (Cullison)",
+      "givenName": "Mary Jane",
       "surname": "Johnston",
       "nameVariants": [
         "Mary Johnston"
@@ -11560,7 +11544,7 @@
       "id": "p_299",
       "generation": 7,
       "displayName": "Nancy (Griffith) Reed",
-      "givenName": "Nancy (Griffith)",
+      "givenName": "Nancy",
       "surname": "Reed",
       "nameVariants": [
         "Nancy Reed"
@@ -11657,7 +11641,7 @@
       "id": "p_301",
       "generation": 7,
       "displayName": "Lucinda (Troutman) Hains",
-      "givenName": "Lucinda (Troutman)",
+      "givenName": "Lucinda",
       "surname": "Hains",
       "nameVariants": [
         "Lucinda Hains"
@@ -11741,7 +11725,7 @@
       "id": "p_303",
       "generation": 8,
       "displayName": "Lydia (Herndon) Reed",
-      "givenName": "Lydia (Herndon)",
+      "givenName": "Lydia",
       "surname": "Reed",
       "nameVariants": [
         "Lydia Reed"
@@ -11831,7 +11815,7 @@
       "id": "p_305",
       "generation": 8,
       "displayName": "Hannah (Lybarger) Hains",
-      "givenName": "Hannah (Lybarger)",
+      "givenName": "Hannah",
       "surname": "Hains",
       "nameVariants": [
         "Hannah Hains"
@@ -11894,8 +11878,8 @@
       "id": "p_307",
       "generation": 9,
       "displayName": "John Hains Sr., Esq.",
-      "givenName": "John Hains Sr.,",
-      "surname": "Esq.",
+      "givenName": "John",
+      "surname": "Hains",
       "nameVariants": [
         "John Esq."
       ],
@@ -11944,7 +11928,7 @@
       "id": "p_308",
       "generation": 9,
       "displayName": "Lanah (Devore) Hains",
-      "givenName": "Lanah (Devore)",
+      "givenName": "Lanah",
       "surname": "Hains",
       "nameVariants": [
         "Lanah Hains"
@@ -12024,7 +12008,7 @@
       "id": "p_310",
       "generation": 9,
       "displayName": "Catherine Barbara (Brown) Lybarger",
-      "givenName": "Catherine Barbara (Brown)",
+      "givenName": "Catherine Barbara",
       "surname": "Lybarger",
       "nameVariants": [
         "Catherine Lybarger"
@@ -12065,8 +12049,8 @@
       "id": "p_311",
       "generation": 4,
       "displayName": "Victor Fourcher Jr.",
-      "givenName": "Victor Fourcher",
-      "surname": "Jr.",
+      "givenName": "Victor",
+      "surname": "Fourcher",
       "sex": "M",
       "branch": "Fourcher",
       "isLiving": false,
@@ -12099,8 +12083,8 @@
       "generation": 8,
       "ahnentafel": 194,
       "displayName": "Christoph Heinrich ('C. H.') von Qualen (Friedrichsen)",
-      "givenName": "Christoph Heinrich ( ) von Qualen",
-      "surname": "(Friedrichsen)",
+      "givenName": "Christoph Heinrich von",
+      "surname": "Qualen",
       "nameVariants": [
         "C. H. von Qualen"
       ],
@@ -12252,8 +12236,8 @@
       "id": "p_315",
       "generation": 10,
       "displayName": "Edward Penny, R.A.",
-      "givenName": "Edward Penny,",
-      "surname": "R.A.",
+      "givenName": "Edward",
+      "surname": "Penny",
       "sex": "M",
       "branch": "Grampp-Mosquera",
       "isLiving": false,
@@ -12878,7 +12862,7 @@
       "id": "p_329",
       "generation": 6,
       "displayName": "Pietro Emilio Fedele Fortunato ('Pier Fedele') Cerruti Castelli",
-      "givenName": "Pietro Emilio Fedele Fortunato ( ) Cerruti",
+      "givenName": "Pietro Emilio Fedele Fortunato Cerruti",
       "surname": "Castelli",
       "nameVariants": [
         "Pier Fedele Cerruti"
@@ -13127,7 +13111,7 @@
       "id": "p_336",
       "generation": 4,
       "displayName": "William ('Tufic' / Tawfiq) Assad",
-      "givenName": "William ( / Tawfiq)",
+      "givenName": "William",
       "surname": "Assad",
       "nameVariants": [
         "William Assad"
@@ -13227,8 +13211,8 @@
       "id": "p_338",
       "generation": 7,
       "displayName": "John Johnston (Johnson)",
-      "givenName": "John Johnston",
-      "surname": "(Johnson)",
+      "givenName": "John",
+      "surname": "Johnston",
       "nameVariants": [
         "John Johnston"
       ],
@@ -13267,8 +13251,7 @@
       "id": "p_339",
       "generation": 7,
       "displayName": "Martha (Johnston / Johnson)",
-      "givenName": "Martha (Johnston /",
-      "surname": "Johnson)",
+      "givenName": "Martha",
       "sex": "F",
       "branch": "Nichols-Reed-Corbett",
       "isLiving": false,
@@ -13312,8 +13295,8 @@
       "id": "p_340",
       "generation": 10,
       "displayName": "Ludwick (Ludwig) Lybarger Sr.",
-      "givenName": "Ludwick (Ludwig) Lybarger",
-      "surname": "Sr.",
+      "givenName": "Ludwick",
+      "surname": "Lybarger",
       "nameVariants": [
         "Ludwick Sr."
       ],
@@ -13374,7 +13357,6 @@
       "generation": 10,
       "displayName": "Barbara (Lybarger)",
       "givenName": "Barbara",
-      "surname": "(Lybarger)",
       "sex": "F",
       "branch": "Nichols-Reed-Corbett",
       "isLiving": false,
@@ -13431,8 +13413,8 @@
       "id": "p_343",
       "generation": 4,
       "displayName": "John N. Urban Jr.",
-      "givenName": "John N. Urban",
-      "surname": "Jr.",
+      "givenName": "John N.",
+      "surname": "Urban",
       "nameVariants": [
         "John N. Urban"
       ],
@@ -13604,6 +13586,126 @@
         "reason": "Daughter of Maurice W. & Joan M. (Moss) Loeb",
         "score": 94
       }
+    },
+    {
+      "id": "p_347",
+      "generation": 18,
+      "displayName": "Lorenzo II Suárez de Figueroa, 1st Count of Feria",
+      "givenName": "Lorenzo II Suárez de Figueroa, 1st Count of",
+      "surname": "Feria",
+      "nameVariants": [
+        "Lorenzo II de Figueroa (1st Count)"
+      ],
+      "sex": "M",
+      "branch": "Grampp-Mosquera",
+      "isLiving": false,
+      "birth": {
+        "raw": "c. 1410",
+        "calendar": "julian",
+        "qualifier": "about",
+        "earliestYear": 1404,
+        "latestYear": 1416,
+        "sortYear": 1410
+      },
+      "death": {
+        "raw": "1461",
+        "calendar": "julian",
+        "qualifier": "exact",
+        "earliestYear": 1461,
+        "latestYear": 1461,
+        "sortYear": 1461
+      },
+      "birthPlaceId": "pl_032",
+      "deathPlaceId": "pl_032",
+      "occupation": "1st Count of Feria (1460) · 2nd Lord of Feria & Zafra (Collateral Brother of Direct Ancestor Pedro)",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
+      "summary": "Collateral great-uncle (not our direct ancestor; our direct line descends through his younger/twin brother Pedro Suárez de Figueroa y Lasso de la Vega). Eldest son of Gómez I Suárez de Figueroa and Elvira Lasso de Mendoza, he inherited the Lordship of Feria and Zafra in 1429, completed the Alcázar of Zafra (1437-1443), and was elevated by King Henry IV of Castile to 1st Count of Feria on May 17, 1460.",
+      "sourceIds": [
+        "src_001"
+      ],
+      "notableHighlight": "Collateral 16th Great-Uncle (Brother of Direct Ancestor Pedro Suárez de Figueroa)"
+    },
+    {
+      "id": "p_348",
+      "generation": 18,
+      "displayName": "Sor Isabel de Figueroa y Lasso de Mendoza",
+      "givenName": "Sor Isabel de Figueroa y Lasso de",
+      "surname": "Mendoza",
+      "nameVariants": [
+        "Sor Isabel de Figueroa (Nun at Zafra)"
+      ],
+      "sex": "F",
+      "branch": "Grampp-Mosquera",
+      "isLiving": false,
+      "birth": {
+        "raw": "c. 1416",
+        "calendar": "julian",
+        "qualifier": "about",
+        "earliestYear": 1410,
+        "latestYear": 1422,
+        "sortYear": 1416
+      },
+      "death": {
+        "raw": "aft. 1459",
+        "calendar": "julian",
+        "qualifier": "after",
+        "earliestYear": 1459,
+        "latestYear": 1484,
+        "sortYear": 1459
+      },
+      "birthPlaceId": "pl_032",
+      "deathPlaceId": "pl_032",
+      "occupation": "Founding Nun of the Monastery of Santa Clara of Zafra (Collateral Sister of Direct Ancestor Pedro)",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
+      "summary": "Collateral great-aunt (not our direct ancestor; our direct line descends through her brother Pedro Suárez de Figueroa y Lasso de la Vega). Daughter of Gómez I Suárez de Figueroa and Elvira Lasso de Mendoza, for whose religious vocation alongside her sister Sor Leonor her parents founded and endowed the Monastery of Santa María del Valle (Convent of Santa Clara) in Zafra in 1428.",
+      "sourceIds": [
+        "src_001"
+      ],
+      "notableHighlight": "Collateral 16th Great-Aunt (Sister of Direct Ancestor Pedro Suárez de Figueroa)"
+    },
+    {
+      "id": "p_349",
+      "generation": 18,
+      "displayName": "Sor Leonor de Figueroa y Lasso de Mendoza",
+      "givenName": "Sor Leonor de Figueroa y Lasso de",
+      "surname": "Mendoza",
+      "nameVariants": [
+        "Sor Leonor de Figueroa (Nun at Zafra)"
+      ],
+      "sex": "F",
+      "branch": "Grampp-Mosquera",
+      "isLiving": false,
+      "birth": {
+        "raw": "c. 1418",
+        "calendar": "julian",
+        "qualifier": "about",
+        "earliestYear": 1412,
+        "latestYear": 1424,
+        "sortYear": 1418
+      },
+      "death": {
+        "raw": "aft. 1459",
+        "calendar": "julian",
+        "qualifier": "after",
+        "earliestYear": 1459,
+        "latestYear": 1484,
+        "sortYear": 1459
+      },
+      "birthPlaceId": "pl_032",
+      "deathPlaceId": "pl_032",
+      "occupation": "Founding Nun of the Monastery of Santa Clara of Zafra (Collateral Sister of Direct Ancestor Pedro)",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
+      "summary": "Collateral great-aunt (not our direct ancestor; our direct line descends through her brother Pedro Suárez de Figueroa y Lasso de la Vega). Daughter of Gómez I Suárez de Figueroa and Elvira Lasso de Mendoza (her Spanish name Leonor is occasionally mistranslated as 'Leonard' in automated English summaries). Entered the Monastery of Santa Clara in Zafra with her sister Sor Isabel under their parents' 1428 foundation charter and their mother Elvira's 1459 testament.",
+      "sourceIds": [
+        "src_001"
+      ],
+      "notableHighlight": "Collateral 16th Great-Aunt (Sister of Direct Ancestor Pedro Suárez de Figueroa)"
     }
   ],
   "relationships": [
@@ -18414,6 +18516,66 @@
       "sourceIds": [
         "src_153"
       ]
+    },
+    {
+      "id": "rel_0526",
+      "fromId": "p_090",
+      "toId": "p_347",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_001"
+      ]
+    },
+    {
+      "id": "rel_0527",
+      "fromId": "p_091",
+      "toId": "p_347",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_001"
+      ]
+    },
+    {
+      "id": "rel_0528",
+      "fromId": "p_090",
+      "toId": "p_348",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_001"
+      ]
+    },
+    {
+      "id": "rel_0529",
+      "fromId": "p_091",
+      "toId": "p_348",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_001"
+      ]
+    },
+    {
+      "id": "rel_0530",
+      "fromId": "p_090",
+      "toId": "p_349",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_001"
+      ]
+    },
+    {
+      "id": "rel_0531",
+      "fromId": "p_091",
+      "toId": "p_349",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_001"
+      ]
     }
   ],
   "events": [
@@ -18569,7 +18731,7 @@
         "day": 16
       },
       "placeId": "pl_020",
-      "description": "Gustavo Eduardo 'Gino' Grampp II born (16 Jan 1939).",
+      "description": "Gustavo Eduardo Grampp born (16 Jan 1939).",
       "epistemic": "strongly_supported",
       "sourceIds": [
         "src_014"
@@ -18592,7 +18754,7 @@
         "day": 21
       },
       "placeId": "pl_020",
-      "description": "Gustavo Eduardo 'Gino' Grampp II died (21 Dec 2024).",
+      "description": "Gustavo Eduardo Grampp died (21 Dec 2024).",
       "epistemic": "strongly_supported",
       "sourceIds": [
         "src_014"
@@ -24994,7 +25156,6 @@
         "sortYear": 1928
       },
       "placeId": "pl_063",
-      "description": "Richard Maack Sr. born (c. 1928).",
       "epistemic": "verified",
       "sourceIds": [
         "src_051"
@@ -25015,7 +25176,6 @@
         "sortYear": 1975
       },
       "placeId": "pl_063",
-      "description": "Richard Maack Sr. died (1975).",
       "epistemic": "verified",
       "sourceIds": [
         "src_051"
@@ -28095,9 +28255,136 @@
     {
       "id": "ev_0445",
       "personIds": [
+        "p_347"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "c. 1410",
+        "calendar": "julian",
+        "qualifier": "about",
+        "earliestYear": 1404,
+        "latestYear": 1416,
+        "sortYear": 1410
+      },
+      "placeId": "pl_032",
+      "description": "Lorenzo II Suárez de Figueroa, 1st Count of Feria born (c. 1410).",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_001"
+      ]
+    },
+    {
+      "id": "ev_0446",
+      "personIds": [
+        "p_347"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "1461",
+        "calendar": "julian",
+        "qualifier": "exact",
+        "earliestYear": 1461,
+        "latestYear": 1461,
+        "sortYear": 1461
+      },
+      "placeId": "pl_032",
+      "description": "Lorenzo II Suárez de Figueroa, 1st Count of Feria died (1461).",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_001"
+      ]
+    },
+    {
+      "id": "ev_0447",
+      "personIds": [
+        "p_348"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "c. 1416",
+        "calendar": "julian",
+        "qualifier": "about",
+        "earliestYear": 1410,
+        "latestYear": 1422,
+        "sortYear": 1416
+      },
+      "placeId": "pl_032",
+      "description": "Sor Isabel de Figueroa y Lasso de Mendoza born (c. 1416).",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_001"
+      ]
+    },
+    {
+      "id": "ev_0448",
+      "personIds": [
+        "p_348"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "aft. 1459",
+        "calendar": "julian",
+        "qualifier": "after",
+        "earliestYear": 1459,
+        "latestYear": 1484,
+        "sortYear": 1459
+      },
+      "placeId": "pl_032",
+      "description": "Sor Isabel de Figueroa y Lasso de Mendoza died (aft. 1459).",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_001"
+      ]
+    },
+    {
+      "id": "ev_0449",
+      "personIds": [
+        "p_349"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "c. 1418",
+        "calendar": "julian",
+        "qualifier": "about",
+        "earliestYear": 1412,
+        "latestYear": 1424,
+        "sortYear": 1418
+      },
+      "placeId": "pl_032",
+      "description": "Sor Leonor de Figueroa y Lasso de Mendoza born (c. 1418).",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_001"
+      ]
+    },
+    {
+      "id": "ev_0450",
+      "personIds": [
+        "p_349"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "aft. 1459",
+        "calendar": "julian",
+        "qualifier": "after",
+        "earliestYear": 1459,
+        "latestYear": 1484,
+        "sortYear": 1459
+      },
+      "placeId": "pl_032",
+      "description": "Sor Leonor de Figueroa y Lasso de Mendoza died (aft. 1459).",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_001"
+      ]
+    },
+    {
+      "id": "ev_0451",
+      "personIds": [
         "p_090",
         "p_091",
-        "p_087"
+        "p_087",
+        "p_347"
       ],
       "kind": "notarial_deed",
       "date": {
@@ -28116,7 +28403,7 @@
       ]
     },
     {
-      "id": "ev_0446",
+      "id": "ev_0452",
       "personIds": [
         "p_072",
         "p_076",
@@ -28140,7 +28427,7 @@
       ]
     },
     {
-      "id": "ev_0447",
+      "id": "ev_0453",
       "personIds": [
         "p_070",
         "p_071",
@@ -28164,7 +28451,7 @@
       ]
     },
     {
-      "id": "ev_0448",
+      "id": "ev_0454",
       "personIds": [
         "p_058",
         "p_059",
@@ -28188,7 +28475,7 @@
       ]
     },
     {
-      "id": "ev_0449",
+      "id": "ev_0455",
       "personIds": [
         "p_054",
         "p_055",
@@ -28211,7 +28498,7 @@
       ]
     },
     {
-      "id": "ev_0450",
+      "id": "ev_0456",
       "personIds": [
         "p_048",
         "p_054",
@@ -28235,7 +28522,7 @@
       ]
     },
     {
-      "id": "ev_0451",
+      "id": "ev_0457",
       "personIds": [
         "p_033",
         "p_034",
@@ -28258,7 +28545,7 @@
       ]
     },
     {
-      "id": "ev_0452",
+      "id": "ev_0458",
       "personIds": [
         "p_019",
         "p_025"
@@ -28280,7 +28567,7 @@
       ]
     },
     {
-      "id": "ev_0453",
+      "id": "ev_0459",
       "personIds": [
         "p_019",
         "p_020",
@@ -28303,7 +28590,7 @@
       ]
     },
     {
-      "id": "ev_0454",
+      "id": "ev_0460",
       "personIds": [
         "p_035",
         "p_043",
@@ -28327,7 +28614,7 @@
       ]
     },
     {
-      "id": "ev_0455",
+      "id": "ev_0461",
       "personIds": [
         "p_029",
         "p_173",
@@ -28350,7 +28637,7 @@
       ]
     },
     {
-      "id": "ev_0456",
+      "id": "ev_0462",
       "personIds": [
         "p_010",
         "p_013"
@@ -28372,7 +28659,7 @@
       ]
     },
     {
-      "id": "ev_0457",
+      "id": "ev_0463",
       "personIds": [
         "p_010"
       ],
@@ -28393,7 +28680,7 @@
       ]
     },
     {
-      "id": "ev_0458",
+      "id": "ev_0464",
       "personIds": [
         "p_014",
         "p_021"
@@ -28408,14 +28695,14 @@
         "sortYear": 1962
       },
       "placeId": "pl_020",
-      "description": "Iowa State sweethearts Gustavo Eduardo 'Gino' Grampp II and Joan Urban Loeb marry at Cali's St. Peter the Apostle Cathedral on April 28, 1962 - the same year newlywed Joan survives a broken bridle gallop at Guavito ranch.",
+      "description": "Iowa State sweethearts Gustavo Eduardo Grampp and Joan Urban Loeb marry at Cali's St. Peter the Apostle Cathedral on April 28, 1962 - the same year newlywed Joan survives a broken bridle gallop at Guavito ranch.",
       "epistemic": "verified",
       "sourceIds": [
         "src_014"
       ]
     },
     {
-      "id": "ev_0459",
+      "id": "ev_0465",
       "personIds": [
         "p_010",
         "p_013"
@@ -28436,7 +28723,7 @@
       ]
     },
     {
-      "id": "ev_0460",
+      "id": "ev_0466",
       "personIds": [
         "p_024",
         "p_023",
@@ -28460,7 +28747,7 @@
       ]
     },
     {
-      "id": "ev_0461",
+      "id": "ev_0467",
       "personIds": [
         "p_014"
       ],
@@ -28480,7 +28767,7 @@
       ]
     },
     {
-      "id": "ev_0462",
+      "id": "ev_0468",
       "personIds": [
         "p_159",
         "p_160",
@@ -28504,7 +28791,7 @@
       ]
     },
     {
-      "id": "ev_0463",
+      "id": "ev_0469",
       "personIds": [
         "p_151",
         "p_069",
@@ -28528,7 +28815,7 @@
       ]
     },
     {
-      "id": "ev_0464",
+      "id": "ev_0470",
       "personIds": [
         "p_107",
         "p_108",
@@ -28552,7 +28839,7 @@
       ]
     },
     {
-      "id": "ev_0465",
+      "id": "ev_0471",
       "personIds": [
         "p_105",
         "p_106",
@@ -28576,7 +28863,7 @@
       ]
     },
     {
-      "id": "ev_0466",
+      "id": "ev_0472",
       "personIds": [
         "p_019",
         "p_025",
@@ -28599,7 +28886,7 @@
       ]
     },
     {
-      "id": "ev_0467",
+      "id": "ev_0473",
       "personIds": [
         "p_019",
         "p_094"
@@ -28621,7 +28908,7 @@
       ]
     },
     {
-      "id": "ev_0468",
+      "id": "ev_0474",
       "personIds": [
         "p_010",
         "p_013",
@@ -28644,7 +28931,7 @@
       ]
     },
     {
-      "id": "ev_0469",
+      "id": "ev_0475",
       "personIds": [
         "p_021",
         "p_014",
@@ -28661,14 +28948,14 @@
         "sortYear": 1942
       },
       "placeId": "pl_020",
-      "description": "Grandpa Gino's spellbinding Christmas Day 2015 Corona del Mar recording recounting how his Italian-born anti-fascist father Papi Gus (working for Cali exporter A. Aristizábal & Cía) canoed into Colombia's Chocó jungle for an American OSS officer to trace contraband platinum and Cinchona/quinine - receiving 24-hour Colombian naturalization and a wartime delivery of fresh eggs by parachute to his sister Orietta in rationed Rome.",
+      "description": "Gino Grampp's spellbinding Christmas Day 2015 Corona del Mar recording recounting how his Italian-born anti-fascist father Papi Gus (working for Cali exporter A. Aristizábal & Cía) canoed into Colombia's Chocó jungle for an American OSS officer to trace contraband platinum and Cinchona/quinine - receiving 24-hour Colombian naturalization and a wartime delivery of fresh eggs by parachute to his sister Orietta in rationed Rome.",
       "epistemic": "verified",
       "sourceIds": [
         "src_026"
       ]
     },
     {
-      "id": "ev_0470",
+      "id": "ev_0476",
       "personIds": [
         "p_098",
         "p_101",
@@ -28692,7 +28979,7 @@
       ]
     },
     {
-      "id": "ev_0471",
+      "id": "ev_0477",
       "personIds": [
         "p_014",
         "p_021",
@@ -28709,14 +28996,14 @@
         "sortYear": 1994
       },
       "placeId": "pl_012",
-      "description": "Grandpa Gino's firsthand written memoirs detailing childhood summers on Cauca cattle estates Hacienda García, Hacienda Japio, and Guavito ('Engordando Vacas'), Tío Álvaro's fortified room during La Violencia, his March 2000 letter to mother-in-law Rosemary Loeb on Thomas Davies's hydraulic mining pumps, and arriving in Geneseo, Illinois to live with dentist Dr. Washington & Lois Schmelzel.",
+      "description": "Gino Grampp's firsthand written memoirs detailing childhood summers on Cauca cattle estates Hacienda García, Hacienda Japio, and Guavito ('Engordando Vacas'), Tío Álvaro's fortified room during La Violencia, his March 2000 letter to mother-in-law Rosemary Loeb on Thomas Davies's hydraulic mining pumps, and arriving in Geneseo, Illinois to live with dentist Dr. Washington & Lois Schmelzel.",
       "epistemic": "verified",
       "sourceIds": [
         "src_028"
       ]
     },
     {
-      "id": "ev_0472",
+      "id": "ev_0478",
       "personIds": [
         "p_097",
         "p_023",
@@ -28740,7 +29027,7 @@
       ]
     },
     {
-      "id": "ev_0473",
+      "id": "ev_0479",
       "personIds": [
         "p_014",
         "p_048",
@@ -28757,14 +29044,14 @@
         "sortYear": 2024
       },
       "placeId": "pl_021",
-      "description": "Verbatim transcripts of Grandpa Gino and Adriana holding up Emma ('Emita') Cerruti's European oil portrait, her Victorian silver hairbrush-and-comb dressing set in Corona del Mar, and a gold-engraved Pietta replica of Gen. Mosquera's 1858 Remington revolver - plus the Coconuco banquet pistol-wedding tale and Jordan sneaking a photo of Mosquera's giant portrait inside Bogotá's Presidential Palace.",
+      "description": "Verbatim transcripts of Gino Grampp and Adriana holding up Emma ('Emita') Cerruti's European oil portrait, her Victorian silver hairbrush-and-comb dressing set in Corona del Mar, and a gold-engraved Pietta replica of Gen. Mosquera's 1858 Remington revolver - plus the Coconuco banquet pistol-wedding tale and Jordan sneaking a photo of Mosquera's giant portrait inside Bogotá's Presidential Palace.",
       "epistemic": "verified",
       "sourceIds": [
         "src_030"
       ]
     },
     {
-      "id": "ev_0474",
+      "id": "ev_0480",
       "personIds": [
         "p_027",
         "p_026",
@@ -28781,14 +29068,14 @@
         "sortYear": 1905
       },
       "placeId": "pl_030",
-      "description": "Actual family photograph of the Belle Époque oil portrait of 2nd great-grandmother Emma Cerruti de Grampp. Visual inspection of the red signature ('C. Cei Roma') identifies the artist as Cipriano Cei (1864–1922), court painter to King Victor Emmanuel III's royal household - proving Grandpa Gino's Feb 2024 oral memory verbatim!",
+      "description": "Actual family photograph of the Belle Époque oil portrait of 2nd great-grandmother Emma Cerruti de Grampp. Visual inspection of the red signature ('C. Cei Roma') identifies the artist as Cipriano Cei (1864–1922), court painter to King Victor Emmanuel III's royal household - proving Gino Grampp's Feb 2024 oral memory verbatim!",
       "epistemic": "verified",
       "sourceIds": [
         "src_031"
       ]
     },
     {
-      "id": "ev_0475",
+      "id": "ev_0481",
       "personIds": [
         "p_010",
         "p_011"
@@ -28810,7 +29097,7 @@
       ]
     },
     {
-      "id": "ev_0476",
+      "id": "ev_0482",
       "personIds": [
         "p_010",
         "p_011",
@@ -28834,7 +29121,7 @@
       ]
     },
     {
-      "id": "ev_0477",
+      "id": "ev_0483",
       "personIds": [
         "p_014",
         "p_169",
@@ -28851,14 +29138,14 @@
         "sortYear": 2005
       },
       "placeId": "pl_046",
-      "description": "Vision-transcribed from a previously unreadable 7-page image PDF! Shows Grandpa Gino's 2005 submission to SHOOT Magazine (under his Single Action Shooting Society alias 'Gino G, SASS #63979') complete with Abuela Joannie's red-ink comma edits - chronicling Columbia grad Tío Walter Eder's 10,000-acre El Guavito ranch and Majordomo Don Julio Mario, who captured 40 armed bandoleros by declaring all town liquor free!",
+      "description": "Vision-transcribed from a previously unreadable 7-page image PDF! Shows Gino Grampp's 2005 submission to SHOOT Magazine (under his Single Action Shooting Society alias 'Gino G, SASS #63979') complete with Abuela Joannie's red-ink comma edits - chronicling Columbia grad Tío Walter Eder's 10,000-acre El Guavito ranch and Majordomo Don Julio Mario, who captured 40 armed bandoleros by declaring all town liquor free!",
       "epistemic": "verified",
       "sourceIds": [
         "src_034"
       ]
     },
     {
-      "id": "ev_0478",
+      "id": "ev_0484",
       "personIds": [
         "p_026",
         "p_027",
@@ -28882,7 +29169,7 @@
       ]
     },
     {
-      "id": "ev_0479",
+      "id": "ev_0485",
       "personIds": [
         "p_032",
         "p_025",
@@ -28906,7 +29193,7 @@
       ]
     },
     {
-      "id": "ev_0480",
+      "id": "ev_0486",
       "personIds": [
         "p_185",
         "p_025",
@@ -28930,7 +29217,7 @@
       ]
     },
     {
-      "id": "ev_0481",
+      "id": "ev_0487",
       "personIds": [
         "p_163",
         "p_186",
@@ -28953,7 +29240,7 @@
       ]
     },
     {
-      "id": "ev_0482",
+      "id": "ev_0488",
       "personIds": [
         "p_193",
         "p_194",
@@ -28977,7 +29264,7 @@
       ]
     },
     {
-      "id": "ev_0483",
+      "id": "ev_0489",
       "personIds": [
         "p_201",
         "p_039",
@@ -29001,7 +29288,7 @@
       ]
     },
     {
-      "id": "ev_0484",
+      "id": "ev_0490",
       "personIds": [
         "p_014",
         "p_169",
@@ -29018,14 +29305,14 @@
         "sortYear": 2005
       },
       "placeId": "pl_046",
-      "description": "Pages 5–7 of the full 7-page local PDF preserve Grandpa Gino's unredacted March 13, 2005 email printout from Waukesha ([redacted-contact]) submitting 'The Last Marshal Left Town' to SHOOT Magazine under his Single Action Shooting Society alias 'Gino G, SASS #63979' - documenting El Guavito's 10,000 acres near La Paila/Zarzal and Marshal Don Julio Mario locking 40 La Violencia bandoleros into a railroad cattle car after opening the town's free liquor estanco.",
+      "description": "Pages 5–7 of the full 7-page local PDF preserve Gino Grampp's unredacted March 13, 2005 email printout from Waukesha ([redacted-contact]) submitting 'The Last Marshal Left Town' to SHOOT Magazine under his Single Action Shooting Society alias 'Gino G, SASS #63979' - documenting El Guavito's 10,000 acres near La Paila/Zarzal and Marshal Don Julio Mario locking 40 La Violencia bandoleros into a railroad cattle car after opening the town's free liquor estanco.",
       "epistemic": "verified",
       "sourceIds": [
         "src_041"
       ]
     },
     {
-      "id": "ev_0485",
+      "id": "ev_0491",
       "personIds": [
         "p_274",
         "p_275",
@@ -29049,7 +29336,7 @@
       ]
     },
     {
-      "id": "ev_0486",
+      "id": "ev_0492",
       "personIds": [
         "p_276",
         "p_277",
@@ -29073,7 +29360,7 @@
       ]
     },
     {
-      "id": "ev_0487",
+      "id": "ev_0493",
       "personIds": [
         "p_270",
         "p_271",
@@ -29097,7 +29384,7 @@
       ]
     },
     {
-      "id": "ev_0488",
+      "id": "ev_0494",
       "personIds": [
         "p_260",
         "p_261",
@@ -29121,7 +29408,7 @@
       ]
     },
     {
-      "id": "ev_0489",
+      "id": "ev_0495",
       "personIds": [
         "p_259",
         "p_266",
@@ -29145,7 +29432,7 @@
       ]
     },
     {
-      "id": "ev_0490",
+      "id": "ev_0496",
       "personIds": [
         "p_245",
         "p_229",
@@ -29167,7 +29454,7 @@
       ]
     },
     {
-      "id": "ev_0491",
+      "id": "ev_0497",
       "personIds": [
         "p_244",
         "p_243",
@@ -29191,7 +29478,7 @@
       ]
     },
     {
-      "id": "ev_0492",
+      "id": "ev_0498",
       "personIds": [
         "p_248",
         "p_257",
@@ -29215,7 +29502,7 @@
       ]
     },
     {
-      "id": "ev_0493",
+      "id": "ev_0499",
       "personIds": [
         "p_247",
         "p_256",
@@ -29238,7 +29525,7 @@
       ]
     },
     {
-      "id": "ev_0494",
+      "id": "ev_0500",
       "personIds": [
         "p_243",
         "p_269",
@@ -29260,7 +29547,7 @@
       ]
     },
     {
-      "id": "ev_0495",
+      "id": "ev_0501",
       "personIds": [
         "p_033",
         "p_034"
@@ -29282,7 +29569,7 @@
       ]
     },
     {
-      "id": "ev_0496",
+      "id": "ev_0502",
       "personIds": [
         "p_048"
       ],
@@ -29303,7 +29590,7 @@
       ]
     },
     {
-      "id": "ev_0497",
+      "id": "ev_0503",
       "personIds": [
         "p_169",
         "p_014"
@@ -29325,7 +29612,7 @@
       ]
     },
     {
-      "id": "ev_0498",
+      "id": "ev_0504",
       "personIds": [
         "p_048"
       ],
@@ -29346,7 +29633,7 @@
       ]
     },
     {
-      "id": "ev_0499",
+      "id": "ev_0505",
       "personIds": [
         "p_048"
       ],
@@ -29367,7 +29654,7 @@
       ]
     },
     {
-      "id": "ev_0500",
+      "id": "ev_0506",
       "personIds": [
         "p_048"
       ],
@@ -29388,7 +29675,7 @@
       ]
     },
     {
-      "id": "ev_0501",
+      "id": "ev_0507",
       "personIds": [
         "p_048"
       ],
@@ -29409,7 +29696,7 @@
       ]
     },
     {
-      "id": "ev_0502",
+      "id": "ev_0508",
       "personIds": [
         "p_021"
       ],
@@ -29430,7 +29717,7 @@
       ]
     },
     {
-      "id": "ev_0503",
+      "id": "ev_0509",
       "personIds": [
         "p_021"
       ],
@@ -29451,7 +29738,7 @@
       ]
     },
     {
-      "id": "ev_0504",
+      "id": "ev_0510",
       "personIds": [
         "p_021"
       ],
@@ -29472,7 +29759,7 @@
       ]
     },
     {
-      "id": "ev_0505",
+      "id": "ev_0511",
       "personIds": [
         "p_048"
       ],
@@ -29493,7 +29780,7 @@
       ]
     },
     {
-      "id": "ev_0506",
+      "id": "ev_0512",
       "personIds": [
         "p_033"
       ],
@@ -29514,7 +29801,7 @@
       ]
     },
     {
-      "id": "ev_0507",
+      "id": "ev_0513",
       "personIds": [
         "p_048"
       ],
@@ -29535,7 +29822,7 @@
       ]
     },
     {
-      "id": "ev_0508",
+      "id": "ev_0514",
       "personIds": [
         "p_197",
         "p_198"
@@ -29557,7 +29844,7 @@
       ]
     },
     {
-      "id": "ev_0509",
+      "id": "ev_0515",
       "personIds": [
         "p_266",
         "p_267"
@@ -29579,7 +29866,7 @@
       ]
     },
     {
-      "id": "ev_0510",
+      "id": "ev_0516",
       "personIds": [
         "p_266",
         "p_267",
@@ -29603,7 +29890,7 @@
       ]
     },
     {
-      "id": "ev_0511",
+      "id": "ev_0517",
       "personIds": [
         "p_280",
         "p_281",
@@ -29627,7 +29914,7 @@
       ]
     },
     {
-      "id": "ev_0512",
+      "id": "ev_0518",
       "personIds": [
         "p_278",
         "p_279",
@@ -29651,7 +29938,7 @@
       ]
     },
     {
-      "id": "ev_0513",
+      "id": "ev_0519",
       "personIds": [
         "p_282",
         "p_257"
@@ -29673,7 +29960,7 @@
       ]
     },
     {
-      "id": "ev_0514",
+      "id": "ev_0520",
       "personIds": [
         "p_295",
         "p_294",
@@ -29696,7 +29983,7 @@
       ]
     },
     {
-      "id": "ev_0515",
+      "id": "ev_0521",
       "personIds": [
         "p_294",
         "p_295",
@@ -29720,7 +30007,7 @@
       ]
     },
     {
-      "id": "ev_0516",
+      "id": "ev_0522",
       "personIds": [
         "p_290",
         "p_291",
@@ -29743,7 +30030,7 @@
       ]
     },
     {
-      "id": "ev_0517",
+      "id": "ev_0523",
       "personIds": [
         "p_294",
         "p_295",
@@ -29767,7 +30054,7 @@
       ]
     },
     {
-      "id": "ev_0518",
+      "id": "ev_0524",
       "personIds": [
         "p_270",
         "p_271",
@@ -29791,7 +30078,7 @@
       ]
     },
     {
-      "id": "ev_0519",
+      "id": "ev_0525",
       "personIds": [
         "p_293",
         "p_292",
@@ -29814,7 +30101,7 @@
       ]
     },
     {
-      "id": "ev_0520",
+      "id": "ev_0526",
       "personIds": [
         "p_290",
         "p_291",
@@ -29837,7 +30124,7 @@
       ]
     },
     {
-      "id": "ev_0521",
+      "id": "ev_0527",
       "personIds": [
         "p_261",
         "p_284",
@@ -29861,7 +30148,7 @@
       ]
     },
     {
-      "id": "ev_0522",
+      "id": "ev_0528",
       "personIds": [
         "p_274",
         "p_275",
@@ -29885,7 +30172,7 @@
       ]
     },
     {
-      "id": "ev_0523",
+      "id": "ev_0529",
       "personIds": [
         "p_275",
         "p_274",
@@ -29909,7 +30196,7 @@
       ]
     },
     {
-      "id": "ev_0524",
+      "id": "ev_0530",
       "personIds": [
         "p_270",
         "p_291",
@@ -29933,7 +30220,7 @@
       ]
     },
     {
-      "id": "ev_0525",
+      "id": "ev_0531",
       "personIds": [
         "p_307",
         "p_309"
@@ -29955,7 +30242,7 @@
       ]
     },
     {
-      "id": "ev_0526",
+      "id": "ev_0532",
       "personIds": [
         "p_304",
         "p_305",
@@ -29978,7 +30265,7 @@
       ]
     },
     {
-      "id": "ev_0527",
+      "id": "ev_0533",
       "personIds": [
         "p_302",
         "p_303"
@@ -30000,7 +30287,7 @@
       ]
     },
     {
-      "id": "ev_0528",
+      "id": "ev_0534",
       "personIds": [
         "p_300",
         "p_301",
@@ -30023,7 +30310,7 @@
       ]
     },
     {
-      "id": "ev_0529",
+      "id": "ev_0535",
       "personIds": [
         "p_298",
         "p_299",
@@ -30046,7 +30333,7 @@
       ]
     },
     {
-      "id": "ev_0530",
+      "id": "ev_0536",
       "personIds": [
         "p_272",
         "p_273",
@@ -30070,7 +30357,7 @@
       ]
     },
     {
-      "id": "ev_0531",
+      "id": "ev_0537",
       "personIds": [
         "p_262",
         "p_263",
@@ -30094,7 +30381,7 @@
       ]
     },
     {
-      "id": "ev_0532",
+      "id": "ev_0538",
       "personIds": [
         "p_273",
         "p_272",
@@ -30118,7 +30405,7 @@
       ]
     },
     {
-      "id": "ev_0533",
+      "id": "ev_0539",
       "personIds": [
         "p_025"
       ],
@@ -30139,7 +30426,7 @@
       ]
     },
     {
-      "id": "ev_0534",
+      "id": "ev_0540",
       "personIds": [
         "p_025",
         "p_096"
@@ -30161,7 +30448,7 @@
       ]
     },
     {
-      "id": "ev_0535",
+      "id": "ev_0541",
       "personIds": [
         "p_311",
         "p_095"
@@ -30183,7 +30470,7 @@
       ]
     },
     {
-      "id": "ev_0536",
+      "id": "ev_0542",
       "personIds": [
         "p_010"
       ],
@@ -30204,7 +30491,7 @@
       ]
     },
     {
-      "id": "ev_0537",
+      "id": "ev_0543",
       "personIds": [
         "p_189"
       ],
@@ -30225,7 +30512,7 @@
       ]
     },
     {
-      "id": "ev_0538",
+      "id": "ev_0544",
       "personIds": [
         "p_030",
         "p_031",
@@ -30249,7 +30536,7 @@
       ]
     },
     {
-      "id": "ev_0539",
+      "id": "ev_0545",
       "personIds": [
         "p_312",
         "p_313",
@@ -30273,7 +30560,7 @@
       ]
     },
     {
-      "id": "ev_0540",
+      "id": "ev_0546",
       "personIds": [
         "p_202",
         "p_314",
@@ -30297,7 +30584,7 @@
       ]
     },
     {
-      "id": "ev_0541",
+      "id": "ev_0547",
       "personIds": [
         "p_203",
         "p_317",
@@ -30321,7 +30608,7 @@
       ]
     },
     {
-      "id": "ev_0542",
+      "id": "ev_0548",
       "personIds": [
         "p_201",
         "p_039",
@@ -30345,7 +30632,7 @@
       ]
     },
     {
-      "id": "ev_0543",
+      "id": "ev_0549",
       "personIds": [
         "p_169",
         "p_117"
@@ -30367,7 +30654,7 @@
       ]
     },
     {
-      "id": "ev_0544",
+      "id": "ev_0550",
       "personIds": [
         "p_169",
         "p_118"
@@ -30389,7 +30676,7 @@
       ]
     },
     {
-      "id": "ev_0545",
+      "id": "ev_0551",
       "personIds": [
         "p_048"
       ],
@@ -30410,7 +30697,7 @@
       ]
     },
     {
-      "id": "ev_0546",
+      "id": "ev_0552",
       "personIds": [
         "p_047",
         "p_331"
@@ -30432,7 +30719,7 @@
       ]
     },
     {
-      "id": "ev_0547",
+      "id": "ev_0553",
       "personIds": [
         "p_035",
         "p_036",
@@ -30455,7 +30742,7 @@
       ]
     },
     {
-      "id": "ev_0548",
+      "id": "ev_0554",
       "personIds": [
         "p_048"
       ],
@@ -30476,7 +30763,7 @@
       ]
     },
     {
-      "id": "ev_0549",
+      "id": "ev_0555",
       "personIds": [
         "p_278",
         "p_279",
@@ -30500,7 +30787,7 @@
       ]
     },
     {
-      "id": "ev_0550",
+      "id": "ev_0556",
       "personIds": [
         "p_278",
         "p_279",
@@ -30524,7 +30811,7 @@
       ]
     },
     {
-      "id": "ev_0551",
+      "id": "ev_0557",
       "personIds": [
         "p_332",
         "p_278",
@@ -30548,7 +30835,7 @@
       ]
     },
     {
-      "id": "ev_0552",
+      "id": "ev_0558",
       "personIds": [
         "p_294",
         "p_295",
@@ -30571,7 +30858,7 @@
       ]
     },
     {
-      "id": "ev_0553",
+      "id": "ev_0559",
       "personIds": [
         "p_295",
         "p_292",
@@ -30595,7 +30882,7 @@
       ]
     },
     {
-      "id": "ev_0554",
+      "id": "ev_0560",
       "personIds": [
         "p_337",
         "p_275"
@@ -30617,7 +30904,7 @@
       ]
     },
     {
-      "id": "ev_0555",
+      "id": "ev_0561",
       "personIds": [
         "p_290",
         "p_291",
@@ -30640,7 +30927,7 @@
       ]
     },
     {
-      "id": "ev_0556",
+      "id": "ev_0562",
       "personIds": [
         "p_260",
         "p_261",
@@ -30664,7 +30951,7 @@
       ]
     },
     {
-      "id": "ev_0557",
+      "id": "ev_0563",
       "personIds": [
         "p_340"
       ],
@@ -30685,7 +30972,7 @@
       ]
     },
     {
-      "id": "ev_0558",
+      "id": "ev_0564",
       "personIds": [
         "p_300",
         "p_301",
@@ -30709,7 +30996,7 @@
       ]
     },
     {
-      "id": "ev_0559",
+      "id": "ev_0565",
       "personIds": [
         "p_296",
         "p_297",
@@ -30733,7 +31020,7 @@
       ]
     },
     {
-      "id": "ev_0560",
+      "id": "ev_0566",
       "personIds": [
         "p_296",
         "p_297",
@@ -30757,7 +31044,7 @@
       ]
     },
     {
-      "id": "ev_0561",
+      "id": "ev_0567",
       "personIds": [
         "p_276",
         "p_277"
@@ -30779,7 +31066,7 @@
       ]
     },
     {
-      "id": "ev_0562",
+      "id": "ev_0568",
       "personIds": [
         "p_262",
         "p_263",
@@ -30803,7 +31090,7 @@
       ]
     },
     {
-      "id": "ev_0563",
+      "id": "ev_0569",
       "personIds": [
         "p_010",
         "p_011"
@@ -30825,7 +31112,7 @@
       ]
     },
     {
-      "id": "ev_0564",
+      "id": "ev_0570",
       "personIds": [
         "p_092",
         "p_010"
@@ -30847,7 +31134,7 @@
       ]
     },
     {
-      "id": "ev_0565",
+      "id": "ev_0571",
       "personIds": [
         "p_019",
         "p_163"
@@ -30869,7 +31156,7 @@
       ]
     },
     {
-      "id": "ev_0566",
+      "id": "ev_0572",
       "personIds": [
         "p_030",
         "p_031",
@@ -30893,7 +31180,7 @@
       ]
     },
     {
-      "id": "ev_0567",
+      "id": "ev_0573",
       "personIds": [
         "p_031",
         "p_030"
@@ -30915,7 +31202,7 @@
       ]
     },
     {
-      "id": "ev_0568",
+      "id": "ev_0574",
       "personIds": [
         "p_103"
       ],
@@ -30936,7 +31223,7 @@
       ]
     },
     {
-      "id": "ev_0569",
+      "id": "ev_0575",
       "personIds": [
         "p_274",
         "p_275"
@@ -30958,7 +31245,7 @@
       ]
     },
     {
-      "id": "ev_0570",
+      "id": "ev_0576",
       "personIds": [
         "p_284",
         "p_285",
@@ -30981,7 +31268,7 @@
       ]
     },
     {
-      "id": "ev_0571",
+      "id": "ev_0577",
       "personIds": [
         "p_274",
         "p_275",
@@ -31005,7 +31292,7 @@
       ]
     },
     {
-      "id": "ev_0572",
+      "id": "ev_0578",
       "personIds": [
         "p_304",
         "p_300",
@@ -31028,7 +31315,7 @@
       ]
     },
     {
-      "id": "ev_0573",
+      "id": "ev_0579",
       "personIds": [
         "p_272",
         "p_273",
@@ -31051,7 +31338,7 @@
       ]
     },
     {
-      "id": "ev_0574",
+      "id": "ev_0580",
       "personIds": [
         "p_340",
         "p_309",
@@ -31074,7 +31361,7 @@
       ]
     },
     {
-      "id": "ev_0575",
+      "id": "ev_0581",
       "personIds": [
         "p_311"
       ],
@@ -31095,7 +31382,7 @@
       ]
     },
     {
-      "id": "ev_0576",
+      "id": "ev_0582",
       "personIds": [
         "p_166",
         "p_190",
@@ -31119,7 +31406,7 @@
       ]
     },
     {
-      "id": "ev_0577",
+      "id": "ev_0583",
       "personIds": [
         "p_167"
       ],
@@ -31140,7 +31427,7 @@
       ]
     },
     {
-      "id": "ev_0578",
+      "id": "ev_0584",
       "personIds": [
         "p_343"
       ],
@@ -31161,7 +31448,7 @@
       ]
     },
     {
-      "id": "ev_0579",
+      "id": "ev_0585",
       "personIds": [
         "p_094"
       ],
@@ -31182,7 +31469,7 @@
       ]
     },
     {
-      "id": "ev_0580",
+      "id": "ev_0586",
       "personIds": [
         "p_105"
       ],
@@ -31203,7 +31490,7 @@
       ]
     },
     {
-      "id": "ev_0581",
+      "id": "ev_0587",
       "personIds": [
         "p_200",
         "p_199",
@@ -31227,7 +31514,7 @@
       ]
     },
     {
-      "id": "ev_0582",
+      "id": "ev_0588",
       "personIds": [
         "p_317",
         "p_318"
@@ -31249,7 +31536,7 @@
       ]
     },
     {
-      "id": "ev_0583",
+      "id": "ev_0589",
       "personIds": [
         "p_058",
         "p_059",
@@ -31272,7 +31559,7 @@
       ]
     },
     {
-      "id": "ev_0584",
+      "id": "ev_0590",
       "personIds": [
         "p_118"
       ],
@@ -31293,7 +31580,7 @@
       ]
     },
     {
-      "id": "ev_0585",
+      "id": "ev_0591",
       "personIds": [
         "p_118",
         "p_117"
@@ -31315,7 +31602,7 @@
       ]
     },
     {
-      "id": "ev_0586",
+      "id": "ev_0592",
       "personIds": [
         "p_214"
       ],
@@ -31336,7 +31623,7 @@
       ]
     },
     {
-      "id": "ev_0587",
+      "id": "ev_0593",
       "personIds": [
         "p_037",
         "p_033"
@@ -31358,7 +31645,7 @@
       ]
     },
     {
-      "id": "ev_0588",
+      "id": "ev_0594",
       "personIds": [
         "p_035"
       ],
@@ -31379,7 +31666,7 @@
       ]
     },
     {
-      "id": "ev_0589",
+      "id": "ev_0595",
       "personIds": [
         "p_050"
       ],
@@ -31400,7 +31687,7 @@
       ]
     },
     {
-      "id": "ev_0590",
+      "id": "ev_0596",
       "personIds": [
         "p_044",
         "p_051",
@@ -31424,7 +31711,7 @@
       ]
     },
     {
-      "id": "ev_0591",
+      "id": "ev_0597",
       "personIds": [
         "p_046",
         "p_053",
@@ -31448,7 +31735,7 @@
       ]
     },
     {
-      "id": "ev_0592",
+      "id": "ev_0598",
       "personIds": [
         "p_117"
       ],
@@ -31469,7 +31756,7 @@
       ]
     },
     {
-      "id": "ev_0593",
+      "id": "ev_0599",
       "personIds": [
         "p_079",
         "p_080",
@@ -31493,7 +31780,7 @@
       ]
     },
     {
-      "id": "ev_0594",
+      "id": "ev_0600",
       "personIds": [
         "p_101",
         "p_098"
@@ -31515,7 +31802,7 @@
       ]
     },
     {
-      "id": "ev_0595",
+      "id": "ev_0601",
       "personIds": [
         "p_023",
         "p_024",
@@ -31538,7 +31825,7 @@
       ]
     },
     {
-      "id": "ev_0596",
+      "id": "ev_0602",
       "personIds": [
         "p_103",
         "p_023",
@@ -31562,7 +31849,7 @@
       ]
     },
     {
-      "id": "ev_0597",
+      "id": "ev_0603",
       "personIds": [
         "p_104"
       ],
@@ -31583,7 +31870,7 @@
       ]
     },
     {
-      "id": "ev_0598",
+      "id": "ev_0604",
       "personIds": [
         "p_109",
         "p_111",
@@ -31607,7 +31894,7 @@
       ]
     },
     {
-      "id": "ev_0599",
+      "id": "ev_0605",
       "personIds": [
         "p_109"
       ],
@@ -31628,7 +31915,7 @@
       ]
     },
     {
-      "id": "ev_0600",
+      "id": "ev_0606",
       "personIds": [
         "p_286",
         "p_287",
@@ -31651,7 +31938,7 @@
       ]
     },
     {
-      "id": "ev_0601",
+      "id": "ev_0607",
       "personIds": [
         "p_274",
         "p_275",
@@ -31674,7 +31961,7 @@
       ]
     },
     {
-      "id": "ev_0602",
+      "id": "ev_0608",
       "personIds": [
         "p_274",
         "p_275"
@@ -31696,7 +31983,7 @@
       ]
     },
     {
-      "id": "ev_0603",
+      "id": "ev_0609",
       "personIds": [
         "p_274",
         "p_275",
@@ -31720,7 +32007,7 @@
       ]
     },
     {
-      "id": "ev_0604",
+      "id": "ev_0610",
       "personIds": [
         "p_284",
         "p_285",
@@ -31744,7 +32031,7 @@
       ]
     },
     {
-      "id": "ev_0605",
+      "id": "ev_0611",
       "personIds": [
         "p_290",
         "p_291",
@@ -31767,7 +32054,7 @@
       ]
     },
     {
-      "id": "ev_0606",
+      "id": "ev_0612",
       "personIds": [
         "p_290",
         "p_291",
@@ -31791,7 +32078,7 @@
       ]
     },
     {
-      "id": "ev_0607",
+      "id": "ev_0613",
       "personIds": [
         "p_269"
       ],
@@ -31812,7 +32099,7 @@
       ]
     },
     {
-      "id": "ev_0608",
+      "id": "ev_0614",
       "personIds": [
         "p_195",
         "p_312",
@@ -31835,7 +32122,7 @@
       ]
     },
     {
-      "id": "ev_0609",
+      "id": "ev_0615",
       "personIds": [
         "p_199"
       ],
@@ -31856,7 +32143,7 @@
       ]
     },
     {
-      "id": "ev_0610",
+      "id": "ev_0616",
       "personIds": [
         "p_197",
         "p_200",
@@ -31879,7 +32166,7 @@
       ]
     },
     {
-      "id": "ev_0611",
+      "id": "ev_0617",
       "personIds": [
         "p_193"
       ],
@@ -31900,7 +32187,7 @@
       ]
     },
     {
-      "id": "ev_0612",
+      "id": "ev_0618",
       "personIds": [
         "p_200",
         "p_199",
@@ -31924,7 +32211,7 @@
       ]
     },
     {
-      "id": "ev_0613",
+      "id": "ev_0619",
       "personIds": [
         "p_202"
       ],
@@ -31945,7 +32232,7 @@
       ]
     },
     {
-      "id": "ev_0614",
+      "id": "ev_0620",
       "personIds": [
         "p_315"
       ],
@@ -31966,7 +32253,7 @@
       ]
     },
     {
-      "id": "ev_0615",
+      "id": "ev_0621",
       "personIds": [
         "p_317"
       ],
@@ -31987,7 +32274,7 @@
       ]
     },
     {
-      "id": "ev_0616",
+      "id": "ev_0622",
       "personIds": [
         "p_210"
       ],
@@ -32008,7 +32295,7 @@
       ]
     },
     {
-      "id": "ev_0617",
+      "id": "ev_0623",
       "personIds": [
         "p_096",
         "p_025"
@@ -32030,7 +32317,7 @@
       ]
     },
     {
-      "id": "ev_0618",
+      "id": "ev_0624",
       "personIds": [
         "p_025",
         "p_185",
@@ -32054,7 +32341,7 @@
       ]
     },
     {
-      "id": "ev_0619",
+      "id": "ev_0625",
       "personIds": [
         "p_094",
         "p_168"
@@ -32076,7 +32363,7 @@
       ]
     },
     {
-      "id": "ev_0620",
+      "id": "ev_0626",
       "personIds": [
         "p_094"
       ],
@@ -32097,7 +32384,7 @@
       ]
     },
     {
-      "id": "ev_0621",
+      "id": "ev_0627",
       "personIds": [
         "p_025",
         "p_185",
@@ -32120,7 +32407,7 @@
       ]
     },
     {
-      "id": "ev_0622",
+      "id": "ev_0628",
       "personIds": [
         "p_019"
       ],
@@ -32141,7 +32428,7 @@
       ]
     },
     {
-      "id": "ev_0623",
+      "id": "ev_0629",
       "personIds": [
         "p_010",
         "p_020"
@@ -32163,7 +32450,7 @@
       ]
     },
     {
-      "id": "ev_0624",
+      "id": "ev_0630",
       "personIds": [
         "p_019",
         "p_020"
@@ -32185,7 +32472,7 @@
       ]
     },
     {
-      "id": "ev_0625",
+      "id": "ev_0631",
       "personIds": [
         "p_019",
         "p_020",
@@ -32209,7 +32496,7 @@
       ]
     },
     {
-      "id": "ev_0626",
+      "id": "ev_0632",
       "personIds": [
         "p_168"
       ],
@@ -32230,7 +32517,7 @@
       ]
     },
     {
-      "id": "ev_0627",
+      "id": "ev_0633",
       "personIds": [
         "p_019"
       ],
@@ -32251,7 +32538,7 @@
       ]
     },
     {
-      "id": "ev_0628",
+      "id": "ev_0634",
       "personIds": [
         "p_093"
       ],
@@ -32272,7 +32559,7 @@
       ]
     },
     {
-      "id": "ev_0629",
+      "id": "ev_0635",
       "personIds": [
         "p_093",
         "p_168",
@@ -32295,7 +32582,7 @@
       ]
     },
     {
-      "id": "ev_0630",
+      "id": "ev_0636",
       "personIds": [
         "p_167"
       ],
@@ -32316,7 +32603,7 @@
       ]
     },
     {
-      "id": "ev_0631",
+      "id": "ev_0637",
       "personIds": [
         "p_189"
       ],
@@ -32337,7 +32624,7 @@
       ]
     },
     {
-      "id": "ev_0632",
+      "id": "ev_0638",
       "personIds": [
         "p_166"
       ],
@@ -32358,7 +32645,7 @@
       ]
     },
     {
-      "id": "ev_0633",
+      "id": "ev_0639",
       "personIds": [
         "p_163"
       ],
@@ -32379,7 +32666,7 @@
       ]
     },
     {
-      "id": "ev_0634",
+      "id": "ev_0640",
       "personIds": [
         "p_163"
       ],
@@ -32400,7 +32687,7 @@
       ]
     },
     {
-      "id": "ev_0635",
+      "id": "ev_0641",
       "personIds": [
         "p_186"
       ],
@@ -32421,7 +32708,7 @@
       ]
     },
     {
-      "id": "ev_0636",
+      "id": "ev_0642",
       "personIds": [
         "p_093"
       ],
@@ -32442,7 +32729,7 @@
       ]
     },
     {
-      "id": "ev_0637",
+      "id": "ev_0643",
       "personIds": [
         "p_187",
         "p_186",
@@ -32465,7 +32752,7 @@
       ]
     },
     {
-      "id": "ev_0638",
+      "id": "ev_0644",
       "personIds": [
         "p_021"
       ],
@@ -32486,7 +32773,7 @@
       ]
     },
     {
-      "id": "ev_0639",
+      "id": "ev_0645",
       "personIds": [
         "p_021"
       ],
@@ -32507,7 +32794,7 @@
       ]
     },
     {
-      "id": "ev_0640",
+      "id": "ev_0646",
       "personIds": [
         "p_206"
       ],
@@ -32528,7 +32815,7 @@
       ]
     },
     {
-      "id": "ev_0641",
+      "id": "ev_0647",
       "personIds": [
         "p_169"
       ],
@@ -32549,7 +32836,7 @@
       ]
     },
     {
-      "id": "ev_0642",
+      "id": "ev_0648",
       "personIds": [
         "p_169"
       ],
@@ -32570,7 +32857,7 @@
       ]
     },
     {
-      "id": "ev_0643",
+      "id": "ev_0649",
       "personIds": [
         "p_117",
         "p_118"
@@ -32592,7 +32879,7 @@
       ]
     },
     {
-      "id": "ev_0644",
+      "id": "ev_0650",
       "personIds": [
         "p_118"
       ],
@@ -32613,7 +32900,7 @@
       ]
     },
     {
-      "id": "ev_0645",
+      "id": "ev_0651",
       "personIds": [
         "p_118"
       ],
@@ -32634,7 +32921,7 @@
       ]
     },
     {
-      "id": "ev_0646",
+      "id": "ev_0652",
       "personIds": [
         "p_117"
       ],
@@ -32655,7 +32942,7 @@
       ]
     },
     {
-      "id": "ev_0647",
+      "id": "ev_0653",
       "personIds": [
         "p_119"
       ],
@@ -32676,7 +32963,7 @@
       ]
     },
     {
-      "id": "ev_0648",
+      "id": "ev_0654",
       "personIds": [
         "p_118"
       ],
@@ -32697,7 +32984,7 @@
       ]
     },
     {
-      "id": "ev_0649",
+      "id": "ev_0655",
       "personIds": [
         "p_118"
       ],
@@ -32718,7 +33005,7 @@
       ]
     },
     {
-      "id": "ev_0650",
+      "id": "ev_0656",
       "personIds": [
         "p_048"
       ],
@@ -32739,7 +33026,7 @@
       ]
     },
     {
-      "id": "ev_0651",
+      "id": "ev_0657",
       "personIds": [
         "p_105",
         "p_103"
@@ -32761,7 +33048,7 @@
       ]
     },
     {
-      "id": "ev_0652",
+      "id": "ev_0658",
       "personIds": [
         "p_304"
       ],
@@ -32782,7 +33069,7 @@
       ]
     },
     {
-      "id": "ev_0653",
+      "id": "ev_0659",
       "personIds": [
         "p_307",
         "p_340",
@@ -32805,7 +33092,7 @@
       ]
     },
     {
-      "id": "ev_0654",
+      "id": "ev_0660",
       "personIds": [
         "p_329",
         "p_214"
@@ -32827,7 +33114,7 @@
       ]
     },
     {
-      "id": "ev_0655",
+      "id": "ev_0661",
       "personIds": [
         "p_074"
       ],
@@ -32848,7 +33135,7 @@
       ]
     },
     {
-      "id": "ev_0656",
+      "id": "ev_0662",
       "personIds": [
         "p_329"
       ],
@@ -32869,7 +33156,7 @@
       ]
     },
     {
-      "id": "ev_0657",
+      "id": "ev_0663",
       "personIds": [
         "p_039",
         "p_201"
@@ -32891,7 +33178,7 @@
       ]
     },
     {
-      "id": "ev_0658",
+      "id": "ev_0664",
       "personIds": [
         "p_218",
         "p_048"
@@ -32913,7 +33200,7 @@
       ]
     },
     {
-      "id": "ev_0659",
+      "id": "ev_0665",
       "personIds": [
         "p_218"
       ],
@@ -32934,7 +33221,7 @@
       ]
     },
     {
-      "id": "ev_0660",
+      "id": "ev_0666",
       "personIds": [
         "p_128",
         "p_129",
@@ -32958,7 +33245,7 @@
       ]
     },
     {
-      "id": "ev_0661",
+      "id": "ev_0667",
       "personIds": [
         "p_078",
         "p_154",
@@ -32981,7 +33268,7 @@
       ]
     },
     {
-      "id": "ev_0662",
+      "id": "ev_0668",
       "personIds": [
         "p_102"
       ],
@@ -33002,7 +33289,7 @@
       ]
     },
     {
-      "id": "ev_0663",
+      "id": "ev_0669",
       "personIds": [
         "p_281"
       ],
@@ -33023,7 +33310,7 @@
       ]
     },
     {
-      "id": "ev_0664",
+      "id": "ev_0670",
       "personIds": [
         "p_288",
         "p_289",
@@ -33046,7 +33333,7 @@
       ]
     },
     {
-      "id": "ev_0665",
+      "id": "ev_0671",
       "personIds": [
         "p_268"
       ],
@@ -33060,14 +33347,13 @@
         "sortYear": 1950
       },
       "placeId": "pl_063",
-      "description": "Visually verified directly on untouched full-resolution NARA 1950 Census scan EXH-PRI-0339. Enumerates Richard L. Maack (age 19, Never Married, b. Wisconsin, College Student) at Tripp Hall, Gregory House on the University of Wisconsin-Madison campus. Five-point primary GPS identity proof links him to richard_maack_sr (p_268): (1) sole Richard Maack in the entire 1950 Wisconsin Federal Census (ruling out Collinsville IL athlete Rich Maack); (2) full page-by-page 1930/1950 Wittenberg audits (EXH-PRI-0340, EXH-PRI-0341) prove druggist Alfred H. and Esther (Kersten) Maack were the sole Maack household in Wittenberg and had no son yet on April 11, 1930, matching Richard's exact age 19 on April 4, 1950 (b. Apr 1930-Apr 1931); (3) future wife Dorothy J. Dawson (p_269, age 19, src_164) lived at UW-Madison's Delta Delta Delta Sorority House in April 1950 directly alongside Joan M. Kersten (age 20, daughter of Esther Kersten Maack's brother Walter Kersten in 1930 Wittenberg). Elevates richard_maack_sr (p_268) to court-verified primary status.",
       "epistemic": "verified",
       "sourceIds": [
         "src_238"
       ]
     },
     {
-      "id": "ev_0666",
+      "id": "ev_0672",
       "personIds": [
         "p_205",
         "p_204"
@@ -33089,7 +33375,7 @@
       ]
     },
     {
-      "id": "ev_0667",
+      "id": "ev_0673",
       "personIds": [
         "p_212",
         "p_211"
@@ -33111,7 +33397,7 @@
       ]
     },
     {
-      "id": "ev_0668",
+      "id": "ev_0674",
       "personIds": [
         "p_304"
       ],
@@ -33132,7 +33418,7 @@
       ]
     },
     {
-      "id": "ev_0669",
+      "id": "ev_0675",
       "personIds": [
         "p_340",
         "p_341",
@@ -33156,7 +33442,7 @@
       ]
     },
     {
-      "id": "ev_0670",
+      "id": "ev_0676",
       "personIds": [
         "p_113",
         "p_114",
@@ -33179,7 +33465,7 @@
       ]
     },
     {
-      "id": "ev_0671",
+      "id": "ev_0677",
       "personIds": [
         "p_113"
       ],
@@ -33200,7 +33486,7 @@
       ]
     },
     {
-      "id": "ev_0672",
+      "id": "ev_0678",
       "personIds": [
         "p_192"
       ],
@@ -33233,7 +33519,10 @@
       "personIds": [
         "p_090",
         "p_091",
-        "p_087"
+        "p_087",
+        "p_347",
+        "p_348",
+        "p_349"
       ]
     },
     {
@@ -33355,9 +33644,9 @@
     {
       "id": "src_010",
       "title": "The Lalinde Brothers Introduce Football to Cali (Deportivo Cali Founding)",
-      "citation": "Phanor James Eder, Colombia (London: T. Fisher Unwin, 1913, Internet Archive) & Cali Civic Sports Chronicles (1908 – 1912) - Deportivo Cali Historical Chronicle / Joan Grampp Family Archive Email (1 Jun 2025)",
+      "citation": "Phanor James Eder, Colombia (London: T. Fisher Unwin, 1913, Internet Archive) & Cali Civic Sports Chronicles (1908 – 1912) - Deportivo Cali Historical Chronicle / [living relative] Family Archive Email (1 Jun 2025)",
       "tier": "secondary",
-      "archive": "Deportivo Cali Historical Chronicle / Joan Grampp Family Archive Email (1 Jun 2025)",
+      "archive": "Deportivo Cali Historical Chronicle / [living relative] Family Archive Email (1 Jun 2025)",
       "date": "1908 – 1912",
       "url": "https://archive.org/details/colombia00ederiala",
       "personIds": [
@@ -33408,9 +33697,9 @@
     {
       "id": "src_014",
       "title": "Marriage at Cali Cathedral & The 1962 Guavito Runaway Horse Memoir",
-      "citation": "McCormick & Son Obituary & Jan 26, 2026 Family Archive Thread (28 Apr 1962) - La Catedral de San Pedro Apóstol (Cali) & Grandpa Gino's 2005 'Last Marshal' Manuscript",
+      "citation": "McCormick & Son Obituary & Jan 26, 2026 Family Archive Thread (28 Apr 1962) - La Catedral de San Pedro Apóstol (Cali) & Gino Grampp's 2005 'Last Marshal' Manuscript",
       "tier": "secondary",
-      "archive": "La Catedral de San Pedro Apóstol (Cali) & Grandpa Gino's 2005 'Last Marshal' Manuscript",
+      "archive": "La Catedral de San Pedro Apóstol (Cali) & Gino Grampp's 2005 'Last Marshal' Manuscript",
       "date": "28 Apr 1962",
       "url": "https://www.mccormickandson.com/obituaries/gustavo-grampp-ii",
       "personIds": [
@@ -33455,10 +33744,10 @@
     },
     {
       "id": "src_018",
-      "title": "Cryo X Co Radiative Cooling, Grandpa Gino's Oral Archive & The 2026 Wedding",
-      "citation": "ASU Engineering Outstanding Graduate Profile & Family Archive (2022 – 21 Mar 2026) - ASU Fulton Schools Commencement (2022) · Grandpa Gino Oral Transcripts (2024–25) · Scottsdale (2026)",
+      "title": "Cryo X Co Radiative Cooling, Gino Grampp's Oral Archive & The 2026 Wedding",
+      "citation": "ASU Engineering Outstanding Graduate Profile & Family Archive (2022 – 21 Mar 2026) - ASU Fulton Schools Commencement (2022) · Gino Grampp Oral Transcripts (2024–25) · Scottsdale (2026)",
       "tier": "secondary",
-      "archive": "ASU Fulton Schools Commencement (2022) · Grandpa Gino Oral Transcripts (2024–25) · Scottsdale (2026)",
+      "archive": "ASU Fulton Schools Commencement (2022) · Gino Grampp Oral Transcripts (2024–25) · Scottsdale (2026)",
       "date": "2022 – 21 Mar 2026",
       "personIds": [
         "p_014"
@@ -33575,7 +33864,7 @@
     {
       "id": "src_026",
       "title": "Oral History Vault: Papi Gus's WWII Chocó Platinum, Quinine, Atrato U-Boats & OSS Parachute Eggs in Rome",
-      "citation": "Verbatim Oral History Recording - Gustavo 'Gino' Grampp II & [living relative] (Dec 25, 2015) (1941–1944 (Rec. 25 Dec 2015)) - Fourcher Oral History Archive (Recorded 25 Dec 2015 in Corona del Mar by [living relative]; Otter.ai 2025)",
+      "citation": "Verbatim Oral History Recording - Gustavo Eduardo 'Gino' Grampp & [living relative] (Dec 25, 2015) (1941–1944 (Rec. 25 Dec 2015)) - Fourcher Oral History Archive (Recorded 25 Dec 2015 in Corona del Mar by [living relative]; Otter.ai 2025)",
       "tier": "secondary",
       "archive": "Fourcher Oral History Archive (Recorded 25 Dec 2015 in Corona del Mar by [living relative]; Otter.ai 2025)",
       "date": "1941–1944 (Rec. 25 Dec 2015)",
@@ -33604,8 +33893,8 @@
     },
     {
       "id": "src_028",
-      "title": "Grandpa Gino's Written Memoirs: Hacienda García, 'Engordando Vacas', Tío Álvaro & Geneseo",
-      "citation": "Gino Grampp II Written Memoirs (1989, 1994, Mar 22–23, 2000 & Dec 31, 2024) (1994 – 22 Mar 2000) - Fourcher Family Private Archive - Letters to Adriana (1994), Rosemary Loeb (Mar 2000) & 2024 Chronology",
+      "title": "Gino Grampp's Written Memoirs: Hacienda García, 'Engordando Vacas', Tío Álvaro & Geneseo",
+      "citation": "Gustavo Eduardo Grampp Written Memoirs (1989, 1994, Mar 22–23, 2000 & Dec 31, 2024) (1994 – 22 Mar 2000) - Fourcher Family Private Archive - Letters to Adriana (1994), Rosemary Loeb (Mar 2000) & 2024 Chronology",
       "tier": "secondary",
       "archive": "Fourcher Family Private Archive - Letters to Adriana (1994), Rosemary Loeb (Mar 2000) & 2024 Chronology",
       "date": "1994 – 22 Mar 2000",
@@ -33635,7 +33924,7 @@
     {
       "id": "src_030",
       "title": "Oral History Vault: Mosquera's 1858 Remington Revolver, Amita's Victorian Silver Set & Jordan's Bogotá Palace Photo",
-      "citation": "Verbatim Oral History Recordings - Grandpa Gino & Adriana Rose Fourcher (2012 & Feb 4, 2024) (23 Sep 2012 & 4 Feb 2024) - Fourcher Oral History Archive (Recorded 23 Sep 2012 & 4 Feb 2024; Transcribed Jan 2025 via Otter.ai)",
+      "citation": "Verbatim Oral History Recordings - Gino Grampp & Adriana Rose Fourcher (2012 & Feb 4, 2024) (23 Sep 2012 & 4 Feb 2024) - Fourcher Oral History Archive (Recorded 23 Sep 2012 & 4 Feb 2024; Transcribed Jan 2025 via Otter.ai)",
       "tier": "secondary",
       "archive": "Fourcher Oral History Archive (Recorded 23 Sep 2012 & 4 Feb 2024; Transcribed Jan 2025 via Otter.ai)",
       "date": "23 Sep 2012 & 4 Feb 2024",
@@ -33696,8 +33985,8 @@
     },
     {
       "id": "src_034",
-      "title": "Grandpa Gino's 'The Last Marshal Left Town' (SASS #63979) with Abuela Joannie's Red-Pen Edits",
-      "citation": "Grandpa Gino's March 13, 2005 Manuscript + Abuela Joannie & Adriana's Jan 26, 2026 Annotations (13 Mar 2005 (Recalling 1950s)) - Fourcher Family Archive (2005 - GEG - Rendition of The Last Marshall left town story.pdf, pp. 1–7)",
+      "title": "Gino Grampp's 'The Last Marshal Left Town' (SASS #63979) with Abuela Joannie's Red-Pen Edits",
+      "citation": "Gino Grampp's March 13, 2005 Manuscript + Abuela Joannie & Adriana's Jan 26, 2026 Annotations (13 Mar 2005 (Recalling 1950s)) - Fourcher Family Archive (2005 - GEG - Rendition of The Last Marshall left town story.pdf, pp. 1–7)",
       "tier": "secondary",
       "archive": "Fourcher Family Archive (2005 - GEG - Rendition of The Last Marshall left town story.pdf, pp. 1–7)",
       "date": "13 Mar 2005 (Recalling 1950s)",
@@ -33823,7 +34112,7 @@
     },
     {
       "id": "src_041",
-      "title": "Grandpa Gino's Original March 13, 2005 SHOOT Magazine Dispatch ('Gino G' SASS #63979): Tío Walter & Marshal Don Julio Mario",
+      "title": "Gino Grampp's Original March 13, 2005 SHOOT Magazine Dispatch ('Gino G' SASS #63979): Tío Walter & Marshal Don Julio Mario",
       "citation": "2005 - GEG - Rendition of The Last Marshall left town story.pdf (p. 5 Email Printout, Mar 13, 2005) (13 Mar 2005 · 8:18 PM) - Fourcher & Grampp Family Archive - 2005 - GEG - Rendition of The Last Marshall left town story.pdf (pp. 1–7)",
       "tier": "secondary",
       "archive": "Fourcher & Grampp Family Archive - 2005 - GEG - Rendition of The Last Marshall left town story.pdf (pp. 1–7)",
@@ -37506,7 +37795,7 @@
       "category": "document",
       "src": "evidence/scan_02.jpg",
       "mimeType": "image/jpeg",
-      "caption": "Oil Portrait of Emma ('Emita') Cerruti de Grampp Signed 'C. Cei Roma' (Royal Painter Cipriano Cei) (c. 1902 – 1910 · Rome) - Actual family photograph of the Belle Époque oil portrait of 2nd great-grandmother Emma Cerruti de Grampp. Visual inspection of the red signature ('C. Cei Roma') identifies the artist as Cipriano Cei (1864–1922), court painter to King Victor Emmanuel III's royal household - proving Grandpa Gino's Feb 2024 oral memory verbatim!",
+      "caption": "Oil Portrait of Emma ('Emita') Cerruti de Grampp Signed 'C. Cei Roma' (Royal Painter Cipriano Cei) (c. 1902 – 1910 · Rome) - Actual family photograph of the Belle Époque oil portrait of 2nd great-grandmother Emma Cerruti de Grampp. Visual inspection of the red signature ('C. Cei Roma') identifies the artist as Cipriano Cei (1864–1922), court painter to King Victor Emmanuel III's royal household - proving Gino Grampp's Feb 2024 oral memory verbatim!",
       "mentions": [
         "p_027",
         "p_026",
@@ -37578,7 +37867,7 @@
       "category": "document",
       "src": "evidence/scan_05.jpg",
       "mimeType": "image/jpeg",
-      "caption": "Grandpa Gino's 'The Last Marshal Left Town' (SASS #63979) with Abuela Joannie's Red-Pen Edits (13 Mar 2005 (Recalling 1950s)) - Vision-transcribed from a previously unreadable 7-page image PDF! Shows Grandpa Gino's 2005 submission to SHOOT Magazine (under his Single Action Shooting Society alias 'Gino G, SASS #63979') complete with Abuela Joannie's red-ink comma edits - chronicling Columbia grad Tío Walter Eder's 10,000-acre El Guavito ranch and Majordomo Don Julio Mario, who captured 40 armed bandoleros by declaring all town liquor free!",
+      "caption": "Gino Grampp's 'The Last Marshal Left Town' (SASS #63979) with Abuela Joannie's Red-Pen Edits (13 Mar 2005 (Recalling 1950s)) - Vision-transcribed from a previously unreadable 7-page image PDF! Shows Gino Grampp's 2005 submission to SHOOT Magazine (under his Single Action Shooting Society alias 'Gino G, SASS #63979') complete with Abuela Joannie's red-ink comma edits - chronicling Columbia grad Tío Walter Eder's 10,000-acre El Guavito ranch and Majordomo Don Julio Mario, who captured 40 armed bandoleros by declaring all town liquor free!",
       "mentions": [
         "p_014",
         "p_169",
@@ -37772,7 +38061,7 @@
       "category": "document",
       "src": "evidence/scan_12.jpg",
       "mimeType": "image/jpeg",
-      "caption": "Grandpa Gino's Original March 13, 2005 SHOOT Magazine Dispatch ('Gino G' SASS #63979): Tío Walter & Marshal Don Julio Mario (13 Mar 2005 · 8:18 PM) - Pages 5–7 of the full 7-page local PDF preserve Grandpa Gino's unredacted March 13, 2005 email printout from Waukesha ([redacted-contact]) submitting 'The Last Marshal Left Town' to SHOOT Magazine under his Single Action Shooting Society alias 'Gino G, SASS #63979' - documenting El Guavito's 10,000 acres near La Paila/Zarzal and Marshal Don Julio Mario locking 40 La Violencia bandoleros into a railroad cattle car after opening the town's free liquor estanco.",
+      "caption": "Gino Grampp's Original March 13, 2005 SHOOT Magazine Dispatch ('Gino G' SASS #63979): Tío Walter & Marshal Don Julio Mario (13 Mar 2005 · 8:18 PM) - Pages 5–7 of the full 7-page local PDF preserve Gino Grampp's unredacted March 13, 2005 email printout from Waukesha ([redacted-contact]) submitting 'The Last Marshal Left Town' to SHOOT Magazine under his Single Action Shooting Society alias 'Gino G, SASS #63979' - documenting El Guavito's 10,000 acres near La Paila/Zarzal and Marshal Don Julio Mario locking 40 La Violencia bandoleros into a railroad cattle car after opening the town's free liquor estanco.",
       "mentions": [
         "p_014",
         "p_169",
@@ -37891,7 +38180,7 @@
         "pl_001"
       ],
       "summary": "A quiet rhyme runs between your paternal and maternal Midwestern roots: both sides helped build early American broadcasting. In Fort Atkinson, Wisconsin, John and Katherine Urban raised ten children - including your grea",
-      "body": "A quiet rhyme runs between your paternal and maternal Midwestern roots: both sides helped build early American broadcasting. In Fort Atkinson, Wisconsin, John and Katherine Urban raised ten children - including your great-grandmother Rosemary Frances Urban (1915–2006, who married Frederic W. Loeb) and her youngest brother Joseph G. Urban (1921–2013), who returned from World War II Coast Guard service to co-found radio station WEKZ in Monroe, Wisconsin in 1951. Rosemary and Frederic's eldest daughter, Chicago-born Joan Urban Loeb ('Abuela Joannie'), met Cali-born Gustavo Eduardo ('Gino') Grampp II at Iowa State University. Married in Cali's Cathedral on April 28, 1962 - surviving a runaway horse whose rotten bridle snapped at Guavito ranch that same year - Joan and Gino raised Uncle Gino (1963) and your mother Adriana Rose (1965) across Cali, Geneseo (Illinois), Fairhope (Alabama), and Waukesha (Wisconsin).\n\nBack in Southern California, Edwin Fourcher's son [living relative] (born May 12, 1957 in Pacoima) carried the family's media-and-engineering thread into the satellite age: founding Miralite Communications in 1987, leading US–Russia telecom carrier DirectNet in 1992, marrying Adriana in Warner Springs on June 18, 1995, and founding Newport Beach's Bitcentral, Inc. in 2000 - earning a 2017 Emmy® Award for Innovation in TV Newsroom Technology.\n\nBorn December 1, 1999 in Orange County alongside brother Christopher (2002), you extended that three-generation builder's arc into materials physics and software - graduating as ASU Engineering's Spring 2022 Outstanding Graduate, launching Cryo X Co in Tempe to cool surfaces up to 15°F below ambient air under direct sun, transcribing Grandpa Gino's recorded oral histories after his December 21, 2024 passing, and marrying Adrien Nichols in Scottsdale on March 21, 2026.",
+      "body": "A quiet rhyme runs between your paternal and maternal Midwestern roots: both sides helped build early American broadcasting. In Fort Atkinson, Wisconsin, John and Katherine Urban raised ten children - including your great-grandmother Rosemary Frances Urban (1915–2006, who married Frederic W. Loeb) and her youngest brother Joseph G. Urban (1921–2013), who returned from World War II Coast Guard service to co-found radio station WEKZ in Monroe, Wisconsin in 1951. Rosemary and Frederic's eldest daughter, Chicago-born Joan Urban Loeb ('Abuela Joannie'), met Cali-born Gustavo Eduardo ('Gino') Grampp II at Iowa State University. Married in Cali's Cathedral on April 28, 1962 - surviving a runaway horse whose rotten bridle snapped at Guavito ranch that same year - Joan and Gino raised [living relative] (1963) and your mother Adriana Rose (1965) across Cali, Geneseo (Illinois), Fairhope (Alabama), and Waukesha (Wisconsin).\n\nBack in Southern California, Edwin Fourcher's son [living relative] (born May 12, 1957 in Pacoima) carried the family's media-and-engineering thread into the satellite age: founding Miralite Communications in 1987, leading US–Russia telecom carrier DirectNet in 1992, marrying Adriana in Warner Springs on June 18, 1995, and founding Newport Beach's Bitcentral, Inc. in 2000 - earning a 2017 Emmy® Award for Innovation in TV Newsroom Technology.\n\nBorn December 1, 1999 in Orange County alongside brother Christopher (2002), you extended that three-generation builder's arc into materials physics and software - graduating as ASU Engineering's Spring 2022 Outstanding Graduate, launching Cryo X Co in Tempe to cool surfaces up to 15°F below ambient air under direct sun, transcribing Gino Grampp's recorded oral histories after his December 21, 2024 passing, and marrying Adrien Nichols in Scottsdale on March 21, 2026.",
       "citations": [
         "src_017"
       ]
@@ -38087,7 +38376,7 @@
       "id": "m_p_014",
       "personId": "p_014",
       "generation": 3,
-      "personName": "Gustavo Eduardo 'Gino' Grampp II",
+      "personName": "Gustavo Eduardo Grampp",
       "branch": "Grampp-Mosquera",
       "prompt": "Grandma Joan Confirmation Checklist & Walter Eder Columbia Class of 1923 Audit",
       "whatWouldUnlock": "Wave 2 verified Walter Charles ('Wal') Eder's Columbia College Class of 1923 (Zeta Psi, basketball, Senior Committee), Carlos Eder's Jul 15, 1872 Palmira birth, Caldas-Lalinde double sibling marriage, Deportivo Cali 1912 founders, and Florida Historical Quarterly (1963) on Gen. Miller Hallowes. 9 Gino oral items remain flagged for Grandma Joan's firsthand check. Check with Grandma Joan on: (1) Grace Lines voyage, Don Julio's surname & Walter Eder's June 1923 honors / post-1962 death year; (2) Papi Gus's c. 1933 arrival, naturalization & German bonds holder; (3) early-1960s Popayan museum visit, Cipriano Cei portrait backing & Blanca's legal surname order.",
@@ -42866,7 +43155,7 @@
     }
   ],
   "stats": {
-    "totalPeople": 346,
+    "totalPeople": 349,
     "livingRedactedCount": 49,
     "maxGeneration": 20,
     "byGeneration": {
@@ -42887,27 +43176,27 @@
       "15": 6,
       "16": 6,
       "17": 4,
-      "18": 3,
+      "18": 6,
       "19": 4,
       "20": 4
     },
     "byStatus": {
       "living": 49,
       "complete": 142,
-      "partial": 135,
+      "partial": 138,
       "open": 20
     },
     "byEpistemic": {
       "candidate": 69,
       "verified": 150,
-      "strongly_supported": 100,
+      "strongly_supported": 103,
       "documented": 27
     },
     "byCountry": {
       "United States": 114,
       "Colombia": 86,
       "Italy": 18,
-      "Spain": 35,
+      "Spain": 38,
       "Germany": 14,
       "Latvia": 1,
       "Venezuela": 3,
@@ -42923,11 +43212,11 @@
       "1700s": 50,
       "1600s": 15,
       "1500s": 12,
-      "1400s": 4,
+      "1400s": 7,
       "1300s": 6
     },
     "placeCount": 80,
-    "eventCount": 672,
+    "eventCount": 678,
     "mediaCount": 12,
     "sourceCount": 247,
     "mysteryCount": 12,
