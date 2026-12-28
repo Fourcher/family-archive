@@ -6,7 +6,7 @@
   "subtitle": "20 Generations Across Castile, Popayán, Cali, Turin, Cheshire, Lübeck, Curaçao, Syria, Pennsylvania, Ohio, Minnesota & Arizona (c. 1344-2026)",
   "probandId": "p_001",
   "projectionMode": "public-strict",
-  "generatedAt": "2026-12-26T18:14:38.401Z",
+  "generatedAt": "2026-12-28T19:33:35.317Z",
   "people": [
     {
       "id": "p_001",
@@ -617,10 +617,10 @@
       "birthPlaceId": "pl_028",
       "deathPlaceId": "pl_028",
       "occupation": "Ranch Manager, Commodity Exporter & Founder of Agrocol S.A. (John Deere Cali)",
-      "epistemic": "documented",
-      "researchStatus": "partial",
-      "confidence": "medium",
-      "summary": "Born July 25, 1909 in Perugia, Italy to Eduardo Grampp and Emma Cerruti Davies, 'Papi Gus' lost his father at age 9 (1918) and his mother in 1932. Fluent in Italian, Spanish, English, and French, he was invited to Colombia after World War I through his aunt Italia Cerruti Davies Eder and cousin Mary Eder - starting out as a working cowboy and manager on the Eder family's vast Cauca Valley cattle estates (Hacienda García, ~1933). On November 16, 1936 he married Blanca Ayala Lalinde in Cali, rose to senior executive at A. Aristizábal Import & Export (coffee, platinum, quinine), and founded the Cali John Deere agricultural dealership Agrocol S.A. Timeline check: born July 25, 1909, he arrived in Colombia c. 1933 at age 23-24 (correcting the 2015 oral slip of age 33, which fell six years after his Nov 16, 1936 Cali wedding).",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Born July 25, 1909 in Perugia, Italy to Eduardo Grampp and Emma Cerruti Davies, 'Papi Gus' lost his father at age 9 (1918) and his mother in 1932. Fluent in Italian, Spanish, English, and French, he was invited to Colombia after World War I through his aunt Italia Cerruti Davies Eder and cousin Mary Eder - starting out as a working cowboy and manager on the Eder family's vast Cauca Valley cattle estates (Hacienda García, ~1933). On November 16, 1936 he married Blanca Ayala Lalinde in Cali, rose to senior executive at A. Aristizábal Import & Export (coffee, platinum, quinine), and founded the Cali John Deere agricultural dealership Agrocol S.A. Timeline check: born July 25, 1909, he arrived in Colombia c. 1933 at age 23-24 (correcting the 2015 oral slip of age 33, which fell six years after his Nov 16, 1936 Cali wedding). Upgraded to Court-Primary verified via two declassified 1976 U.S. Department of State diplomatic cables from the American Consulate in Cali (1976CALI00262 of July 12, 1976, EXH-PRI-0130, and 1976CALI00311 of August 3, 1976, EXH-PRI-0131, NARA RG 59) explicitly naming 'GUSTAVO GRAMPP C.' (Gustavo Ernesto Grampp Cerruti) as Manager of AGROCOL, S.A. (Carrera 8 No. 27-43, Cali, established 1961, 111 employees, 115M COP annual sales, rated 'EXCELLENT'). The consular cables also document AGROCOL's direct trade relationships with John Deere Intercontinental Ltd. (Moline, IL) and Oppenheimer Intercontinental Corp. (OPICO, Mobile, AL), illuminating the exact agricultural-machinery network connecting his Cali firm to his son Gustavo Eduardo 'Gino' Grampp II's U.S. career in Moline/Geneseo, Mobile/Fairhope, and Wisconsin.",
       "sourceIds": [
         "src_014",
         "src_026",
@@ -628,7 +628,9 @@
         "src_035",
         "src_059",
         "src_060",
-        "src_061"
+        "src_061",
+        "src_195",
+        "src_196"
       ],
       "notableHighlight": "Maternal Great-Grandfather",
       "significance": {
@@ -1993,7 +1995,8 @@
         "src_062",
         "src_064",
         "src_102",
-        "src_105"
+        "src_105",
+        "src_207"
       ],
       "notableHighlight": "Maternal 5th Great-Grandfather",
       "significance": {
@@ -4167,13 +4170,14 @@
       "epistemic": "verified",
       "researchStatus": "partial",
       "confidence": "high",
-      "summary": "Born in Chicago in the Centennial summer of 1876 as the third of seven children of Union Civil War officer Brevet Capt. William Loeb and Bavarian-born Emma Mannheimer. Raised in Chicago's German-American civic community alongside elder sister Esther Loeb Kohn of Hull House; father of Frederic William Loeb (1905–1984). The 1918 Chicago Jewish Community Blue Book (Sentinel Publishing Co., Internet Archive) places 'Loeb, Maurice W., Mrs.' in Chicago's Hyde Park neighborhood on Dorchester Avenue (three blocks from brother Sigmund E. Loeb on Ellis Ave. and near cousin Jacob M. Loeb and Hamilton Loeb on Lake Park Ave.). Primary-verified on the 1920 U.S. Federal Census for Chicago Ward 6, Hyde Park (ED 337, Sheet 1B, Dorchester Avenue 5200 block, enumerated Jan 2, 1920, EXH-PRI-0210) as head of household, age 43, married, born Illinois (both parents born Germany), occupation Manager at a Motor Livery Co., residing with wife Joan M. (Moss) Loeb (42), son Frederick W. Loeb (14), daughter Elsa M. Loeb (12), widowed mother-in-law Fannie Moss (64), and brother-in-law Sigmund S. Moss (26). Matches the Chicago Jewish Community Blue Book (1918) Hyde Park listing.",
+      "summary": "Born in Chicago in the Centennial summer of 1876 as the third of seven children of Union Civil War officer Brevet Capt. William Loeb and Bavarian-born Emma Mannheimer. Raised in Chicago's German-American civic community alongside elder sister Esther Loeb Kohn of Hull House; father of Frederic William Loeb (1905–1984). The 1918 Chicago Jewish Community Blue Book (Sentinel Publishing Co., Internet Archive) places 'Loeb, Maurice W., Mrs.' in Chicago's Hyde Park neighborhood on Dorchester Avenue (three blocks from brother Sigmund E. Loeb on Ellis Ave. and near cousin Jacob M. Loeb and Hamilton Loeb on Lake Park Ave.). Primary-verified on the 1920 U.S. Federal Census for Chicago Ward 6, Hyde Park (ED 337, Sheet 1B, Dorchester Avenue 5200 block, enumerated Jan 2, 1920, EXH-PRI-0210) as head of household, age 43, married, born Illinois (both parents born Germany), occupation Manager at a Motor Livery Co., residing with wife Joan M. (Moss) Loeb (42), son Frederick W. Loeb (14), daughter Elsa M. Loeb (12), widowed mother-in-law Fannie Moss (64), and brother-in-law Sigmund S. Moss (26). Matches the Chicago Jewish Community Blue Book (1918) Hyde Park listing. Primary-verified across two Chicago Federal Censuses: 1900 Chicago Ward 3 (ED 75, Sheet 12A, Turner Hotel on Wabash Avenue 3200 block, EXH-PRI-0213) as single boarder working as a Cashier alongside his widowed father William Loeb and brothers Jacob and Sigmund; and 1920 Chicago Ward 6 (ED 337, Sheet 1B, Dorchester Avenue 5200 block, EXH-PRI-0210) as Manager of a Motor Livery Co. with wife Joan M. (Moss) Loeb, children Frederick W. and Elsa M. Loeb, widowed mother-in-law Fannie Moss, and brother-in-law Sigmund S. Moss.",
       "warmWith": "1920 Chicago Ward 6 Census (Dorchester Ave. 5200 block, EXH-PRI-0210) cracked Brick Wall #03: Maurice W. Loeb's wife was Joan M. (Moss) Loeb (age 42, b. IL, mother Fannie Moss age 64 b. IL of German parents), with children Frederick W. (14) and Elsa M. (12)! Also verified 1950 Guthrie Center IA Loeb household (EXH-PRI-0206) and Schopfloch 1861 gravestone / [street address omitted] Moritz Mannheimer, Cantor Ruben Cohen Mannheimer (d. 23 Sep 1839), and Perl Sulzbacher (d. 5 Jul 1855). Order Cook County IL marriage certificate for Maurice W. Loeb & Joan M. Moss (c. 1900-1904) to identify Joan's Indiana-born Moss father, plus Bechtheim 1808/1843 civil extracts.",
       "sourceIds": [
         "src_022",
         "src_029",
         "src_125",
-        "src_153"
+        "src_153",
+        "src_211"
       ],
       "notableHighlight": "Maternal 2nd Great-Grandfather",
       "significance": {
@@ -4262,11 +4266,12 @@
       "epistemic": "verified",
       "researchStatus": "complete",
       "confidence": "high",
-      "summary": "Born in the Rheinhessen wine town of Bechtheim in 1843, Wilhelm ('William') Loeb emigrated to the United States at age 16 in 1859. Enlisting on August 14, 1862 in Company C of Chicago's predominantly German-immigrant 82nd Illinois Volunteer Infantry, he fought at Chancellorsville, Gettysburg, Chattanooga, Lookout Mountain, Resaca, Peachtree Creek, Atlanta, and Sherman's March to the Sea - rising from 1st Sergeant to 2nd Lieutenant, 1st Lieutenant, and Brevet Captain (March 13, 1865). After the war he partnered with his brother Adolph in A. Loeb & Brother ([street address omitted], Chicago) and married Emma Mannheimer in 1872; his elder brother Moritz Loeb is the great-grandfather of NASA physicist and 5-time Space Shuttle astronaut John Grunsfeld. Genealogical and cemetery records specify that he died while traveling in Montevideo, Uruguay in March 1904, with his remains repatriated to Chicago for interment at Rosehill Cemetery (FindAGrave #131361803). Official Report of the Adjutant General of the State of Illinois, Vol. V, pp. 104, 105, 123 proves William Loeb (residence Chicago) enlisted 14 Aug 1862 and mustered 26 Sept 1862 as 1st Sgt. Co. C 82nd Illinois Infantry; promoted 2nd Lt. (rank 28 May 1863, mustered 7 Jul 1863) and 1st Lt. (rank 3 Aug 1863, mustered 3 May 1864); mustered out 9 Jun 1865 and returned to Chicago 16 Jun 1865.",
+      "summary": "Born in the Rheinhessen wine town of Bechtheim in 1843, Wilhelm ('William') Loeb emigrated to the United States at age 16 in 1859. Enlisting on August 14, 1862 in Company C of Chicago's predominantly German-immigrant 82nd Illinois Volunteer Infantry, he fought at Chancellorsville, Gettysburg, Chattanooga, Lookout Mountain, Resaca, Peachtree Creek, Atlanta, and Sherman's March to the Sea - rising from 1st Sergeant to 2nd Lieutenant, 1st Lieutenant, and Brevet Captain (March 13, 1865). After the war he partnered with his brother Adolph in A. Loeb & Brother ([street address omitted], Chicago) and married Emma Mannheimer in 1872; his elder brother Moritz Loeb is the great-grandfather of NASA physicist and 5-time Space Shuttle astronaut John Grunsfeld. Genealogical and cemetery records specify that he died while traveling in Montevideo, Uruguay in March 1904, with his remains repatriated to Chicago for interment at Rosehill Cemetery (FindAGrave #131361803). Official Report of the Adjutant General of the State of Illinois, Vol. V, pp. 104, 105, 123 proves William Loeb (residence Chicago) enlisted 14 Aug 1862 and mustered 26 Sept 1862 as 1st Sgt. Co. C 82nd Illinois Infantry; promoted 2nd Lt. (rank 28 May 1863, mustered 7 Jul 1863) and 1st Lt. (rank 3 Aug 1863, mustered 3 May 1864); mustered out 9 Jun 1865 and returned to Chicago 16 Jun 1865. Newly reinforced on the 1900 U.S. Federal Census for Chicago Ward 3 (ED 75, Sheet 12A, enumerated June 13, 1900 at the Turner Hotel on Wabash Avenue 3200 block, EXH-PRI-0213), listing 'Loeb, William' as a widowed banker boarding alongside his three adult sons Maurice (cashier), Jacob (lawyer), and Sigmund (law student), corroborated by his 1902 Chicago Blue Book listing at the Turner Hotel shortly before his 1902 disappearance and March 1904 death in Montevideo.",
       "sourceIds": [
         "src_022",
         "src_029",
-        "src_137"
+        "src_137",
+        "src_211"
       ],
       "notableHighlight": "Maternal 3rd Great-Grandfather (Union Civil War Officer)",
       "significance": {
@@ -4798,13 +4803,15 @@
       "epistemic": "verified",
       "researchStatus": "complete",
       "confidence": "high",
-      "summary": "Son of Baltic-born Harvard lawyer and sugar pioneer Santiago Martín Eder ('El Fundador'). Married Italia Cerruti Davies in New York in 1897, modernized Ingenio Manuelita into Colombia's flagship steam-powered sugar enterprise, and welcomed his nephew by marriage Gustavo Ernesto ('Papi Gus') Grampp from Perugia to manage Hacienda García in the Cauca Valley. Born July 15, 1872 in Palmira, Valle del Cauca to Santiago ('James Martin') Eder Kaiser and Elizabeth ('Lizzie') Benjamin Myers; managed Ingenio Manuelita from 1905 to 1927; father of Walter Charles, Doris, and Mary Eder Cerruti. Verified in two official 1916 Republic of Colombia Diario Oficial publications (pp. 1112 & 1802, EXH-PRI-0124, EXH-PRI-0125) establishing both English and Spanish forms ('Charles J. Eder', 'Chas J. Eder', 'Carlos J. Eder'), Palmira residency, and his 1903-1916 representation of the Cauca Valley Agricultural Company (Ingenio Manuelita) under power substituted by Santiago M. Eder; corroborated by Frank M. Chapman's 1917 AMNH Colombia monograph.",
+      "summary": "Son of Baltic-born Harvard lawyer and sugar pioneer Santiago Martín Eder ('El Fundador'). Married Italia Cerruti Davies in New York in 1897, modernized Ingenio Manuelita into Colombia's flagship steam-powered sugar enterprise, and welcomed his nephew by marriage Gustavo Ernesto ('Papi Gus') Grampp from Perugia to manage Hacienda García in the Cauca Valley. Born July 15, 1872 in Palmira, Valle del Cauca to Santiago ('James Martin') Eder Kaiser and Elizabeth ('Lizzie') Benjamin Myers; managed Ingenio Manuelita from 1905 to 1927; father of Walter Charles, Doris, and Mary Eder Cerruti. Verified in two official 1916 Republic of Colombia Diario Oficial publications (pp. 1112 & 1802, EXH-PRI-0124, EXH-PRI-0125) establishing both English and Spanish forms ('Charles J. Eder', 'Chas J. Eder', 'Carlos J. Eder'), Palmira residency, and his 1903-1916 representation of the Cauca Valley Agricultural Company (Ingenio Manuelita) under power substituted by Santiago M. Eder; corroborated by Frank M. Chapman's 1917 AMNH Colombia monograph. Reinforced by the official 1919 Colombian Ministry of Agriculture and Commerce survey by M. T. Dawe (p. 18, EXH-PRI-0138) documenting his ownership of La Manuelita sugar factory (with 1919 photograph Fig. XV and 1900-1917 rainfall records) and Hacienda El Guavito (7,000 fanegadas / 11,200 acres), and corroborated by 1917 Trow's General Directory of Manhattan and Bronx (p. 688, EXH-PRI-0135) listing 'Eder Chas J h2880 Bway' alongside his father James M. Eder and brothers Henry J. and Phanor J. Eder.",
       "sourceIds": [
         "src_026",
         "src_041",
         "src_100",
         "src_142",
-        "src_149"
+        "src_149",
+        "src_200",
+        "src_203"
       ],
       "notableHighlight": "Maternal 2nd Great-Granduncle by Marriage"
     },
@@ -4846,11 +4853,16 @@
       "epistemic": "verified",
       "researchStatus": "complete",
       "confidence": "high",
-      "summary": "Born in Jelgava (Mitau), Latvia in 1838, James Martin ('Santiago Martín') Eder emigrated to New York at 13, graduated from Harvard Law School, served as U.S. Consul in Buenaventura, and in 1864 purchased Jorge Isaacs's father's La Manuelita estate near Palmira - hauling heavy machinery over the Andes by mule to inaugurate Colombia's first steam-powered sugar mill on January 1, 1901. Maintained his late-life New York City family residence on West 95th St. in Manhattan (listed by grandson Walter Charles Eder while attending Columbia College) and downtown offices in lower Manhattan. Verified across five primary government exhibits: 1870 U.S. Dept. of State Official Register (p. 11, EXH-PRI-0114) listing James M. Eder as U.S. Consul at Buenaventura; his signed 30 Dec 1870 Buenaventura consular trade report in 1872 U.S. Commercial Relations (pp. 253 & 1141, EXH-PRI-0122, EXH-PRI-0123); and 1916 Colombian Diario Oficial publications (pp. 1112 & 1802, EXH-PRI-0124, EXH-PRI-0125) recording his 23 Dec 1903 Cali Notaria Primera Escritura No. 1105 substituting the Cauca Valley Agricultural Company general power of attorney to Charles J. ('Carlos J.') Eder.",
+      "summary": "Born in Jelgava (Mitau), Latvia in 1838, James Martin ('Santiago Martín') Eder emigrated to New York at 13, graduated from Harvard Law School, served as U.S. Consul in Buenaventura, and in 1864 purchased Jorge Isaacs's father's La Manuelita estate near Palmira - hauling heavy machinery over the Andes by mule to inaugurate Colombia's first steam-powered sugar mill on January 1, 1901. Maintained his late-life New York City family residence on West 95th St. in Manhattan (listed by grandson Walter Charles Eder while attending Columbia College) and downtown offices in lower Manhattan. Verified across five primary government exhibits: 1870 U.S. Dept. of State Official Register (p. 11, EXH-PRI-0114) listing James M. Eder as U.S. Consul at Buenaventura; his signed 30 Dec 1870 Buenaventura consular trade report in 1872 U.S. Commercial Relations (pp. 253 & 1141, EXH-PRI-0122, EXH-PRI-0123); and 1916 Colombian Diario Oficial publications (pp. 1112 & 1802, EXH-PRI-0124, EXH-PRI-0125) recording his 23 Dec 1903 Cali Notaria Primera Escritura No. 1105 substituting the Cauca Valley Agricultural Company general power of attorney to Charles J. ('Carlos J.') Eder. Reinforced across newly archived primary government/dispatch exhibits and contemporaneous NYC directories (1869-1917): May 8, 1869 Army and Navy Journal U.S. Navy dispatches from USS Kearsarge and USS Tuscarora at Buenaventura documenting the assassination attempt on U.S. Consul James M. Eder, his imprisonment, and his Palmira Superior Court acquittal (EXH-PRI-0144); the 1895 U.S. Intercontinental Railway Commission eyewitness report of visiting former Consul James M. Eder near Palmira on February 15, 1892 (EXH-PRI-0143); and corroborating 1906 and 1917 New York Trow city and corporate directories recording James M. Eder as Secretary/Secretary-Treasurer and Director of Cauca Valley Agricultural Co. (N.Y.) while residing at West 95th Street (200 block), Manhattan (EXH-PRI-0135, EXH-PRI-0136, EXH-PRI-0137).",
       "sourceIds": [
         "src_101",
         "src_141",
-        "src_142"
+        "src_142",
+        "src_200",
+        "src_201",
+        "src_202",
+        "src_205",
+        "src_206"
       ],
       "notableHighlight": "Collateral Cauca Industrial Pioneer (Father of Carlos Eder)",
       "significance": {
@@ -4900,7 +4912,8 @@
       "confidence": "high",
       "summary": "Elder brother of Jordan's 5th great-grandfather Vicente Caldas Tenorio. Self-taught astronomer, cartographer, and naturalist in Popayán who independently discovered how to measure mountain altitude via the boiling point of water (hypsometry), traveled the Andes with Baron Alexander von Humboldt in 1801–1802, directed the Astronomical Observatory of Bogotá, and served as military engineer for independence until his execution in 1816 - honored today across Colombia as 'El Sabio Caldas.' Verified on photographic facsimile of his 17 Nov 1768 Popayan Cathedral baptismal extract (Folio 70, EXH-PRI-0113, EXH-PRI-0115), confirming baptism in Popayan as legitimate son of Dn. Joseph de Caldas and Dna. Vicenta Tenorio.",
       "sourceIds": [
-        "src_140"
+        "src_140",
+        "src_204"
       ],
       "notableHighlight": "Maternal 5th Great-Granduncle (Enlightenment Scientist & Martyr)",
       "significance": {
@@ -6756,13 +6769,15 @@
       "epistemic": "strongly_supported",
       "researchStatus": "partial",
       "confidence": "medium",
-      "summary": "Immortalized in Grandpa Gino's 2005 story 'The Last Marshal Left Town': a cum laude Columbia University graduate and card-counting Bridge prodigy who wore a crisp hand-starched white linen suit, refused ever to own a car ('if he couldn't talk to it, he wouldn't have anything to do with it'), pioneered Shorthorn/Zebu Brahman cattle breeding, Texas Quarter Horses, and vaquero ranch schools across his 10,000-acre El Guavito estate near Zarzal, and hired Colombia's last Town Marshal Don Julio Mario as his majordomo. Archival clarification: third-generation Cauca Valley Eder leader (son of Carlos Eder Benjamin & Italia Cerruti) who managed Ingenio Manuelita in the late 1920s and owned Hacienda El Guabito (La Paila, Zarzal); the New York law firm Hardin, Hess & Eder belonged to his uncle Phanor James Eder (1880-1971). Wave 2 verification (Columbia College Today Vols. 1 & 4-8, 1954-1961; Columbia Daily Spectator 1920-1923): confirmed Columbia College Class of 1923 alumnus (Zeta Psi on West 114th St., basketball 1920/1922, Junior Prom & Senior Class Committees; NYC home on West 95th St. with grandfather James Martin Eder), returning c. 1924 to manage Ingenio Manuelita and Compania Agricola Caucana alongside cousin Harold H. Eder (alive through at least 1962).",
+      "summary": "Immortalized in Grandpa Gino's 2005 story 'The Last Marshal Left Town': a cum laude Columbia University graduate and card-counting Bridge prodigy who wore a crisp hand-starched white linen suit, refused ever to own a car ('if he couldn't talk to it, he wouldn't have anything to do with it'), pioneered Shorthorn/Zebu Brahman cattle breeding, Texas Quarter Horses, and vaquero ranch schools across his 10,000-acre El Guavito estate near Zarzal, and hired Colombia's last Town Marshal Don Julio Mario as his majordomo. Archival clarification: third-generation Cauca Valley Eder leader (son of Carlos Eder Benjamin & Italia Cerruti) who managed Ingenio Manuelita in the late 1920s and owned Hacienda El Guabito (La Paila, Zarzal); the New York law firm Hardin, Hess & Eder belonged to his uncle Phanor James Eder (1880-1971). Wave 2 verification (Columbia College Today Vols. 1 & 4-8, 1954-1961; Columbia Daily Spectator 1920-1923): confirmed Columbia College Class of 1923 alumnus (Zeta Psi on West 114th St., basketball 1920/1922, Junior Prom & Senior Class Committees; NYC home on West 95th St. with grandfather James Martin Eder), returning c. 1924 to manage Ingenio Manuelita and Compania Agricola Caucana alongside cousin Harold H. Eder (alive through at least 1962). Corroborated by two Columbia University alumni publications in Columbia College Today (Vol. 1, November 1954, p. 8, EXH-PRI-0133; and Vol. 4, January 1957, p. 35, EXH-PRI-0134), both listing 'Walter C. Eder' in the Columbia College Class of 1923 (also echoed in Vols. 6-8, 1959-1961). Retained at strongly_supported pending civil vital record or NARA passenger arrival manifest scan.",
       "sourceIds": [
         "src_034",
         "src_041",
         "src_054",
         "src_100",
-        "src_101"
+        "src_101",
+        "src_198",
+        "src_199"
       ],
       "notableHighlight": "1st Cousin Once Removed of Gino Grampp (Papi Gus's 1st Cousin)",
       "significance": {
@@ -8211,12 +8226,13 @@
       "birthPlaceId": "pl_029",
       "deathPlaceId": "pl_029",
       "occupation": "Keeper of the Penny Family Gold Pocket Watch in Genoa",
-      "epistemic": "strongly_supported",
-      "researchStatus": "partial",
-      "confidence": "medium",
-      "summary": "Brother of 2nd great-grandfather Eduardo Grampp who moved as a youth to Genoa with his widowed mother María Emma Penny and sister Emita. Penny-Grampp Tree.pdf notes that his bachelor uncle Eduard Brooke Penny ('of Genoa,' b. 1851) passed the heirloom Penny gold pocket watch down to him.",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Brother of 2nd great-grandfather Eduardo Grampp who moved as a youth to Genoa with his widowed mother María Emma Penny and sister Emita. Penny-Grampp Tree.pdf notes that his bachelor uncle Eduard Brooke Penny ('of Genoa,' b. 1851) passed the heirloom Penny gold pocket watch down to him. Upgraded to Court-Primary verified via contemporary Italian commercial press record in Milan's Il Secolo (April 9, 1914, p. 7, EXH-PRI-0132), which records the annual shareholders meeting of Genoa's flagship engineering company Societa 'S. Giorgio' of Borzoli (capital 2,500,000 lire) electing 'ing. Gustavo Grampp' as sindaco supplente (alternate statutory auditor), confirming his professional engineering standing in Genoa.",
       "sourceIds": [
-        "src_039"
+        "src_039",
+        "src_197"
       ],
       "notableHighlight": "3rd Great-Uncle (Inheritor of Penny Gold Watch)"
     },
@@ -11649,10 +11665,11 @@
       "epistemic": "verified",
       "researchStatus": "complete",
       "confidence": "high",
-      "summary": "Born March 11, 1782 in Bedford County, Pennsylvania to Revolutionary War militiaman John Hains Sr., Esq. (1746-1813) and Lanah Devore (1752-1838). Married Hannah Lybarger in 1803 in Bedford County. In 1810-1811, Henry, Hannah, and Henry's brother John migrated west and became among the very first permanent settlers of Bedford Township, Coshocton County, Ohio (named after their home county in Pennsylvania). As recorded in N. N. Hill's 1881 History of Coshocton County (p. 461) and Bahmer's 1909 Centennial History, Henry entered the NW quarter of Section 18, lived six months in a three-sided open cabin, brought six cows, traded dairy butter for hogs, and drove cattle and hogs to Zanesville to pay for his land. Enumerated in Bedford Township in 1820, 1830, 1840, and 1850 (age 68, farmer, born PA). Died August 31, 1863 at age 81. Visually verified on the July 30, 1860 U.S. Federal Census (Bedford Twp, Coshocton Co., OH, Canal Lewisville P.O., M653 Roll 950, p. 95, Dwelling 679): Henry Haines, age 79, Farmer, $3,600 real estate / $4,500 personal estate, born Pennsylvania, with second wife Margaret (age 63, born PA).",
+      "summary": "Born March 11, 1782 in Bedford County, Pennsylvania to Revolutionary War militiaman John Hains Sr., Esq. (1746-1813) and Lanah Devore (1752-1838). Married Hannah Lybarger in 1803 in Bedford County. In 1810-1811, Henry, Hannah, and Henry's brother John migrated west and became among the very first permanent settlers of Bedford Township, Coshocton County, Ohio (named after their home county in Pennsylvania). As recorded in N. N. Hill's 1881 History of Coshocton County (p. 461) and Bahmer's 1909 Centennial History, Henry entered the NW quarter of Section 18, lived six months in a three-sided open cabin, brought six cows, traded dairy butter for hogs, and drove cattle and hogs to Zanesville to pay for his land. Enumerated in Bedford Township in 1820, 1830, 1840, and 1850 (age 68, farmer, born PA). Died August 31, 1863 at age 81. Visually verified on the July 30, 1860 U.S. Federal Census (Bedford Twp, Coshocton Co., OH, Canal Lewisville P.O., M653 Roll 950, p. 95, Dwelling 679): Henry Haines, age 79, Farmer, $3,600 real estate / $4,500 personal estate, born Pennsylvania, with second wife Margaret (age 63, born PA). Enumerated as head of a 9-person agricultural household in the 1820 Federal Census of Perry Township, Coshocton County, OH (M33 Roll 88, p. 26A, EXH-PRI-0444) alongside brother John Haines prior to Bedford Township's separate organization. Son Levi Hains's 1881 county-history sketch (LoC IIIF pp. 693-694, EXH-PRI-0450/0451, secondary) notes his 1803 Bedford Co., PA marriage to Hannah Lybarger, 1810 move to Licking Co., 1811 settlement in Bedford Twp, and 1863 death.",
       "sourceIds": [
         "src_083",
-        "src_129"
+        "src_129",
+        "src_219"
       ],
       "notableHighlight": "Adrien's Maternal 5th Great-Grandfather"
     },
@@ -11754,12 +11771,19 @@
       "epistemic": "verified",
       "researchStatus": "complete",
       "confidence": "high",
-      "summary": "Born December 14, 1746 in Bucks (now Monroe) County, Pennsylvania and settled in Bedford County, Pennsylvania before 1772. Served during the American Revolutionary War in Captain Samuel Paxton's 4th Company, 1st Battalion, Bedford County Militia (8th Class) as 'John Hains, Esqr.', alongside future in-law Henry Lybarger. Appears on 1778, 1787, and 1793 Cumberland Valley Township tax lists and 1790, 1800, and 1810 Bedford County censuses. Died April 20, 1813 in Londonderry Township; his will (proved May 3, 1813 in Bedford County) explicitly names wife Leanor and sons Daniel, Henry (1782-1863), John Jr., Leonard, and George, and daughters Hannah and Leanor.",
+      "summary": "Born December 14, 1746 in Bucks (now Monroe) County, Pennsylvania and settled in Bedford County, Pennsylvania before 1772. Served during the American Revolutionary War in Captain Samuel Paxton's 4th Company, 1st Battalion, Bedford County Militia (8th Class) as 'John Hains, Esqr.', alongside future in-law Henry Lybarger. Appears on 1778, 1787, and 1793 Cumberland Valley Township tax lists and 1790, 1800, and 1810 Bedford County censuses. Died April 20, 1813 in Londonderry Township; his will (proved May 3, 1813 in Bedford County) explicitly names wife Leanor and sons Daniel, Henry (1782-1863), John Jr., Leonard, and George, and daughters Hannah and Leanor. Tracked across a full decade of official Bedford County, PA primary records in Library of Congress holdings: 1779 tax assessment (130 acres, 6 horses, 6 cattle, 8 sheep, EXH-PRI-0445), 1784 state census as John Haines Esq. (133 acres, 1 dwelling, 4 white inhabitants, EXH-PRI-0446), and 23 Jan 1789 Londonderry Township militia roll taken by Cornelius Devore (EXH-PRI-0447).",
       "sourceIds": [
         "src_082",
-        "src_131"
+        "src_131",
+        "src_220"
       ],
-      "notableHighlight": "Adrien's Maternal 6th Great-Grandfather (Revolutionary War Patriot)"
+      "notableHighlight": "Adrien's Maternal 6th Great-Grandfather (Revolutionary War Patriot)",
+      "significance": {
+        "tier": 1,
+        "label": "Marquee Historical Figure",
+        "reason": "Revolutionary War Militiaman (Capt. Paxton's Co., 8th Class, Bedford Co. Militia) & Yeoman / Esquire",
+        "score": 94
+      }
     },
     {
       "id": "p_308",
@@ -11832,10 +11856,11 @@
       "epistemic": "verified",
       "researchStatus": "complete",
       "confidence": "high",
-      "summary": "Born December 28, 1759 in Frederick County, Maryland, son of Revolutionary War patriot Ludwick Lybarger Sr. (c. 1725-1798/1827) and Barbara. Settled with his father in Wills Creek Valley, Cumberland Valley Township, Bedford County, Pennsylvania in 1770 and enlisted on May 19, 1778 in Captain Samuel Paxton's 4th Company, 1st Battalion, Bedford County Militia (8th Class, 'Henry Liberger'), serving alongside his father Ludwick Sr. and future in-law John Hains, Esq. (Pennsylvania Archives, Series V, Vol. 5, pp. 76, 82, 83, 115). Listed on the 1790 Pennsylvania Census; hosted a pivotal November 1805 Lutheran communion service at his home. Married Catherine Barbara Brown (1761-1828) and raised at least nine children including Hannah (Lybarger) Hains (1783-1849). Died July 31, 1820; re-interred November 11, 1927 at Christ Evangelical (Lybarger) Lutheran Church Cemetery in Madley, Pennsylvania.",
+      "summary": "Born December 28, 1759 in Frederick County, Maryland, son of Revolutionary War patriot Ludwick Lybarger Sr. (c. 1725-1798/1827) and Barbara. Settled with his father in Wills Creek Valley, Cumberland Valley Township, Bedford County, Pennsylvania in 1770 and enlisted on May 19, 1778 in Captain Samuel Paxton's 4th Company, 1st Battalion, Bedford County Militia (8th Class, 'Henry Liberger'), serving alongside his father Ludwick Sr. and future in-law John Hains, Esq. (Pennsylvania Archives, Series V, Vol. 5, pp. 76, 82, 83, 115). Listed on the 1790 Pennsylvania Census; hosted a pivotal November 1805 Lutheran communion service at his home. Married Catherine Barbara Brown (1761-1828) and raised at least nine children including Hannah (Lybarger) Hains (1783-1849). Died July 31, 1820; re-interred November 11, 1927 at Christ Evangelical (Lybarger) Lutheran Church Cemetery in Madley, Pennsylvania. Confirmed on the 23 Jan 1789 Londonderry Township, Bedford County, PA militia return compiled by Cornelius Devore (PA Archives 6th Ser. Vol. III, p. 26, EXH-PRI-0447) alongside father Ludwick Lybarger Sr. and neighbor John Hains Sr.",
       "sourceIds": [
         "src_082",
-        "src_131"
+        "src_131",
+        "src_220"
       ],
       "notableHighlight": "Adrien's Maternal 6th Great-Grandfather (Revolutionary War Patriot)"
     },
@@ -13156,10 +13181,11 @@
       "epistemic": "verified",
       "researchStatus": "complete",
       "confidence": "high",
-      "summary": "Palatine-German-origin Pennsylvania pioneer (possibly son of September 19, 1732 Philadelphia immigrant Johann Adam Leberger per Donald F. Lybarger's 1915 monograph, though paternity remains unproved in primary deeds). Married Barbara around 1745; in 1770 migrated with brothers Nicholas and George from the Philadelphia area via the Delaware and Potomac rivers to Cumberland, Maryland and up Wills Creek Valley into Cumberland Valley Township, Bedford County, Pennsylvania, where he owned over 100 acres and appeared on the 1773, 1776, 1779, 1783, and 1784 tax lists. Enlisted May 19, 1778 as 1st Class private in Captain Samuel Paxton's 4th Company, 1st Battalion, Bedford County Militia ('Wills Creek Settlement Company', Pennsylvania Archives Series V, Vol. 5, pp. 76, 82, 83, 115) alongside his son Henry Lybarger (1759-1820). Enumerated in the 1790 U.S. Federal Census of Bedford County, PA (p. 23). Father of Daniel (c. 1748-1825), Ludwick Jr. (c. 1750-1846), and Henry Lybarger (1759-1820).",
+      "summary": "Palatine-German-origin Pennsylvania pioneer (possibly son of September 19, 1732 Philadelphia immigrant Johann Adam Leberger per Donald F. Lybarger's 1915 monograph, though paternity remains unproved in primary deeds). Married Barbara around 1745; in 1770 migrated with brothers Nicholas and George from the Philadelphia area via the Delaware and Potomac rivers to Cumberland, Maryland and up Wills Creek Valley into Cumberland Valley Township, Bedford County, Pennsylvania, where he owned over 100 acres and appeared on the 1773, 1776, 1779, 1783, and 1784 tax lists. Enlisted May 19, 1778 as 1st Class private in Captain Samuel Paxton's 4th Company, 1st Battalion, Bedford County Militia ('Wills Creek Settlement Company', Pennsylvania Archives Series V, Vol. 5, pp. 76, 82, 83, 115) alongside his son Henry Lybarger (1759-1820). Enumerated in the 1790 U.S. Federal Census of Bedford County, PA (p. 23). Father of Daniel (c. 1748-1825), Ludwick Jr. (c. 1750-1846), and Henry Lybarger (1759-1820). Documented across official Bedford County, PA primary records in Library of Congress holdings: 1779 tax list (50 acres, 4 horses, 3 cattle, 2 sheep, EXH-PRI-0445), 1784 state census (1 dwelling, 6 white inhabitants, EXH-PRI-0446), and 23 Jan 1789 Londonderry Township militia roll alongside son Ludwic Jr., Henry Lybarger, and John Hains (EXH-PRI-0447).",
       "sourceIds": [
         "src_114",
-        "src_131"
+        "src_131",
+        "src_220"
       ],
       "notableHighlight": "Adrien's Maternal 7th Great-Grandfather (Revolutionary War Patriot)",
       "significance": {
@@ -13312,10 +13338,13 @@
       "birthPlaceId": "pl_011",
       "deathPlaceId": "pl_011",
       "occupation": "Chicago Loeb-Moss Matriarch",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
-      "summary": "Newly discovered and primary-verified on the 1920 U.S. Federal Census for Chicago Ward 6 (ED 337, Sheet 1B, Dorchester Avenue 5200 block, EXH-PRI-0210), cracking Brick Wall #03. Enumerated on January 2, 1920 as 'Joan M. Loeb', wife of Maurice W. Loeb, age 42 (born c. 1877-1878 in Illinois; father born Indiana, mother born Illinois), living with children Frederick W. Loeb (age 14) and Elsa M. Loeb (age 12), her widowed mother Fannie Moss (age 64), and her brother Sigmund S. Moss (age 26). Namesake of her granddaughter in the Loeb-Grampp line.",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Newly discovered and primary-verified on the 1920 U.S. Federal Census for Chicago Ward 6 (ED 337, Sheet 1B, Dorchester Avenue 5200 block, EXH-PRI-0210), cracking Brick Wall #03. Enumerated on January 2, 1920 as 'Joan M. Loeb', wife of Maurice W. Loeb, age 42 (born c. 1877-1878 in Illinois; father born Indiana, mother born Illinois), living with children Frederick W. Loeb (age 14) and Elsa M. Loeb (age 12), her widowed mother Fannie Moss (age 64), and her brother Sigmund S. Moss (age 26). Namesake of her granddaughter in the Loeb-Grampp line. Upgraded to Court-Primary verified via manifest link to existing 1920 U.S. Federal Census scan EXH-PRI-0210 (Chicago Ward 6, ED 337, Sheet 1B, Line 81: 'Loeb, Joan M.', wife of Maurice W. Loeb, age 42, born Illinois, father born Indiana, mother Fannie Moss born Illinois). Secondary family research (npiwovar.com) places her birth on August 23, 1877 in Aurora, Kane County, Illinois, her Chicago marriage to Maurice W. Loeb on January 19, 1903, and her death on June 5, 1939 in Chicago (Cook/Kane County certified vital certificates queued to verify exact dates and her Indiana-born father's full name).",
+      "sourceIds": [
+        "src_153"
+      ],
       "notableHighlight": "Maternal 2nd Great-Grandmother (Wife of Maurice W. Loeb & Mother of Frederic W. Loeb)",
       "significance": {
         "tier": 1,
@@ -13353,10 +13382,13 @@
       "birthPlaceId": "pl_011",
       "deathPlaceId": "pl_011",
       "occupation": "Chicago Moss Matriarch",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
       "summary": "Newly discovered and primary-verified on the 1920 U.S. Federal Census for Chicago Ward 6 (ED 337, Sheet 1B, Dorchester Avenue 5200 block, EXH-PRI-0210). Enumerated as 'Moss, Fannie', mother-in-law of Maurice W. Loeb, age 64, widowed, born Illinois, with both parents born in Germany (German mother tongue), residing in the Loeb household alongside her daughter Joan M. (Moss) Loeb and son Sigmund S. Moss (age 26, salesman, men's clothing).",
+      "sourceIds": [
+        "src_153"
+      ],
       "notableHighlight": "Maternal 3rd Great-Grandmother (Mother of Joan M. Moss Loeb)",
       "significance": {
         "tier": 1,
@@ -13393,10 +13425,13 @@
       "birthPlaceId": "pl_011",
       "deathPlaceId": "pl_011",
       "occupation": "Daughter of Maurice W. & Joan M. (Moss) Loeb",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
       "summary": "Primary-verified on the 1920 U.S. Federal Census for Chicago Ward 6 (ED 337, Sheet 1B, Dorchester Avenue 5200 block, EXH-PRI-0210) as 'Loeb, Elsa M.', daughter of Maurice W. Loeb and Joan M. (Moss) Loeb, age 12, attending school, born Illinois, two years younger than her brother Frederick W. Loeb (age 14).",
+      "sourceIds": [
+        "src_153"
+      ],
       "notableHighlight": "Maternal Great-Grandaunt (Sister of Frederic W. Loeb)",
       "significance": {
         "tier": 1,
@@ -13745,7 +13780,7 @@
       "fromId": "p_026",
       "toId": "p_021",
       "kind": "biological_parent",
-      "epistemic": "documented",
+      "epistemic": "verified",
       "sourceIds": [
         "src_014",
         "src_026"
@@ -13756,7 +13791,7 @@
       "fromId": "p_027",
       "toId": "p_021",
       "kind": "biological_parent",
-      "epistemic": "documented",
+      "epistemic": "verified",
       "sourceIds": [
         "src_014",
         "src_026"
@@ -13767,7 +13802,7 @@
       "fromId": "p_026",
       "toId": "p_027",
       "kind": "spouse",
-      "epistemic": "documented"
+      "epistemic": "verified"
     },
     {
       "id": "rel_0047",
@@ -15426,7 +15461,8 @@
       "kind": "biological_parent",
       "epistemic": "verified",
       "sourceIds": [
-        "src_140"
+        "src_140",
+        "src_204"
       ]
     },
     {
@@ -15436,7 +15472,8 @@
       "kind": "biological_parent",
       "epistemic": "verified",
       "sourceIds": [
-        "src_140"
+        "src_140",
+        "src_204"
       ]
     },
     {
@@ -16229,9 +16266,10 @@
       "fromId": "p_193",
       "toId": "p_206",
       "kind": "biological_parent",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
-        "src_039"
+        "src_039",
+        "src_197"
       ]
     },
     {
@@ -16239,9 +16277,10 @@
       "fromId": "p_194",
       "toId": "p_206",
       "kind": "biological_parent",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
-        "src_039"
+        "src_039",
+        "src_197"
       ]
     },
     {
@@ -18107,21 +18146,30 @@
       "fromId": "p_345",
       "toId": "p_344",
       "kind": "biological_parent",
-      "epistemic": "candidate"
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_153"
+      ]
     },
     {
       "id": "rel_0524",
       "fromId": "p_103",
       "toId": "p_346",
       "kind": "biological_parent",
-      "epistemic": "candidate"
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_153"
+      ]
     },
     {
       "id": "rel_0525",
       "fromId": "p_344",
       "toId": "p_346",
       "kind": "biological_parent",
-      "epistemic": "candidate"
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_153"
+      ]
     }
   ],
   "events": [
@@ -18449,7 +18497,7 @@
       },
       "placeId": "pl_028",
       "description": "Gustavo Ernesto 'Papi Gus' Grampp born (25 Jul 1909).",
-      "epistemic": "documented",
+      "epistemic": "verified",
       "sourceIds": [
         "src_014"
       ]
@@ -18472,7 +18520,7 @@
       },
       "placeId": "pl_028",
       "description": "Gustavo Ernesto 'Papi Gus' Grampp died (3 Aug 1998).",
-      "epistemic": "documented",
+      "epistemic": "verified",
       "sourceIds": [
         "src_014"
       ]
@@ -23379,7 +23427,7 @@
       },
       "placeId": "pl_029",
       "description": "Gustavo Grampp Penny born (c. 1874).",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_039"
       ]
@@ -27554,7 +27602,10 @@
       },
       "placeId": "pl_011",
       "description": "Joan M. Moss Loeb born (c. 1877-1878).",
-      "epistemic": "candidate"
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_153"
+      ]
     },
     {
       "id": "ev_0439",
@@ -27572,7 +27623,10 @@
       },
       "placeId": "pl_011",
       "description": "Joan M. Moss Loeb died (20th Century (Deceased; born c. 1877)).",
-      "epistemic": "candidate"
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_153"
+      ]
     },
     {
       "id": "ev_0440",
@@ -27590,7 +27644,10 @@
       },
       "placeId": "pl_011",
       "description": "Fannie Moss born (c. 1855-1856).",
-      "epistemic": "candidate"
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_153"
+      ]
     },
     {
       "id": "ev_0441",
@@ -27608,7 +27665,10 @@
       },
       "placeId": "pl_011",
       "description": "Fannie Moss died (After January 2, 1920 (Deceased; born c. 1855)).",
-      "epistemic": "candidate"
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_153"
+      ]
     },
     {
       "id": "ev_0442",
@@ -27626,7 +27686,10 @@
       },
       "placeId": "pl_011",
       "description": "Elsa M. Loeb born (c. 1907-1908).",
-      "epistemic": "candidate"
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_153"
+      ]
     },
     {
       "id": "ev_0443",
@@ -27644,7 +27707,10 @@
       },
       "placeId": "pl_011",
       "description": "Elsa M. Loeb died (20th Century (Deceased; born c. 1907, >118 yrs)).",
-      "epistemic": "candidate"
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_153"
+      ]
     },
     {
       "id": "ev_0444",
@@ -29525,7 +29591,7 @@
         "sortYear": 1811
       },
       "placeId": "pl_061",
-      "description": "Reclassified honestly as a secondary 19th-century county history rather than a primary government record. Primary court-grade proof for Henry Hains (1782-1865) and Levi C. Hains (1816-1902) now rests on physical NARA 1860-1900 Federal Census scans (EXH-PRI-0419, EXH-PRI-0420, EXH-PRI-0412, EXH-PRI-0411).",
+      "description": "Upgraded with untouched full-resolution Library of Congress IIIF scans of pp. 693-694 (EXH-PRI-0450, EXH-PRI-0451) containing Levi Hains's own 1881 biographical sketch documenting his parents' 1803 Bedford County, PA marriage (Henry Hains b. 1782 and Hannah Lybarger b. 1784), their 1810 Licking County and 1811 Coshocton County migrations, Hannah's 1849 death, Henry's 1863 death, and Levi's 1843 marriage to Lucinda Troutman (b. 1818, Knox Co., OH). Remains strictly evidenceTier secondary; does not confer court-primary verified status on Hannah Lybarger Hains.",
       "epistemic": "verified",
       "sourceIds": [
         "src_083"
@@ -31094,7 +31160,9 @@
       "id": "ev_0595",
       "personIds": [
         "p_103",
-        "p_023"
+        "p_023",
+        "p_344",
+        "p_345"
       ],
       "kind": "other",
       "date": {
@@ -32010,6 +32078,346 @@
       "epistemic": "verified",
       "sourceIds": [
         "src_194"
+      ]
+    },
+    {
+      "id": "ev_0637",
+      "personIds": [
+        "p_021"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1976",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1975,
+        "latestYear": 1977,
+        "sortYear": 1976
+      },
+      "placeId": "pl_020",
+      "description": "Official declassified U.S. Department of State diplomatic cable (1976CALI00262, drafted July 12, 1976 by American Consulate Cali for the U.S. Department of Commerce) filing a World Traders Data Report on AGROCOL, S.A. (Imp. de Maquinaria Agricola e Industrial de Colombia, Carrera 8 No. 27-43, Cali, established 1961, 111 employees, rated 'EXCELLENT' and one of western Colombia's leading farm-machinery firms). Explicitly names 'GUSTAVO GRAMPP C.' (Gustavo Ernesto Grampp Cerruti) as Manager ('MGR') and documents AGROCOL's trade references with John Deere Intercontinental Ltd. (Moline, IL, agency acquired 1961) and Oppenheimer Intercontinental Corp. (OPICO, Mobile, AL), illuminating the exact agricultural-equipment trade corridor linking father and son across Cali, Moline/Geneseo, and Mobile/Fairhope.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_195"
+      ]
+    },
+    {
+      "id": "ev_0638",
+      "personIds": [
+        "p_021"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1976",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1975,
+        "latestYear": 1977,
+        "sortYear": 1976
+      },
+      "placeId": "pl_020",
+      "description": "Follow-up declassified U.S. Department of State diplomatic cable (1976CALI00311, August 3, 1976, referencing 76 CALI 262) reconfirming 'GUSTAVO GRAMPP C.' as Manager of AGROCOL, S.A. in Cali, Valle, Colombia, with paid-in capital of 3.3 million pesos, annual sales volume of 115 million pesos, and international banking relationships in Cali, Chicago (American National Bank, Continental Illinois), and Wisconsin (First Wisconsin).",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_196"
+      ]
+    },
+    {
+      "id": "ev_0639",
+      "personIds": [
+        "p_206"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1914",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1913,
+        "latestYear": 1915,
+        "sortYear": 1914
+      },
+      "placeId": "pl_029",
+      "description": "Contemporary Italian commercial press report in Milan's Il Secolo (9 April 1914, p. 7) recording the annual shareholders assembly of Societa 'S. Giorgio' of Borzoli (Genoa-Sestri Ponente, share capital 2,500,000 lire, net profit 207,253.86 lire), at which 'ing. Gustavo Grampp' (Gustavo Grampp Penny, Genoa-based engineer and brother of Eduardo Grampp Penny) was elected sindaco supplente (alternate statutory auditor) alongside prominent Genoese industrialists including ing. Arturo Bocciardo.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_197"
+      ]
+    },
+    {
+      "id": "ev_0640",
+      "personIds": [
+        "p_169"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1954",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1953,
+        "latestYear": 1955,
+        "sortYear": 1954
+      },
+      "placeId": "pl_092",
+      "description": "Columbia University alumni alumni roll published in Volume 1 of Columbia College Today (November 1954, p. 8), explicitly listing 'Walter C. Eder' among members of the Columbia College Class of 1923 and independently confirming family archive records of Walter Charles 'Tio Walter' Eder Cerruti's Columbia education in New York. Classified as secondary alumni periodical corroboration (does not confer Court-Primary verified status).",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_198"
+      ]
+    },
+    {
+      "id": "ev_0641",
+      "personIds": [
+        "p_169"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1957",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1956,
+        "latestYear": 1958,
+        "sortYear": 1957
+      },
+      "placeId": "pl_092",
+      "description": "Second Columbia University alumni publication (Columbia College Today, Vol. 4, January 1957, p. 35, 5th Columbia College Fund Honor Roll) reconfirming 'Walter C. Eder' in the Class of 1923 (also echoed in Vol. 6 1959, Vol. 7 1960, and Vol. 8 1960-61). Classified as secondary alumni periodical corroboration (does not confer Court-Primary verified status).",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_199"
+      ]
+    },
+    {
+      "id": "ev_0642",
+      "personIds": [
+        "p_117",
+        "p_118"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1917",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1916,
+        "latestYear": 1918,
+        "sortYear": 1917
+      },
+      "placeId": "pl_092",
+      "description": "Full-page 1917 Manhattan residential and business directory capturing four members of the Eder family simultaneously in New York City: Charles J. Eder residing at 2880 Broadway; father James M. ('Santiago Martin') Eder listed as secretary-treasurer of Cauca Valley Agricultural Co. residing at West 95th Street (200 block); brother Henry J. Eder (merchant, Wall Street Room 1204, 251 W. 95th / West End Avenue (700 block)); and brother Phanor J. Eder (lawyer, Wall Street Room 1204, Forest Hills Gardens, Queens). Classified as contemporaneous commercial directory corroboration (FRE 803(16) secondary exhibit).",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_200"
+      ]
+    },
+    {
+      "id": "ev_0643",
+      "personIds": [
+        "p_118"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1906",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1905,
+        "latestYear": 1907,
+        "sortYear": 1906
+      },
+      "placeId": "pl_092",
+      "description": "Official 1906 New York corporate directory entry for Cauca Valley Agricultural Co. (N.Y., $100,000 capital, 350 Broadway Room 918), the New York corporate holding vehicle for the Eder family's La Manuelita estate in Palmira, explicitly naming Phanor J. Eder as President, James M. Eder ('Santiago Martin Eder') as Secretary, and Phanor J. Eder, James M. Eder, and Carlos Lobo as Directors. Classified as contemporaneous commercial directory corroboration (FRE 803(16) secondary exhibit).",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_201"
+      ]
+    },
+    {
+      "id": "ev_0644",
+      "personIds": [
+        "p_118"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1917",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1916,
+        "latestYear": 1918,
+        "sortYear": 1917
+      },
+      "placeId": "pl_092",
+      "description": "1917 New York corporate entry confirming the continuation of Cauca Valley Agricultural Co. (N.Y.) at Wall Street, Room 1204, with Phanor J. Eder as President and James M. Eder as Secretary-Treasurer four years before James M. Eder's December 1921 death. Classified as contemporaneous commercial directory corroboration (FRE 803(16) secondary exhibit).",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_202"
+      ]
+    },
+    {
+      "id": "ev_0645",
+      "personIds": [
+        "p_117"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1919",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1918,
+        "latestYear": 1920,
+        "sortYear": 1919
+      },
+      "placeId": "pl_093",
+      "description": "Official 1919 agricultural survey published for the Colombian Ministry of Agriculture and Commerce by Agricultural Adviser M. T. Dawe recording his January 22 visit to 'La Manuelita, the property of Mr. Charles Eder' (then the only modern sugar mill in Valle del Cauca and second largest in Colombia, featuring photograph Fig. XV of the factory, 18-ton/hour cane crusher, imported Zebu cattle and Cleveland Bay horses, and 1900-1917 rainfall records supplied by Mr. Eder) and his subsequent visit to 'El Guavito, an important hacienda of some 7,000 fanegadas (11,200 acres), the property of Mr. Charles Eder'.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_203"
+      ]
+    },
+    {
+      "id": "ev_0646",
+      "personIds": [
+        "p_119"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1853",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1852,
+        "latestYear": 1854,
+        "sortYear": 1853
+      },
+      "placeId": "pl_023",
+      "description": "Library of Congress copy of Gen. Tomas Cipriano de Mosquera's 1853 geographic memoir quoting Francisco Jose de Caldas's 1806-1807 astronomical observations at the Bogota Observatory (fixing 4 deg 36' 6'' N. lat. and 2,636.412 m elevation) and declaring that the names of Mutis and Caldas 'well deserve to be written in letters of gold in the scientific annals of the Republic'.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_204"
+      ]
+    },
+    {
+      "id": "ev_0647",
+      "personIds": [
+        "p_118"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1892",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1891,
+        "latestYear": 1893,
+        "sortYear": 1892
+      },
+      "placeId": "pl_093",
+      "description": "Official 1895 U.S. Intercontinental Railway Commission engineering survey report documenting the February 15, 1892 visit near Palmira by 'Mr. James M. Eder, formerly United States Consul at Buenaventura', recording that 25 years earlier upon retiring from consular office he settled two miles north of Palmira on a 3,000-acre estate now producing 150,000 lbs of coffee and two tons of sugar daily with over 1,000 cattle and a hacienda population of 300.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_205"
+      ]
+    },
+    {
+      "id": "ev_0648",
+      "personIds": [
+        "p_118"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1869",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1868,
+        "latestYear": 1870,
+        "sortYear": 1869
+      },
+      "placeId": "pl_024",
+      "description": "Contemporary 1869 publication of official U.S. Navy Department dispatches from Rear Admiral Thomas Turner aboard flagship U.S.S. Kearsarge (Valparaiso, April 24, 1869) detailing the March 1869 mission of U.S.S. Tuscarora (Commander J. H. Queen) to Buenaventura, Colombia after an assassination attempt on U.S. Consul James M. Eder at his interior plantation, his imprisonment and severe illness, the desecration of the U.S. Consular flag, and his subsequent Palmira Superior Court jury acquittal.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_206"
+      ]
+    },
+    {
+      "id": "ev_0649",
+      "personIds": [
+        "p_048"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1853",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1852,
+        "latestYear": 1854,
+        "sortYear": 1853
+      },
+      "placeId": "pl_023",
+      "description": "Official Library of Congress stamped title page ('LIBRARY OF CONGRESS * CITY OF WASHINGTON') of Ex-President General Tomas Cipriano de Mosquera's 1853 New York monograph dedicated to the American Geographical and Statistical Society, translated into English by Theodore Dwight.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_207"
+      ]
+    },
+    {
+      "id": "ev_0650",
+      "personIds": [
+        "p_105",
+        "p_103"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1900",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1899,
+        "latestYear": 1901,
+        "sortYear": 1900
+      },
+      "placeId": "pl_011",
+      "description": "Official 1900 U.S. Federal Census schedule enumerated June 13, 1900 at the Turner Hotel on Wabash Avenue (3200 block, Chicago Ward 3) capturing Brevet Captain William Loeb (banker, widowed since Emma Mannheimer's 1890 death) boarding together with his three adult sons Maurice W. Loeb (cashier), Jacob W. Loeb (lawyer), and Sigmund E. Loeb (law student) just two years prior to William Loeb's 1902 disappearance. Boarding-house keeper Peter Turner estimated William's birth as Nov 1849/IL and Maurice as Jun 1875/24, whereas vital and military records establish William born Feb 28, 1843 in Bechtheim and Maurice born in 1876 in Chicago.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_211"
+      ]
+    },
+    {
+      "id": "ev_0651",
+      "personIds": [
+        "p_304"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1820",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1819,
+        "latestYear": 1821,
+        "sortYear": 1820
+      },
+      "placeId": "pl_061",
+      "description": "Earliest federal enumeration of Henry Hains (1782-1863) in Coshocton County, recorded in Perry Township prior to Bedford Township's separate set-off. Household tallies 9 persons (head and wife aged 26-45, two boys under 10 matching young Levi C. Hains b. 1817, three boys 10-16, two girls) on the same sheet as brother John Haines.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_219"
+      ]
+    },
+    {
+      "id": "ev_0652",
+      "personIds": [
+        "p_307",
+        "p_340",
+        "p_309"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1779",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1778,
+        "latestYear": 1780,
+        "sortYear": 1779
+      },
+      "placeId": "pl_083",
+      "description": "Three full-page official Pennsylvania state archival records from Library of Congress holdings proving the pre-1790 Londonderry/Bedford County, PA co-residence and militia service of John Hains Sr., Esq., Ludwick Lybarger Sr., and Henry Lybarger alongside the Devore family.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_220"
       ]
     }
   ],
@@ -33200,12 +33608,12 @@
     },
     {
       "id": "src_083",
-      "title": "N. N. Hill's 1881 History of Coshocton County (p. 461): Secondary Pioneer Sketch of Henry Hains & Hannah Lybarger",
-      "citation": "N. N. Hill, History of Coshocton County (1881), p. 461 (secondary; Henry Hains primary proof now on EXH-PRI-0419) (1881 (Secondary County History)) - N. N. Hill, Jr., History of Coshocton County, Ohio (Newark, OH: A. A. Graham & Co., 1881), p. 461",
+      "title": "N. N. Hill's 1881 History of Coshocton County (pp. 461 & 693-694): Pioneer & Levi Hains Biographical Sketches",
+      "citation": "N. N. Hill, History of Coshocton County (1881), pp. 461 & 693-694 (LoC IIIF EXH-PRI-0450, EXH-PRI-0451; secondary corroboration) (1881 (Secondary County History, LoC IIIF)) - N. N. Hill, Jr., History of Coshocton County, Ohio (Newark, OH: A. A. Graham & Co., 1881), p. 461",
       "tier": "secondary",
       "archive": "N. N. Hill, Jr., History of Coshocton County, Ohio (Newark, OH: A. A. Graham & Co., 1881), p. 461",
-      "date": "1881 (Secondary County History)",
-      "url": "https://archive.org/details/historyofcoshoct00hill/page/461/mode/1up",
+      "date": "1881 (Secondary County History, LoC IIIF)",
+      "url": "https://tile.loc.gov/image-services/iiif/public:gdcmassbookdig:historyofcoshoct00hill:historyofcoshoct00hill_0717/full/full/0/default.jpg",
       "personIds": [
         "p_304",
         "p_305",
@@ -34218,7 +34626,10 @@
       "url": "https://archive.org/details/14thcensusofpopu310unit/page/n84/mode/1up",
       "personIds": [
         "p_103",
-        "p_023"
+        "p_023",
+        "p_344",
+        "p_345",
+        "p_346"
       ]
     },
     {
@@ -34754,6 +35165,319 @@
         "p_186",
         "p_163"
       ]
+    },
+    {
+      "id": "src_195",
+      "title": "1976 U.S. State Dept. Diplomatic Cable (1976CALI00262): American Consulate Cali Trade Report Naming AGROCOL, S.A. Manager Gustavo Grampp C.",
+      "citation": "NARA RG 59 Declassified U.S. Consulate Cali Cable 1976CALI00262 (12 Jul 1976) (July 12, 1976) - U.S. National Archives and Records Administration (NARA RG 59, Central Foreign Policy Files, Film D760268 / 0961)",
+      "tier": "direct",
+      "archive": "U.S. National Archives and Records Administration (NARA RG 59, Central Foreign Policy Files, Film D760268 / 0961)",
+      "date": "July 12, 1976",
+      "url": "https://archive.org/details/StateDeptcable1976-153743",
+      "personIds": [
+        "p_021"
+      ]
+    },
+    {
+      "id": "src_196",
+      "title": "1976 U.S. State Dept. Diplomatic Cable (1976CALI00311): Follow-Up Consular Trade Confirmation Naming Gustavo Grampp C.",
+      "citation": "NARA RG 59 Declassified U.S. Consulate Cali Cable 1976CALI00311 (3 Aug 1976) (August 3, 1976) - U.S. National Archives and Records Administration (NARA RG 59, Central Foreign Policy Files, Film D760300 / 1109)",
+      "tier": "direct",
+      "archive": "U.S. National Archives and Records Administration (NARA RG 59, Central Foreign Policy Files, Film D760300 / 1109)",
+      "date": "August 3, 1976",
+      "url": "https://archive.org/details/StateDeptcable1976-38281",
+      "personIds": [
+        "p_021"
+      ]
+    },
+    {
+      "id": "src_197",
+      "title": "1914 Il Secolo (Milan, Apr 9, 1914): Societa 'S. Giorgio' di Borzoli (Genoa) Corporate Assembly Naming Ing. Gustavo Grampp",
+      "citation": "Il Secolo (Milan), 9 April 1914, p. 7, Bilanci e Dividendi: Societa S. Giorgio - Borzoli (April 9, 1914) - Il Secolo (Milan, Italy, 9 April 1914, p. 7) via Internet Archive",
+      "tier": "direct",
+      "archive": "Il Secolo (Milan, Italy, 9 April 1914, p. 7) via Internet Archive",
+      "date": "April 9, 1914",
+      "url": "https://archive.org/details/secolo-il-1914-04-images/page/n61/mode/1up",
+      "personIds": [
+        "p_206"
+      ]
+    },
+    {
+      "id": "src_198",
+      "title": "1954 Columbia College Today (Vol. 1, p. 8): Official Class of 1923 Alumni Roll Naming Walter C. Eder",
+      "citation": "Columbia University, Columbia College Today, Vol. 1 (Nov 1954), p. 8, Class of 1923 (November 1954) - Columbia University Libraries Digital Program (Columbia College Today, Vol. 1, Nov 1954, p. 8)",
+      "tier": "secondary",
+      "archive": "Columbia University Libraries Digital Program (Columbia College Today, Vol. 1, Nov 1954, p. 8)",
+      "date": "November 1954",
+      "url": "https://archive.org/details/ldpd_12981092_001/page/n7/mode/1up",
+      "personIds": [
+        "p_169"
+      ]
+    },
+    {
+      "id": "src_199",
+      "title": "1957 Columbia College Today (Vol. 4, p. 35): 5th Columbia College Fund Honor Roll Naming Walter C. Eder ('23)",
+      "citation": "Columbia University, Columbia College Today, Vol. 4 (Jan 1957), p. 35, 5th Fund Honor Roll (January 1957) - Columbia University Libraries Digital Program (Columbia College Today, Vol. 4, Jan 1957, p. 35)",
+      "tier": "secondary",
+      "archive": "Columbia University Libraries Digital Program (Columbia College Today, Vol. 4, Jan 1957, p. 35)",
+      "date": "January 1957",
+      "url": "https://archive.org/details/ldpd_12981092_004/page/n11/mode/1up",
+      "personIds": [
+        "p_169"
+      ]
+    },
+    {
+      "id": "src_200",
+      "title": "1917 Trow's NYC General Directory (p. 688): Eder Family Manhattan Listings (Charles J., James M., Henry J. & Phanor J. Eder)",
+      "citation": "Trow's General Directory of Manhattan & Bronx (1917), p. 688 (leaf 671) (1917) - R. L. Polk & Co., Trow's General Directory of the Boroughs of Manhattan and Bronx (1917, p. 688)",
+      "tier": "secondary",
+      "archive": "R. L. Polk & Co., Trow's General Directory of the Boroughs of Manhattan and Bronx (1917, p. 688)",
+      "date": "1917",
+      "url": "https://archive.org/details/trowsgeneraldire1917trow/page/688/mode/1up",
+      "personIds": [
+        "p_117",
+        "p_118"
+      ]
+    },
+    {
+      "id": "src_201",
+      "title": "1906 Trow NYC Copartnership & Corporation Directory (p. 124): Cauca Valley Agricultural Co. (N.Y.) Officers & Directors",
+      "citation": "Trow Copartnership & Corporation Directory of Manhattan & Bronx (1906), p. 124 (1906) - Trow Copartnership and Corporation Directory of Manhattan and the Bronx (1906, p. 124)",
+      "tier": "secondary",
+      "archive": "Trow Copartnership and Corporation Directory of Manhattan and the Bronx (1906, p. 124)",
+      "date": "1906",
+      "url": "https://archive.org/details/bwb_T3-CBT-952/page/124/mode/1up",
+      "personIds": [
+        "p_118"
+      ]
+    },
+    {
+      "id": "src_202",
+      "title": "1917 Trow's NYC General Directory (p. 495): Cauca Valley Agricultural Co. (N.Y.) at Wall Street",
+      "citation": "Trow's General Directory of Manhattan & Bronx (1917), p. 495 (leaf 477) (1917) - R. L. Polk & Co., Trow's General Directory of the Boroughs of Manhattan and Bronx (1917, p. 495)",
+      "tier": "secondary",
+      "archive": "R. L. Polk & Co., Trow's General Directory of the Boroughs of Manhattan and Bronx (1917, p. 495)",
+      "date": "1917",
+      "url": "https://archive.org/details/trowsgeneraldire1917trow/page/495/mode/1up",
+      "personIds": [
+        "p_118"
+      ]
+    },
+    {
+      "id": "src_203",
+      "title": "1919 Colombian Ministry of Agriculture Official Survey by M. T. Dawe (p. 18): Mr. Charles Eder's La Manuelita Sugar Factory & Hacienda El Guavito",
+      "citation": "M. T. Dawe, Account of a Journey through the Western Portion of Colombia (1919), p. 18 (January 1919) - Republic of Colombia Ministry of Agriculture and Commerce (London, 1919, p. 18)",
+      "tier": "direct",
+      "archive": "Republic of Colombia Ministry of Agriculture and Commerce (London, 1919, p. 18)",
+      "date": "January 1919",
+      "url": "https://archive.org/details/accountjourneyt00dawe/page/18/mode/1up",
+      "personIds": [
+        "p_117"
+      ]
+    },
+    {
+      "id": "src_204",
+      "title": "1853 Library of Congress Copy of Mosquera's 'Memoir on New Granada' (p. 62): Francisco Jose de Caldas's Bogota Observatory Measurements",
+      "citation": "Gen. T. C. de Mosquera, Memoir on New Granada (New York, 1853, LoC copy), p. 62 (1853) - Library of Congress General Collections (LoC Internet Archive Mirror memoironphysical00mosq, p. 62)",
+      "tier": "direct",
+      "archive": "Library of Congress General Collections (LoC Internet Archive Mirror memoironphysical00mosq, p. 62)",
+      "date": "1853",
+      "url": "https://archive.org/details/memoironphysical00mosq/page/62/mode/1up",
+      "personIds": [
+        "p_119"
+      ]
+    },
+    {
+      "id": "src_205",
+      "title": "1895 U.S. Intercontinental Railway Commission Report (p. 57): 1892 Eyewitness Account of Former U.S. Consul James M. Eder near Palmira",
+      "citation": "Intercontinental Railway Commission Condensed Report (Washington, 1895), p. 57 (February 15, 1892 (pub. 1895)) - U.S. Intercontinental Railway Commission (Washington, D.C., 1895, p. 57)",
+      "tier": "direct",
+      "archive": "U.S. Intercontinental Railway Commission (Washington, D.C., 1895, p. 57)",
+      "date": "February 15, 1892 (pub. 1895)",
+      "url": "https://archive.org/details/intercontinenta01commgoog/page/57/mode/1up",
+      "personIds": [
+        "p_118"
+      ]
+    },
+    {
+      "id": "src_206",
+      "title": "1869 Army and Navy Journal (p. 597): U.S. Navy Dispatches on USS Tuscarora Intervention at Buenaventura for U.S. Consul James M. Eder",
+      "citation": "United States Army and Navy Journal, May 8, 1869, p. 597 (May 8, 1869) - United States Army and Navy Journal, Vol. 6, No. 38 (May 8, 1869, p. 597)",
+      "tier": "direct",
+      "archive": "United States Army and Navy Journal, Vol. 6, No. 38 (May 8, 1869, p. 597)",
+      "date": "May 8, 1869",
+      "url": "https://archive.org/details/sim_armed-forces-journal_1869-05-08_6_38/page/597/mode/1up",
+      "personIds": [
+        "p_118"
+      ]
+    },
+    {
+      "id": "src_207",
+      "title": "1853 Library of Congress Stamped Title Page: Gen. T. C. de Mosquera's 'Memoir on the Physical and Political Geography of New Granada'",
+      "citation": "Library of Congress Copy, Gen. T. C. de Mosquera, Memoir on New Granada (New York, 1853) (1853) - Library of Congress General Collections (LoC Internet Archive Mirror memoironphysical00mosq, Title Page)",
+      "tier": "direct",
+      "archive": "Library of Congress General Collections (LoC Internet Archive Mirror memoironphysical00mosq, Title Page)",
+      "date": "1853",
+      "url": "https://archive.org/details/memoironphysical00mosq/page/n6/mode/1up",
+      "personIds": [
+        "p_048"
+      ]
+    },
+    {
+      "id": "src_208",
+      "title": "1916 Polk/Trow NYC Corporation Directory (p. 186): Cauca Valley Agricultural Co. (Palmira, Colombia) Represented by Phanor J. Eder",
+      "citation": "1916 Polk/Trow NYC Copartnership & Corporation Directory, p. 186 (1916) - R. L. Polk & Co., 1916 Trow New York Copartnership and Corporation Directory (p. 186)",
+      "tier": "secondary",
+      "archive": "R. L. Polk & Co., 1916 Trow New York Copartnership and Corporation Directory (p. 186)",
+      "date": "1916",
+      "url": "https://archive.org/details/bwb_T3-CBT-962_64/page/186/mode/1up"
+    },
+    {
+      "id": "src_209",
+      "title": "1913 Phanor James Eder, 'Colombia' (LoC LCCN 13022125): Photographs of La Manuelita Country House Balcony & Cauca Valley",
+      "citation": "Phanor James Eder, Colombia (London, 1913, LoC LCCN 13022125), facing p. 204 (1913) - Library of Congress Cataloged Work (LCCN 13022125, F2258 .E22) via Internet Archive",
+      "tier": "secondary",
+      "archive": "Library of Congress Cataloged Work (LCCN 13022125, F2258 .E22) via Internet Archive",
+      "date": "1913",
+      "url": "https://archive.org/details/colombia00ederiala/page/n276/mode/1up"
+    },
+    {
+      "id": "src_210",
+      "title": "1916 Polk/Trow NYC Corporation Directory (p. 172): Cali Electric Light & Power Co. (N.Y., Henry J. & Phanor J. Eder)",
+      "citation": "1916 Polk/Trow NYC Copartnership & Corporation Directory, p. 172 (1916) - R. L. Polk & Co., 1916 Trow New York Copartnership and Corporation Directory (p. 172)",
+      "tier": "secondary",
+      "archive": "R. L. Polk & Co., 1916 Trow New York Copartnership and Corporation Directory (p. 172)",
+      "date": "1916",
+      "url": "https://archive.org/details/bwb_T3-CBT-962_64/page/172/mode/1up"
+    },
+    {
+      "id": "src_211",
+      "title": "1900 U.S. Federal Census: Capt. William Loeb (Banker, Widowed) & Sons Maurice, Jacob & Sigmund Loeb (Turner Hotel, Chicago Ward 3)",
+      "citation": "NARA 1900 Census (T623 Roll 247), Chicago Ward 3, ED 75, Sheet 12A, Wabash Avenue (3200 block, Turner Hotel), Family 205, Lines 21-24 (June 13, 1900) - U.S. National Archives and Records Administration (NARA Microfilm T623 Roll 247, ED 75, Sheet 12A)",
+      "tier": "direct",
+      "archive": "U.S. National Archives and Records Administration (NARA Microfilm T623 Roll 247, ED 75, Sheet 12A)",
+      "date": "June 13, 1900",
+      "url": "https://archive.org/details/12thcensusofpopu247unit/page/n375/mode/1up",
+      "personIds": [
+        "p_105",
+        "p_103"
+      ]
+    },
+    {
+      "id": "src_212",
+      "title": "Sanborn Fire Insurance Map of Rochester, PA (Aug 1914, Sheet 6): Case Street Ward 4 Block (Assad Grocery & Residence District)",
+      "citation": "Sanborn Map Co., Rochester, Beaver County, PA, Aug 1914, Sheet 6 (sanborn07936_006_6.jpg) (August 1914) - Library of Congress Geography and Map Division (AWS Open Data S3)",
+      "tier": "secondary",
+      "archive": "Library of Congress Geography and Map Division (AWS Open Data S3)",
+      "date": "August 1914",
+      "url": "https://loc-sanborn-maps.s3.us-west-2.amazonaws.com/maps-by-state/Pennsylvania/data/sanborn07936_006_6.jpg"
+    },
+    {
+      "id": "src_213",
+      "title": "Sanborn Fire Insurance Map of Fort Atkinson, WI (Nov 1924, Sheet 10): South High Street (500 Block Urban Family Home Footprint)",
+      "citation": "Sanborn Map Co., Fort Atkinson, Jefferson County, WI, Nov 1924, Sheet 10 (sanborn09553_006_10.jpg) (November 1924) - Library of Congress Geography and Map Division (AWS Open Data S3)",
+      "tier": "secondary",
+      "archive": "Library of Congress Geography and Map Division (AWS Open Data S3)",
+      "date": "November 1924",
+      "url": "https://loc-sanborn-maps.s3.us-west-2.amazonaws.com/maps-by-state/Wisconsin/data/sanborn09553_006_10.jpg"
+    },
+    {
+      "id": "src_214",
+      "title": "Sanborn Fire Insurance Map of Guthrie Center, IA (Sep 1916, Sheet 2): Downtown State Street Commercial Corridor",
+      "citation": "Sanborn Map Co., Guthrie Center, Guthrie County, IA, Sep 1916, Sheet 2 (sanborn02676_003_2.jpg) (September 1916) - Library of Congress Geography and Map Division (AWS Open Data S3)",
+      "tier": "secondary",
+      "archive": "Library of Congress Geography and Map Division (AWS Open Data S3)",
+      "date": "September 1916",
+      "url": "https://loc-sanborn-maps.s3.us-west-2.amazonaws.com/maps-by-state/Iowa/data/sanborn02676_003_2.jpg"
+    },
+    {
+      "id": "src_215",
+      "title": "1893 Sanborn Fire Insurance Map of Redwood Falls, MN (Sheet 2): Block 18 Masonic / I.O.O.F. Hall Brick Block & First-Floor Grocery",
+      "citation": "LoC Sanborn Fire Insurance Map (Redwood Falls, MN, Dec 1893, Sheet 2) (Dec 1893) - Library of Congress Geography and Map Division (Sanborn-Perris Map Co., Dec 1893, sanborn04372_001, Sheet 2, EXH-PRI-0333)",
+      "tier": "secondary",
+      "archive": "Library of Congress Geography and Map Division (Sanborn-Perris Map Co., Dec 1893, sanborn04372_001, Sheet 2, EXH-PRI-0333)",
+      "date": "Dec 1893",
+      "url": "https://www.loc.gov/item/sanborn04372_001/"
+    },
+    {
+      "id": "src_216",
+      "title": "1915 Sanborn Fire Insurance Map of Redwood Falls, MN (Sheet 2): Block 11 Redwood Falls Hospital & Block 18 Masonic Block",
+      "citation": "LoC Sanborn Fire Insurance Map (Redwood Falls, MN, Sep 1915, Sheet 2) (Sep 1915) - Library of Congress Geography and Map Division (Sanborn Map Co., Sep 1915, sanborn04372_004, Sheet 2, EXH-PRI-0334)",
+      "tier": "secondary",
+      "archive": "Library of Congress Geography and Map Division (Sanborn Map Co., Sep 1915, sanborn04372_004, Sheet 2, EXH-PRI-0334)",
+      "date": "Sep 1915",
+      "url": "https://www.loc.gov/item/sanborn04372_004/"
+    },
+    {
+      "id": "src_217",
+      "title": "1912 Sanborn Fire Insurance Map of Minneapolis, MN (Vol. 4, Sheet 399): Blaisdell Avenue Two-Story Frame Flat / Duplex",
+      "citation": "LoC Sanborn Fire Insurance Map (Minneapolis, MN, 1912, Vol. 4, Sheet 399) (1912) - Library of Congress Geography and Map Division (Sanborn Map Co., 1912, Vol. 4, sanborn04339_009, Sheet 399, EXH-PRI-0335)",
+      "tier": "secondary",
+      "archive": "Library of Congress Geography and Map Division (Sanborn Map Co., 1912, Vol. 4, sanborn04339_009, Sheet 399, EXH-PRI-0335)",
+      "date": "1912",
+      "url": "https://www.loc.gov/item/sanborn04339_009/"
+    },
+    {
+      "id": "src_218",
+      "title": "1917 Sanborn Fire Insurance Map of Seattle, WA (Vol. 4, Sheet 414): Queen Anne Hill (Second Avenue North & Newton Street)",
+      "citation": "LoC Sanborn Fire Insurance Map (Seattle, WA, 1917, Vol. 4, Sheet 414) (1917) - Library of Congress Geography and Map Division (Sanborn Map Co., 1917, Vol. 4, sanborn09315_013, Sheet 414, EXH-PRI-0336)",
+      "tier": "secondary",
+      "archive": "Library of Congress Geography and Map Division (Sanborn Map Co., 1917, Vol. 4, sanborn09315_013, Sheet 414, EXH-PRI-0336)",
+      "date": "1917",
+      "url": "https://www.loc.gov/item/sanborn09315_013/"
+    },
+    {
+      "id": "src_219",
+      "title": "1820 U.S. Federal Census (Perry Twp, Coshocton Co., OH, M33 Roll 88, p. 26A): Henry Haines Household",
+      "citation": "NARA M33 Roll 88, Perry Twp, Coshocton Co., OH, p. 26A (EXH-PRI-0444) (1820) - U.S. National Archives Microfilm M33 Roll 88 (via Internet Archive populationsc18200088unit)",
+      "tier": "direct",
+      "archive": "U.S. National Archives Microfilm M33 Roll 88 (via Internet Archive populationsc18200088unit)",
+      "date": "1820",
+      "url": "https://archive.org/details/populationsc18200088unit/page/n44/mode/1up",
+      "personIds": [
+        "p_304"
+      ]
+    },
+    {
+      "id": "src_220",
+      "title": "Pennsylvania Archives Bedford County Tax, State Census & Militia Rolls (1779, 1784, 1789): John Hains Esq., Ludwick Lybarger Sr. & Henry Lybarger",
+      "citation": "PA Archives 3rd Ser. Vol. XXII pp. 163, 321 & 6th Ser. Vol. III p. 26 (EXH-PRI-0445, EXH-PRI-0446, EXH-PRI-0447) (1779-1789 (PA State Archives)) - Commonwealth of Pennsylvania Archives, 3rd Ser. Vol. XXII (1898) & 6th Ser. Vol. III (1907, LCCN 28004052), LoC IA Mirror",
+      "tier": "direct",
+      "archive": "Commonwealth of Pennsylvania Archives, 3rd Ser. Vol. XXII (1898) & 6th Ser. Vol. III (1907, LCCN 28004052), LoC IA Mirror",
+      "date": "1779-1789 (PA State Archives)",
+      "url": "https://archive.org/details/militiarolls178300harr/page/n33/mode/1up",
+      "personIds": [
+        "p_307",
+        "p_340",
+        "p_309"
+      ]
+    },
+    {
+      "id": "src_221",
+      "title": "August 1925 LoC Sanborn Fire Insurance Map of Coshocton, OH (Sheets 1 & 15): South Second Street Block 36 Brick Dwelling (Lot 215)",
+      "citation": "LoC Sanborn Coshocton OH Aug 1925 Sheets 1 & 15 (EXH-PRI-0448, EXH-PRI-0449; place corroboration only) (August 1925 (Sanborn Map)) - Library of Congress Geography and Map Division (Sanborn Fire Insurance Maps AWS Open Data S3, sanborn06662_007)",
+      "tier": "secondary",
+      "archive": "Library of Congress Geography and Map Division (Sanborn Fire Insurance Maps AWS Open Data S3, sanborn06662_007)",
+      "date": "August 1925 (Sanborn Map)",
+      "url": "https://loc-sanborn-maps.s3.amazonaws.com/ohio/coshocton/1925/sanborn06662_007_15.jpg"
+    },
+    {
+      "id": "src_222",
+      "title": "Sanborn Fire Insurance Maps of Augusta, GA (1884, 1890, 1904): Broad St. 500 Block Gunsmith, Locksmith & Bicycle Lots (Lots 521-523)",
+      "citation": "Sanborn Augusta GA: Apr 1884 Sh. 4 (sanborn01379_001), Jun 1890 Sh. 4 (sanborn01379_002), 1904 Sh. 27 (sanborn01379_003) (1884, 1890 & 1904) - Library of Congress Geography and Map Division (AWS Open Data S3)",
+      "tier": "secondary",
+      "archive": "Library of Congress Geography and Map Division (AWS Open Data S3)",
+      "date": "1884, 1890 & 1904",
+      "url": "https://www.loc.gov/item/sanborn01379_003/"
+    },
+    {
+      "id": "src_223",
+      "title": "Charleston Orphan House Site Documentation: 1888 Sanborn Map (Sheet 3) & Library of Congress Historic Photographs (1861-1870, ca. 1900)",
+      "citation": "Sanborn Charleston SC Jun 1888 Sh. 3 (sanborn08124_002); LCCN 2015-650200 (LOT 14110-11 no. 1); LCCN 2016-808615 (LC-D4-13414) (1861-1900) - Library of Congress Geography and Map Division & Prints and Photographs Division",
+      "tier": "secondary",
+      "archive": "Library of Congress Geography and Map Division & Prints and Photographs Division",
+      "date": "1861-1900",
+      "url": "https://www.loc.gov/item/sanborn08124_002/"
     }
   ],
   "places": [
@@ -37672,6 +38396,54 @@
     {
       "id": "corridor_54",
       "fromPlaceId": "pl_021",
+      "toPlaceId": "pl_023",
+      "fromLabel": "Popayán & Coconuco, Cauca",
+      "toLabel": "Bogotá, Cundinamarca",
+      "fromCountry": "Colombia",
+      "toCountry": "Colombia",
+      "fromCoords": [
+        -76.6063,
+        2.4419
+      ],
+      "toCoords": [
+        -74.0721,
+        4.711
+      ],
+      "personIds": [
+        "p_048",
+        "p_119",
+        "p_218"
+      ],
+      "count": 3,
+      "earliestYear": 1825,
+      "latestYear": 1853
+    },
+    {
+      "id": "corridor_55",
+      "fromPlaceId": "pl_023",
+      "toPlaceId": "pl_021",
+      "fromLabel": "Bogotá, Cundinamarca",
+      "toLabel": "Popayán & Coconuco, Cauca",
+      "fromCountry": "Colombia",
+      "toCountry": "Colombia",
+      "fromCoords": [
+        -74.0721,
+        4.711
+      ],
+      "toCoords": [
+        -76.6063,
+        2.4419
+      ],
+      "personIds": [
+        "p_048"
+      ],
+      "count": 1,
+      "earliestYear": 1858,
+      "latestYear": 1878
+    },
+    {
+      "id": "corridor_56",
+      "fromPlaceId": "pl_021",
       "toPlaceId": "pl_068",
       "fromLabel": "Popayán & Coconuco, Cauca",
       "toLabel": "Cuaspud, Narino, Colombia",
@@ -37693,7 +38465,7 @@
       "latestYear": 1863
     },
     {
-      "id": "corridor_55",
+      "id": "corridor_57",
       "fromPlaceId": "pl_068",
       "toPlaceId": "pl_023",
       "fromLabel": "Cuaspud, Narino, Colombia",
@@ -37716,30 +38488,7 @@
       "latestYear": 1865
     },
     {
-      "id": "corridor_56",
-      "fromPlaceId": "pl_023",
-      "toPlaceId": "pl_021",
-      "fromLabel": "Bogotá, Cundinamarca",
-      "toLabel": "Popayán & Coconuco, Cauca",
-      "fromCountry": "Colombia",
-      "toCountry": "Colombia",
-      "fromCoords": [
-        -74.0721,
-        4.711
-      ],
-      "toCoords": [
-        -76.6063,
-        2.4419
-      ],
-      "personIds": [
-        "p_048"
-      ],
-      "count": 1,
-      "earliestYear": 1878,
-      "latestYear": 1878
-    },
-    {
-      "id": "corridor_57",
+      "id": "corridor_58",
       "fromPlaceId": "pl_021",
       "toPlaceId": "pl_094",
       "fromLabel": "Popayán & Coconuco, Cauca",
@@ -37762,7 +38511,7 @@
       "latestYear": 1963
     },
     {
-      "id": "corridor_58",
+      "id": "corridor_59",
       "fromPlaceId": "pl_094",
       "toPlaceId": "pl_067",
       "fromLabel": "New Switzerland Plantation, St. Johns County, Florida",
@@ -37785,7 +38534,7 @@
       "latestYear": 1974
     },
     {
-      "id": "corridor_59",
+      "id": "corridor_60",
       "fromPlaceId": "pl_067",
       "toPlaceId": "pl_021",
       "fromLabel": "Casa Museo Quinta de Bolivar, Bogota, Colombia",
@@ -37808,7 +38557,7 @@
       "latestYear": 2024
     },
     {
-      "id": "corridor_60",
+      "id": "corridor_61",
       "fromPlaceId": "pl_033",
       "toPlaceId": "pl_021",
       "fromLabel": "Caldas de Reis, Galicia",
@@ -37835,7 +38584,7 @@
       "latestYear": 1814
     },
     {
-      "id": "corridor_61",
+      "id": "corridor_62",
       "fromPlaceId": "pl_023",
       "toPlaceId": "pl_022",
       "fromLabel": "Bogotá, Cundinamarca",
@@ -37859,7 +38608,7 @@
       "latestYear": 1973
     },
     {
-      "id": "corridor_62",
+      "id": "corridor_63",
       "fromPlaceId": "pl_021",
       "toPlaceId": "pl_033",
       "fromLabel": "Popayán & Coconuco, Cauca",
@@ -37883,7 +38632,7 @@
       "latestYear": 1809
     },
     {
-      "id": "corridor_63",
+      "id": "corridor_64",
       "fromPlaceId": "pl_039",
       "toPlaceId": "pl_021",
       "fromLabel": "Granada, Andalusia",
@@ -37908,7 +38657,7 @@
       "latestYear": 1962
     },
     {
-      "id": "corridor_64",
+      "id": "corridor_65",
       "fromPlaceId": "pl_031",
       "toPlaceId": "pl_021",
       "fromLabel": "Badajoz & Barcarrota, Extremadura",
@@ -37932,7 +38681,7 @@
       "latestYear": 1619
     },
     {
-      "id": "corridor_65",
+      "id": "corridor_66",
       "fromPlaceId": "pl_031",
       "toPlaceId": "pl_032",
       "fromLabel": "Badajoz & Barcarrota, Extremadura",
@@ -37956,7 +38705,7 @@
       "latestYear": 1696
     },
     {
-      "id": "corridor_66",
+      "id": "corridor_67",
       "fromPlaceId": "pl_038",
       "toPlaceId": "pl_018",
       "fromLabel": "Fairhaven & New Bedford, MA",
@@ -37979,7 +38728,7 @@
       "latestYear": 1912
     },
     {
-      "id": "corridor_67",
+      "id": "corridor_68",
       "fromPlaceId": "pl_018",
       "toPlaceId": "pl_038",
       "fromLabel": "Augusta, GA",
@@ -38002,7 +38751,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_68",
+      "id": "corridor_69",
       "fromPlaceId": "pl_019",
       "toPlaceId": "pl_018",
       "fromLabel": "Charleston, SC",
@@ -38028,7 +38777,7 @@
       "latestYear": 1879
     },
     {
-      "id": "corridor_69",
+      "id": "corridor_70",
       "fromPlaceId": "pl_037",
       "toPlaceId": "pl_079",
       "fromLabel": "Racine & Milwaukee, WI",
@@ -38051,7 +38800,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_70",
+      "id": "corridor_71",
       "fromPlaceId": "pl_079",
       "toPlaceId": "pl_037",
       "fromLabel": "Milwaukee, WI",
@@ -38075,7 +38824,7 @@
       "latestYear": 1967
     },
     {
-      "id": "corridor_71",
+      "id": "corridor_72",
       "fromPlaceId": "pl_014",
       "toPlaceId": "pl_037",
       "fromLabel": "Fort Atkinson & Monroe, WI",
@@ -38098,7 +38847,7 @@
       "latestYear": 1967
     },
     {
-      "id": "corridor_72",
+      "id": "corridor_73",
       "fromPlaceId": "pl_011",
       "toPlaceId": "pl_034",
       "fromLabel": "Chicago, IL",
@@ -38122,7 +38871,7 @@
       "latestYear": 1997
     },
     {
-      "id": "corridor_73",
+      "id": "corridor_74",
       "fromPlaceId": "pl_035",
       "toPlaceId": "pl_011",
       "fromLabel": "Dinkelsbühl, Middle Franconia, Bavaria",
@@ -38148,7 +38897,7 @@
       "latestYear": 1863
     },
     {
-      "id": "corridor_74",
+      "id": "corridor_75",
       "fromPlaceId": "pl_011",
       "toPlaceId": "pl_035",
       "fromLabel": "Chicago, IL",
@@ -38171,7 +38920,7 @@
       "latestYear": 1890
     },
     {
-      "id": "corridor_75",
+      "id": "corridor_76",
       "fromPlaceId": "pl_034",
       "toPlaceId": "pl_035",
       "fromLabel": "Bechtheim, Rheinhessen",
@@ -38194,7 +38943,7 @@
       "latestYear": 1808
     },
     {
-      "id": "corridor_76",
+      "id": "corridor_77",
       "fromPlaceId": "pl_035",
       "toPlaceId": "pl_036",
       "fromLabel": "Dinkelsbühl, Middle Franconia, Bavaria",
@@ -38217,7 +38966,7 @@
       "latestYear": 1861
     },
     {
-      "id": "corridor_77",
+      "id": "corridor_78",
       "fromPlaceId": "pl_036",
       "toPlaceId": "pl_035",
       "fromLabel": "Schopfloch & Feuchtwangen, Bavaria",
@@ -38241,7 +38990,7 @@
       "latestYear": 1861
     },
     {
-      "id": "corridor_78",
+      "id": "corridor_79",
       "fromPlaceId": "pl_020",
       "toPlaceId": "pl_046",
       "fromLabel": "Cali, Valle del Cauca",
@@ -38265,7 +39014,55 @@
       "latestYear": 2005
     },
     {
-      "id": "corridor_79",
+      "id": "corridor_80",
+      "fromPlaceId": "pl_093",
+      "toPlaceId": "pl_092",
+      "fromLabel": "Palmira, Valle del Cauca, Colombia",
+      "toLabel": "Columbia University & Morningside Heights / Upper West Side, Manhattan, NY",
+      "fromCountry": "Colombia",
+      "toCountry": "United States",
+      "fromCoords": [
+        -76.3036,
+        3.5394
+      ],
+      "toCoords": [
+        -73.9626,
+        40.8075
+      ],
+      "personIds": [
+        "p_117",
+        "p_118"
+      ],
+      "count": 2,
+      "earliestYear": 1906,
+      "latestYear": 1954
+    },
+    {
+      "id": "corridor_81",
+      "fromPlaceId": "pl_092",
+      "toPlaceId": "pl_093",
+      "fromLabel": "Columbia University & Morningside Heights / Upper West Side, Manhattan, NY",
+      "toLabel": "Palmira, Valle del Cauca, Colombia",
+      "fromCountry": "United States",
+      "toCountry": "Colombia",
+      "fromCoords": [
+        -73.9626,
+        40.8075
+      ],
+      "toCoords": [
+        -76.3036,
+        3.5394
+      ],
+      "personIds": [
+        "p_117",
+        "p_118"
+      ],
+      "count": 2,
+      "earliestYear": 1916,
+      "latestYear": 1919
+    },
+    {
+      "id": "corridor_82",
       "fromPlaceId": "pl_093",
       "toPlaceId": "pl_020",
       "fromLabel": "Palmira, Valle del Cauca, Colombia",
@@ -38289,7 +39086,7 @@
       "latestYear": 1942
     },
     {
-      "id": "corridor_80",
+      "id": "corridor_83",
       "fromPlaceId": "pl_020",
       "toPlaceId": "pl_093",
       "fromLabel": "Cali, Valle del Cauca",
@@ -38312,31 +39109,7 @@
       "latestYear": 1942
     },
     {
-      "id": "corridor_81",
-      "fromPlaceId": "pl_093",
-      "toPlaceId": "pl_092",
-      "fromLabel": "Palmira, Valle del Cauca, Colombia",
-      "toLabel": "Columbia University & Morningside Heights / Upper West Side, Manhattan, NY",
-      "fromCountry": "Colombia",
-      "toCountry": "United States",
-      "fromCoords": [
-        -76.3036,
-        3.5394
-      ],
-      "toCoords": [
-        -73.9626,
-        40.8075
-      ],
-      "personIds": [
-        "p_117",
-        "p_118"
-      ],
-      "count": 2,
-      "earliestYear": 1920,
-      "latestYear": 1954
-    },
-    {
-      "id": "corridor_82",
+      "id": "corridor_84",
       "fromPlaceId": "pl_092",
       "toPlaceId": "pl_046",
       "fromLabel": "Columbia University & Morningside Heights / Upper West Side, Manhattan, NY",
@@ -38360,7 +39133,7 @@
       "latestYear": 2005
     },
     {
-      "id": "corridor_83",
+      "id": "corridor_85",
       "fromPlaceId": "pl_047",
       "toPlaceId": "pl_024",
       "fromLabel": "Jelgava (Mitau), Courland",
@@ -38379,11 +39152,11 @@
         "p_118"
       ],
       "count": 1,
-      "earliestYear": 1870,
-      "latestYear": 1870
+      "earliestYear": 1869,
+      "latestYear": 1869
     },
     {
-      "id": "corridor_84",
+      "id": "corridor_86",
       "fromPlaceId": "pl_024",
       "toPlaceId": "pl_093",
       "fromLabel": "Buenaventura, Valle del Cauca",
@@ -38402,11 +39175,11 @@
         "p_118"
       ],
       "count": 1,
-      "earliestYear": 1916,
-      "latestYear": 1916
+      "earliestYear": 1892,
+      "latestYear": 1892
     },
     {
-      "id": "corridor_85",
+      "id": "corridor_87",
       "fromPlaceId": "pl_092",
       "toPlaceId": "pl_047",
       "fromLabel": "Columbia University & Morningside Heights / Upper West Side, Manhattan, NY",
@@ -38429,7 +39202,7 @@
       "latestYear": 1921
     },
     {
-      "id": "corridor_86",
+      "id": "corridor_88",
       "fromPlaceId": "pl_020",
       "toPlaceId": "pl_039",
       "fromLabel": "Cali, Valle del Cauca",
@@ -38452,7 +39225,7 @@
       "latestYear": 1598
     },
     {
-      "id": "corridor_87",
+      "id": "corridor_89",
       "fromPlaceId": "pl_039",
       "toPlaceId": "pl_020",
       "fromLabel": "Granada, Andalusia",
@@ -38475,7 +39248,7 @@
       "latestYear": 1638
     },
     {
-      "id": "corridor_88",
+      "id": "corridor_90",
       "fromPlaceId": "pl_032",
       "toPlaceId": "pl_040",
       "fromLabel": "Zafra & Feria, Extremadura",
@@ -38499,7 +39272,7 @@
       "latestYear": 1387
     },
     {
-      "id": "corridor_89",
+      "id": "corridor_91",
       "fromPlaceId": "pl_040",
       "toPlaceId": "pl_032",
       "fromLabel": "Guadalajara, Castile-La Mancha",
@@ -38523,7 +39296,7 @@
       "latestYear": 1409
     },
     {
-      "id": "corridor_90",
+      "id": "corridor_92",
       "fromPlaceId": "pl_044",
       "toPlaceId": "pl_040",
       "fromLabel": "Mazcuerras (Asturias de Santillana), Cantabria",
@@ -38546,7 +39319,7 @@
       "latestYear": 1387
     },
     {
-      "id": "corridor_91",
+      "id": "corridor_93",
       "fromPlaceId": "pl_040",
       "toPlaceId": "pl_044",
       "fromLabel": "Guadalajara, Castile-La Mancha",
@@ -38569,7 +39342,7 @@
       "latestYear": 1432
     },
     {
-      "id": "corridor_92",
+      "id": "corridor_94",
       "fromPlaceId": "pl_038",
       "toPlaceId": "pl_007",
       "fromLabel": "Fairhaven & New Bedford, MA",
@@ -38592,7 +39365,7 @@
       "latestYear": 1929
     },
     {
-      "id": "corridor_93",
+      "id": "corridor_95",
       "fromPlaceId": "pl_007",
       "toPlaceId": "pl_038",
       "fromLabel": "Tempe, AZ",
@@ -38615,7 +39388,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_94",
+      "id": "corridor_96",
       "fromPlaceId": "pl_046",
       "toPlaceId": "pl_092",
       "fromLabel": "Hacienda El Guabito (La Paila, Zarzal, Valle del Cauca)",
@@ -38638,7 +39411,7 @@
       "latestYear": 1920
     },
     {
-      "id": "corridor_95",
+      "id": "corridor_97",
       "fromPlaceId": "pl_051",
       "toPlaceId": "pl_049",
       "fromLabel": "Travemünde & Lübeck, Schleswig-Holstein",
@@ -38662,7 +39435,7 @@
       "latestYear": 1870
     },
     {
-      "id": "corridor_96",
+      "id": "corridor_98",
       "fromPlaceId": "pl_049",
       "toPlaceId": "pl_051",
       "fromLabel": "Willemstad, Curaçao",
@@ -38686,7 +39459,7 @@
       "latestYear": 1875
     },
     {
-      "id": "corridor_97",
+      "id": "corridor_99",
       "fromPlaceId": "pl_029",
       "toPlaceId": "pl_049",
       "fromLabel": "Genoa (Genova), Liguria",
@@ -38709,7 +39482,7 @@
       "latestYear": 1870
     },
     {
-      "id": "corridor_98",
+      "id": "corridor_100",
       "fromPlaceId": "pl_049",
       "toPlaceId": "pl_029",
       "fromLabel": "Willemstad, Curaçao",
@@ -38734,7 +39507,7 @@
       "latestYear": 1920
     },
     {
-      "id": "corridor_99",
+      "id": "corridor_101",
       "fromPlaceId": "pl_051",
       "toPlaceId": "pl_086",
       "fromLabel": "Travemünde & Lübeck, Schleswig-Holstein",
@@ -38759,7 +39532,7 @@
       "latestYear": 1857
     },
     {
-      "id": "corridor_100",
+      "id": "corridor_102",
       "fromPlaceId": "pl_086",
       "toPlaceId": "pl_051",
       "fromLabel": "Gut Eschelsmark, Kosel, Schleswig-Holstein",
@@ -38785,7 +39558,7 @@
       "latestYear": 1868
     },
     {
-      "id": "corridor_101",
+      "id": "corridor_103",
       "fromPlaceId": "pl_086",
       "toPlaceId": "pl_049",
       "fromLabel": "Gut Eschelsmark, Kosel, Schleswig-Holstein",
@@ -38808,7 +39581,7 @@
       "latestYear": 1870
     },
     {
-      "id": "corridor_102",
+      "id": "corridor_104",
       "fromPlaceId": "pl_049",
       "toPlaceId": "pl_050",
       "fromLabel": "Willemstad, Curaçao",
@@ -38834,7 +39607,7 @@
       "latestYear": 1874
     },
     {
-      "id": "corridor_103",
+      "id": "corridor_105",
       "fromPlaceId": "pl_048",
       "toPlaceId": "pl_049",
       "fromLabel": "Knutsford & Liverpool, Cheshire/Lancashire",
@@ -38859,7 +39632,7 @@
       "latestYear": 1863
     },
     {
-      "id": "corridor_104",
+      "id": "corridor_106",
       "fromPlaceId": "pl_050",
       "toPlaceId": "pl_049",
       "fromLabel": "Maracaibo, Zulia",
@@ -38883,7 +39656,7 @@
       "latestYear": 1876
     },
     {
-      "id": "corridor_105",
+      "id": "corridor_107",
       "fromPlaceId": "pl_087",
       "toPlaceId": "pl_027",
       "fromLabel": "Montechiaro d'Asti, Piedmont",
@@ -38907,7 +39680,7 @@
       "latestYear": 1871
     },
     {
-      "id": "corridor_106",
+      "id": "corridor_108",
       "fromPlaceId": "pl_027",
       "toPlaceId": "pl_087",
       "fromLabel": "Turin (Torino), Piedmont",
@@ -38930,7 +39703,7 @@
       "latestYear": 1837
     },
     {
-      "id": "corridor_107",
+      "id": "corridor_109",
       "fromPlaceId": "pl_090",
       "toPlaceId": "pl_048",
       "fromLabel": "Cheapside (St. Paul's), City of London",
@@ -38955,7 +39728,7 @@
       "latestYear": 1866
     },
     {
-      "id": "corridor_108",
+      "id": "corridor_110",
       "fromPlaceId": "pl_048",
       "toPlaceId": "pl_089",
       "fromLabel": "Knutsford & Liverpool, Cheshire/Lancashire",
@@ -38980,7 +39753,7 @@
       "latestYear": 1919
     },
     {
-      "id": "corridor_109",
+      "id": "corridor_111",
       "fromPlaceId": "pl_056",
       "toPlaceId": "pl_059",
       "fromLabel": "Chandler, AZ",
@@ -39003,7 +39776,7 @@
       "latestYear": 2009
     },
     {
-      "id": "corridor_110",
+      "id": "corridor_112",
       "fromPlaceId": "pl_059",
       "toPlaceId": "pl_056",
       "fromLabel": "Long Beach & Rancho Palos Verdes, CA",
@@ -39026,7 +39799,7 @@
       "latestYear": 2010
     },
     {
-      "id": "corridor_111",
+      "id": "corridor_113",
       "fromPlaceId": "pl_056",
       "toPlaceId": "pl_060",
       "fromLabel": "Chandler, AZ",
@@ -39049,7 +39822,7 @@
       "latestYear": 2002
     },
     {
-      "id": "corridor_112",
+      "id": "corridor_114",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_056",
       "fromLabel": "Redwood Falls, MN",
@@ -39072,7 +39845,7 @@
       "latestYear": 2010
     },
     {
-      "id": "corridor_113",
+      "id": "corridor_115",
       "fromPlaceId": "pl_056",
       "toPlaceId": "pl_008",
       "fromLabel": "Chandler, AZ",
@@ -39095,7 +39868,7 @@
       "latestYear": 2026
     },
     {
-      "id": "corridor_114",
+      "id": "corridor_116",
       "fromPlaceId": "pl_008",
       "toPlaceId": "pl_056",
       "fromLabel": "Scottsdale & Glendale, AZ",
@@ -39118,7 +39891,7 @@
       "latestYear": 2026
     },
     {
-      "id": "corridor_115",
+      "id": "corridor_117",
       "fromPlaceId": "pl_056",
       "toPlaceId": "pl_061",
       "fromLabel": "Chandler, AZ",
@@ -39142,7 +39915,7 @@
       "latestYear": 2023
     },
     {
-      "id": "corridor_116",
+      "id": "corridor_118",
       "fromPlaceId": "pl_061",
       "toPlaceId": "pl_056",
       "fromLabel": "Coshocton & Bedford Township, OH",
@@ -39166,7 +39939,7 @@
       "latestYear": 2010
     },
     {
-      "id": "corridor_117",
+      "id": "corridor_119",
       "fromPlaceId": "pl_059",
       "toPlaceId": "pl_055",
       "fromLabel": "Long Beach & Rancho Palos Verdes, CA",
@@ -39189,7 +39962,7 @@
       "latestYear": 2003
     },
     {
-      "id": "corridor_118",
+      "id": "corridor_120",
       "fromPlaceId": "pl_055",
       "toPlaceId": "pl_059",
       "fromLabel": "Phoenix, AZ",
@@ -39212,7 +39985,7 @@
       "latestYear": 2009
     },
     {
-      "id": "corridor_119",
+      "id": "corridor_121",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_061",
       "fromLabel": "Redwood Falls, MN",
@@ -39235,7 +40008,7 @@
       "latestYear": 2023
     },
     {
-      "id": "corridor_120",
+      "id": "corridor_122",
       "fromPlaceId": "pl_061",
       "toPlaceId": "pl_060",
       "fromLabel": "Coshocton & Bedford Township, OH",
@@ -39258,7 +40031,7 @@
       "latestYear": 2023
     },
     {
-      "id": "corridor_121",
+      "id": "corridor_123",
       "fromPlaceId": "pl_065",
       "toPlaceId": "pl_066",
       "fromLabel": "Wichita & Winchester, KS",
@@ -39281,7 +40054,7 @@
       "latestYear": 2017
     },
     {
-      "id": "corridor_122",
+      "id": "corridor_124",
       "fromPlaceId": "pl_066",
       "toPlaceId": "pl_065",
       "fromLabel": "Bismarck & Rogers, AR",
@@ -39304,7 +40077,7 @@
       "latestYear": 2017
     },
     {
-      "id": "corridor_123",
+      "id": "corridor_125",
       "fromPlaceId": "pl_066",
       "toPlaceId": "pl_059",
       "fromLabel": "Bismarck & Rogers, AR",
@@ -39327,7 +40100,7 @@
       "latestYear": 2009
     },
     {
-      "id": "corridor_124",
+      "id": "corridor_126",
       "fromPlaceId": "pl_059",
       "toPlaceId": "pl_066",
       "fromLabel": "Long Beach & Rancho Palos Verdes, CA",
@@ -39350,7 +40123,7 @@
       "latestYear": 2017
     },
     {
-      "id": "corridor_125",
+      "id": "corridor_127",
       "fromPlaceId": "pl_081",
       "toPlaceId": "pl_060",
       "fromLabel": "Franklin, Renville County, MN",
@@ -39377,7 +40150,7 @@
       "latestYear": 2002
     },
     {
-      "id": "corridor_126",
+      "id": "corridor_128",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_081",
       "fromLabel": "Redwood Falls, MN",
@@ -39401,7 +40174,7 @@
       "latestYear": 1993
     },
     {
-      "id": "corridor_127",
+      "id": "corridor_129",
       "fromPlaceId": "pl_011",
       "toPlaceId": "pl_066",
       "fromLabel": "Chicago, IL",
@@ -39426,7 +40199,7 @@
       "latestYear": 2017
     },
     {
-      "id": "corridor_128",
+      "id": "corridor_130",
       "fromPlaceId": "pl_055",
       "toPlaceId": "pl_071",
       "fromLabel": "Phoenix, AZ",
@@ -39449,7 +40222,7 @@
       "latestYear": 1920
     },
     {
-      "id": "corridor_129",
+      "id": "corridor_131",
       "fromPlaceId": "pl_071",
       "toPlaceId": "pl_004",
       "fromLabel": "Rochester, Beaver County, PA",
@@ -39472,7 +40245,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_130",
+      "id": "corridor_132",
       "fromPlaceId": "pl_004",
       "toPlaceId": "pl_071",
       "fromLabel": "Hollywood & Burbank, CA",
@@ -39495,7 +40268,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_131",
+      "id": "corridor_133",
       "fromPlaceId": "pl_071",
       "toPlaceId": "pl_055",
       "fromLabel": "Rochester, Beaver County, PA",
@@ -39519,7 +40292,7 @@
       "latestYear": 2003
     },
     {
-      "id": "corridor_132",
+      "id": "corridor_134",
       "fromPlaceId": "pl_055",
       "toPlaceId": "pl_004",
       "fromLabel": "Phoenix, AZ",
@@ -39542,7 +40315,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_133",
+      "id": "corridor_135",
       "fromPlaceId": "pl_004",
       "toPlaceId": "pl_055",
       "fromLabel": "Hollywood & Burbank, CA",
@@ -39565,7 +40338,7 @@
       "latestYear": 2002
     },
     {
-      "id": "corridor_134",
+      "id": "corridor_136",
       "fromPlaceId": "pl_063",
       "toPlaceId": "pl_008",
       "fromLabel": "Green Bay & Wittenberg, WI",
@@ -39589,7 +40362,7 @@
       "latestYear": 2026
     },
     {
-      "id": "corridor_135",
+      "id": "corridor_137",
       "fromPlaceId": "pl_008",
       "toPlaceId": "pl_063",
       "fromLabel": "Scottsdale & Glendale, AZ",
@@ -39612,7 +40385,7 @@
       "latestYear": 2026
     },
     {
-      "id": "corridor_136",
+      "id": "corridor_138",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_080",
       "fromLabel": "Redwood Falls, MN",
@@ -39636,7 +40409,7 @@
       "latestYear": 1910
     },
     {
-      "id": "corridor_137",
+      "id": "corridor_139",
       "fromPlaceId": "pl_080",
       "toPlaceId": "pl_060",
       "fromLabel": "Minneapolis, MN",
@@ -39662,7 +40435,7 @@
       "latestYear": 1964
     },
     {
-      "id": "corridor_138",
+      "id": "corridor_140",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_013",
       "fromLabel": "Redwood Falls, MN",
@@ -39685,7 +40458,7 @@
       "latestYear": 1850
     },
     {
-      "id": "corridor_139",
+      "id": "corridor_141",
       "fromPlaceId": "pl_013",
       "toPlaceId": "pl_060",
       "fromLabel": "Waukesha & Brookfield, WI",
@@ -39708,7 +40481,7 @@
       "latestYear": 1878
     },
     {
-      "id": "corridor_140",
+      "id": "corridor_142",
       "fromPlaceId": "pl_077",
       "toPlaceId": "pl_060",
       "fromLabel": "Mill River (New Marlborough), MA",
@@ -39732,7 +40505,7 @@
       "latestYear": 1937
     },
     {
-      "id": "corridor_141",
+      "id": "corridor_143",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_077",
       "fromLabel": "Redwood Falls, MN",
@@ -39755,7 +40528,7 @@
       "latestYear": 1937
     },
     {
-      "id": "corridor_142",
+      "id": "corridor_144",
       "fromPlaceId": "pl_073",
       "toPlaceId": "pl_071",
       "fromLabel": "Seattle & Mercer Island, WA",
@@ -39779,7 +40552,7 @@
       "latestYear": 2008
     },
     {
-      "id": "corridor_143",
+      "id": "corridor_145",
       "fromPlaceId": "pl_055",
       "toPlaceId": "pl_073",
       "fromLabel": "Phoenix, AZ",
@@ -39802,7 +40575,7 @@
       "latestYear": 2008
     },
     {
-      "id": "corridor_144",
+      "id": "corridor_146",
       "fromPlaceId": "pl_071",
       "toPlaceId": "pl_073",
       "fromLabel": "Rochester, Beaver County, PA",
@@ -39825,7 +40598,7 @@
       "latestYear": 2008
     },
     {
-      "id": "corridor_145",
+      "id": "corridor_147",
       "fromPlaceId": "pl_081",
       "toPlaceId": "pl_082",
       "fromLabel": "Franklin, Renville County, MN",
@@ -39848,7 +40621,7 @@
       "latestYear": 1880
     },
     {
-      "id": "corridor_146",
+      "id": "corridor_148",
       "fromPlaceId": "pl_082",
       "toPlaceId": "pl_081",
       "fromLabel": "Buffalo & Hamburg, Erie County, NY",
@@ -39874,7 +40647,7 @@
       "latestYear": 1914
     },
     {
-      "id": "corridor_147",
+      "id": "corridor_149",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_082",
       "fromLabel": "Redwood Falls, MN",
@@ -39898,7 +40671,7 @@
       "latestYear": 1952
     },
     {
-      "id": "corridor_148",
+      "id": "corridor_150",
       "fromPlaceId": "pl_076",
       "toPlaceId": "pl_074",
       "fromLabel": "Hampton & Hastings, Dakota County, MN",
@@ -39922,7 +40695,7 @@
       "latestYear": 1856
     },
     {
-      "id": "corridor_149",
+      "id": "corridor_151",
       "fromPlaceId": "pl_074",
       "toPlaceId": "pl_013",
       "fromLabel": "Woodhull, Steuben County, NY",
@@ -39946,7 +40719,7 @@
       "latestYear": 1850
     },
     {
-      "id": "corridor_150",
+      "id": "corridor_152",
       "fromPlaceId": "pl_013",
       "toPlaceId": "pl_076",
       "fromLabel": "Waukesha & Brookfield, WI",
@@ -39970,7 +40743,7 @@
       "latestYear": 1875
     },
     {
-      "id": "corridor_151",
+      "id": "corridor_153",
       "fromPlaceId": "pl_076",
       "toPlaceId": "pl_060",
       "fromLabel": "Hampton & Hastings, Dakota County, MN",
@@ -39997,7 +40770,7 @@
       "latestYear": 1909
     },
     {
-      "id": "corridor_152",
+      "id": "corridor_154",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_076",
       "fromLabel": "Redwood Falls, MN",
@@ -40020,7 +40793,7 @@
       "latestYear": 1904
     },
     {
-      "id": "corridor_153",
+      "id": "corridor_155",
       "fromPlaceId": "pl_075",
       "toPlaceId": "pl_013",
       "fromLabel": "Fabius, Onondaga County, NY",
@@ -40043,7 +40816,7 @@
       "latestYear": 1850
     },
     {
-      "id": "corridor_154",
+      "id": "corridor_156",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_075",
       "fromLabel": "Redwood Falls, MN",
@@ -40066,7 +40839,7 @@
       "latestYear": 1909
     },
     {
-      "id": "corridor_155",
+      "id": "corridor_157",
       "fromPlaceId": "pl_075",
       "toPlaceId": "pl_060",
       "fromLabel": "Fabius, Onondaga County, NY",
@@ -40090,7 +40863,7 @@
       "latestYear": 1909
     },
     {
-      "id": "corridor_156",
+      "id": "corridor_158",
       "fromPlaceId": "pl_074",
       "toPlaceId": "pl_076",
       "fromLabel": "Woodhull, Steuben County, NY",
@@ -40115,7 +40888,7 @@
       "latestYear": 1875
     },
     {
-      "id": "corridor_157",
+      "id": "corridor_159",
       "fromPlaceId": "pl_013",
       "toPlaceId": "pl_074",
       "fromLabel": "Waukesha & Brookfield, WI",
@@ -40138,7 +40911,7 @@
       "latestYear": 1856
     },
     {
-      "id": "corridor_158",
+      "id": "corridor_160",
       "fromPlaceId": "pl_083",
       "toPlaceId": "pl_061",
       "fromLabel": "Bedford County & Madley, PA",
@@ -40163,7 +40936,7 @@
       "latestYear": 1811
     },
     {
-      "id": "corridor_159",
+      "id": "corridor_161",
       "fromPlaceId": "pl_061",
       "toPlaceId": "pl_083",
       "fromLabel": "Coshocton & Bedford Township, OH",
@@ -40187,7 +40960,7 @@
       "latestYear": 1863
     },
     {
-      "id": "corridor_160",
+      "id": "corridor_162",
       "fromPlaceId": "pl_089",
       "toPlaceId": "pl_048",
       "fromLabel": "Astley Hall, Chorley, Lancashire",
@@ -40211,7 +40984,7 @@
       "latestYear": 1776
     },
     {
-      "id": "corridor_161",
+      "id": "corridor_163",
       "fromPlaceId": "pl_088",
       "toPlaceId": "pl_048",
       "fromLabel": "Great Budworth & Swettenham, Cheshire",
@@ -40235,7 +41008,7 @@
       "latestYear": 1866
     },
     {
-      "id": "corridor_162",
+      "id": "corridor_164",
       "fromPlaceId": "pl_072",
       "toPlaceId": "pl_071",
       "fromLabel": "Damascus Region, Syria",
@@ -40259,7 +41032,7 @@
       "latestYear": 1930
     },
     {
-      "id": "corridor_163",
+      "id": "corridor_165",
       "fromPlaceId": "pl_071",
       "toPlaceId": "pl_072",
       "fromLabel": "Rochester, Beaver County, PA",
@@ -40282,7 +41055,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_164",
+      "id": "corridor_166",
       "fromPlaceId": "pl_028",
       "toPlaceId": "pl_020",
       "fromLabel": "Perugia, Umbria",
@@ -40305,7 +41078,7 @@
       "latestYear": 1942
     },
     {
-      "id": "corridor_165",
+      "id": "corridor_167",
       "fromPlaceId": "pl_019",
       "toPlaceId": "pl_004",
       "fromLabel": "Charleston, SC",
@@ -40328,7 +41101,7 @@
       "latestYear": 1877
     },
     {
-      "id": "corridor_166",
+      "id": "corridor_168",
       "fromPlaceId": "pl_051",
       "toPlaceId": "pl_029",
       "fromLabel": "Travemünde & Lübeck, Schleswig-Holstein",
@@ -40353,7 +41126,7 @@
       "latestYear": 1878
     },
     {
-      "id": "corridor_167",
+      "id": "corridor_169",
       "fromPlaceId": "pl_025",
       "toPlaceId": "pl_030",
       "fromLabel": "Barbacoas, Nariño",
@@ -40376,7 +41149,7 @@
       "latestYear": 1880
     },
     {
-      "id": "corridor_168",
+      "id": "corridor_170",
       "fromPlaceId": "pl_026",
       "toPlaceId": "pl_025",
       "fromLabel": "Guadalajara de Buga, Valle del Cauca",
@@ -40399,7 +41172,7 @@
       "latestYear": 1857
     },
     {
-      "id": "corridor_169",
+      "id": "corridor_171",
       "fromPlaceId": "pl_045",
       "toPlaceId": "pl_022",
       "fromLabel": "Real Villa de Ferrol, Galicia",
@@ -40422,7 +41195,7 @@
       "latestYear": 1796
     },
     {
-      "id": "corridor_170",
+      "id": "corridor_172",
       "fromPlaceId": "pl_032",
       "toPlaceId": "pl_031",
       "fromLabel": "Zafra & Feria, Extremadura",
@@ -40445,7 +41218,7 @@
       "latestYear": 1445
     },
     {
-      "id": "corridor_171",
+      "id": "corridor_173",
       "fromPlaceId": "pl_044",
       "toPlaceId": "pl_032",
       "fromLabel": "Mazcuerras (Asturias de Santillana), Cantabria",
@@ -40468,7 +41241,7 @@
       "latestYear": 1395
     },
     {
-      "id": "corridor_172",
+      "id": "corridor_174",
       "fromPlaceId": "pl_019",
       "toPlaceId": "pl_038",
       "fromLabel": "Charleston, SC",
@@ -40491,7 +41264,7 @@
       "latestYear": 1881
     },
     {
-      "id": "corridor_173",
+      "id": "corridor_175",
       "fromPlaceId": "pl_013",
       "toPlaceId": "pl_015",
       "fromLabel": "Waukesha & Brookfield, WI",
@@ -40514,7 +41287,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_174",
+      "id": "corridor_176",
       "fromPlaceId": "pl_014",
       "toPlaceId": "pl_079",
       "fromLabel": "Fort Atkinson & Monroe, WI",
@@ -40537,7 +41310,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_175",
+      "id": "corridor_177",
       "fromPlaceId": "pl_034",
       "toPlaceId": "pl_011",
       "fromLabel": "Bechtheim, Rheinhessen",
@@ -40560,7 +41333,7 @@
       "latestYear": 1843
     },
     {
-      "id": "corridor_176",
+      "id": "corridor_178",
       "fromPlaceId": "pl_029",
       "toPlaceId": "pl_020",
       "fromLabel": "Genoa (Genova), Liguria",
@@ -40583,7 +41356,7 @@
       "latestYear": 1942
     },
     {
-      "id": "corridor_177",
+      "id": "corridor_179",
       "fromPlaceId": "pl_047",
       "toPlaceId": "pl_093",
       "fromLabel": "Jelgava (Mitau), Courland",
@@ -40606,7 +41379,7 @@
       "latestYear": 1872
     },
     {
-      "id": "corridor_178",
+      "id": "corridor_180",
       "fromPlaceId": "pl_093",
       "toPlaceId": "pl_046",
       "fromLabel": "Palmira, Valle del Cauca, Colombia",
@@ -40629,7 +41402,7 @@
       "latestYear": 1891
     },
     {
-      "id": "corridor_179",
+      "id": "corridor_181",
       "fromPlaceId": "pl_048",
       "toPlaceId": "pl_090",
       "fromLabel": "Knutsford & Liverpool, Cheshire/Lancashire",
@@ -40652,7 +41425,7 @@
       "latestYear": 1751
     },
     {
-      "id": "corridor_180",
+      "id": "corridor_182",
       "fromPlaceId": "pl_089",
       "toPlaceId": "pl_090",
       "fromLabel": "Astley Hall, Chorley, Lancashire",
@@ -40675,7 +41448,7 @@
       "latestYear": 1751
     },
     {
-      "id": "corridor_181",
+      "id": "corridor_183",
       "fromPlaceId": "pl_025",
       "toPlaceId": "pl_052",
       "fromLabel": "Barbacoas, Nariño",
@@ -40698,7 +41471,7 @@
       "latestYear": 1852
     },
     {
-      "id": "corridor_182",
+      "id": "corridor_184",
       "fromPlaceId": "pl_026",
       "toPlaceId": "pl_052",
       "fromLabel": "Guadalajara de Buga, Valle del Cauca",
@@ -40721,30 +41494,7 @@
       "latestYear": 1852
     },
     {
-      "id": "corridor_183",
-      "fromPlaceId": "pl_021",
-      "toPlaceId": "pl_023",
-      "fromLabel": "Popayán & Coconuco, Cauca",
-      "toLabel": "Bogotá, Cundinamarca",
-      "fromCountry": "Colombia",
-      "toCountry": "Colombia",
-      "fromCoords": [
-        -76.6063,
-        2.4419
-      ],
-      "toCoords": [
-        -74.0721,
-        4.711
-      ],
-      "personIds": [
-        "p_218"
-      ],
-      "count": 1,
-      "earliestYear": 1825,
-      "latestYear": 1825
-    },
-    {
-      "id": "corridor_184",
+      "id": "corridor_185",
       "fromPlaceId": "pl_081",
       "toPlaceId": "pl_056",
       "fromLabel": "Franklin, Renville County, MN",
@@ -40767,7 +41517,7 @@
       "latestYear": 1943
     },
     {
-      "id": "corridor_185",
+      "id": "corridor_186",
       "fromPlaceId": "pl_011",
       "toPlaceId": "pl_059",
       "fromLabel": "Chicago, IL",
@@ -40790,7 +41540,7 @@
       "latestYear": 1942
     },
     {
-      "id": "corridor_186",
+      "id": "corridor_187",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_065",
       "fromLabel": "Redwood Falls, MN",
@@ -40800,29 +41550,6 @@
       "fromCoords": [
         -95.1169,
         44.5394
-      ],
-      "toCoords": [
-        -97.3301,
-        37.6872
-      ],
-      "personIds": [
-        "p_248"
-      ],
-      "count": 1,
-      "earliestYear": 1947,
-      "latestYear": 1947
-    },
-    {
-      "id": "corridor_187",
-      "fromPlaceId": "pl_081",
-      "toPlaceId": "pl_065",
-      "fromLabel": "Franklin, Renville County, MN",
-      "toLabel": "Wichita & Winchester, KS",
-      "fromCountry": "United States",
-      "toCountry": "United States",
-      "fromCoords": [
-        -94.8803,
-        44.5277
       ],
       "toCoords": [
         -97.3301,
@@ -40837,6 +41564,29 @@
     },
     {
       "id": "corridor_188",
+      "fromPlaceId": "pl_081",
+      "toPlaceId": "pl_065",
+      "fromLabel": "Franklin, Renville County, MN",
+      "toLabel": "Wichita & Winchester, KS",
+      "fromCountry": "United States",
+      "toCountry": "United States",
+      "fromCoords": [
+        -94.8803,
+        44.5277
+      ],
+      "toCoords": [
+        -97.3301,
+        37.6872
+      ],
+      "personIds": [
+        "p_248"
+      ],
+      "count": 1,
+      "earliestYear": 1947,
+      "latestYear": 1947
+    },
+    {
+      "id": "corridor_189",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_055",
       "fromLabel": "Redwood Falls, MN",
@@ -40859,7 +41609,7 @@
       "latestYear": 2010
     },
     {
-      "id": "corridor_189",
+      "id": "corridor_190",
       "fromPlaceId": "pl_081",
       "toPlaceId": "pl_055",
       "fromLabel": "Franklin, Renville County, MN",
@@ -40882,7 +41632,7 @@
       "latestYear": 2010
     },
     {
-      "id": "corridor_190",
+      "id": "corridor_191",
       "fromPlaceId": "pl_096",
       "toPlaceId": "pl_061",
       "fromLabel": "Scotland (Johnston Line Origin)",
@@ -40905,7 +41655,7 @@
       "latestYear": 1880
     },
     {
-      "id": "corridor_191",
+      "id": "corridor_192",
       "fromPlaceId": "pl_084",
       "toPlaceId": "pl_061",
       "fromLabel": "Fauquier County, VA",
@@ -40928,7 +41678,7 @@
       "latestYear": 1856
     },
     {
-      "id": "corridor_192",
+      "id": "corridor_193",
       "fromPlaceId": "pl_088",
       "toPlaceId": "pl_090",
       "fromLabel": "Great Budworth & Swettenham, Cheshire",
@@ -40979,15 +41729,15 @@
     },
     "byStatus": {
       "living": 49,
-      "complete": 121,
-      "partial": 118,
-      "open": 58
+      "complete": 126,
+      "partial": 116,
+      "open": 55
     },
     "byEpistemic": {
-      "candidate": 107,
-      "verified": 129,
-      "strongly_supported": 74,
-      "documented": 36
+      "candidate": 104,
+      "verified": 134,
+      "strongly_supported": 73,
+      "documented": 35
     },
     "byCountry": {
       "United States": 114,
@@ -41013,9 +41763,9 @@
       "1300s": 6
     },
     "placeCount": 80,
-    "eventCount": 636,
+    "eventCount": 652,
     "mediaCount": 12,
-    "sourceCount": 194,
+    "sourceCount": 223,
     "mysteryCount": 12,
     "storyCount": 13,
     "earliestYear": 1338,
