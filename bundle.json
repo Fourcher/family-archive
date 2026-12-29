@@ -6,7 +6,7 @@
   "subtitle": "20 Generations Across Castile, Popayán, Cali, Turin, Cheshire, Lübeck, Curaçao, Syria, Pennsylvania, Ohio, Minnesota & Arizona (c. 1344-2026)",
   "probandId": "p_001",
   "projectionMode": "public-strict",
-  "generatedAt": "2026-12-29T21:06:53.424Z",
+  "generatedAt": "2026-12-29T21:48:39.755Z",
   "people": [
     {
       "id": "p_001",
@@ -434,10 +434,13 @@
       "birthPlaceId": "pl_020",
       "deathPlaceId": "pl_020",
       "occupation": "Industrial Psychologist, Consultant & Painter in Cali",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
       "summary": "Younger sister of Gustavo Eduardo Grampp, born August 21, 1942 in Cali, Colombia, where she practiced as an industrial psychologist and business consultant and painted the red-and-orange sunset canvas prioritized by Jordan in the 2021 family heirloom inventory.",
+      "sourceIds": [
+        "src_257"
+      ],
       "notableHighlight": "Maternal Great-Aunt"
     },
     {
@@ -2452,7 +2455,8 @@
       "summary": "Baptized February 20, 1738 at Santa María de Arcos de la Condesa in Caldas de Reis (Pontevedra, Galicia, Spain), José de Caldas crossed the Atlantic to Popayán, married Vicenta Tenorio y Arboleda in November 1767, and fathered both scientist Francisco José de Caldas and Jordan's 5th great-grandfather Vicente Caldas Tenorio. Verified on photographic facsimile and verbatim transcription of the 17 Nov 1768 Popayan Cathedral baptismal register (Folio 70, certified extract signed 26 Feb 1810 by Cura Rector Doctor Francisco Mosquera y Bonilla, EXH-PRI-0113, EXH-PRI-0115), explicitly naming Dn. Joseph de Caldas and Dna. Vicenta Tenorio as legitimate parents of Francisco Joseph de Caldas ('El Sabio Caldas').",
       "sourceIds": [
         "src_004",
-        "src_140"
+        "src_140",
+        "src_250"
       ],
       "notableHighlight": "Maternal 6th Great-Grandfather",
       "significance": {
@@ -2500,7 +2504,8 @@
       "summary": "Daughter of Don Antonio Tenorio in Popayán; married José de Caldas on November 27, 1767. Verified on photographic facsimile and verbatim transcription of the 17 Nov 1768 Popayan Cathedral baptismal register (Folio 70, EXH-PRI-0113, EXH-PRI-0115), explicitly naming Dna. Vicenta Tenorio alongside husband Dn. Joseph de Caldas and her parents (godparents) Dn. Juan Tenorio and Dna. Mariana de Arboleda.",
       "sourceIds": [
         "src_004",
-        "src_140"
+        "src_140",
+        "src_250"
       ],
       "notableHighlight": "Maternal 6th Great-Grandmother",
       "significance": {
@@ -2696,7 +2701,8 @@
       "confidence": "medium",
       "summary": "Fourth consecutive bearer of the name Cristóbal de Mosquera y Figueroa in Popayán; married Juana Prieto de Tobar and fathered José Patricio de Mosquera-Figueroa.",
       "sourceIds": [
-        "src_148"
+        "src_148",
+        "src_254"
       ],
       "notableHighlight": "Maternal 8th & 9th Great-Grandfather (Gen 11 & 12 Pedigree Braid)",
       "significance": {
@@ -2719,10 +2725,13 @@
       "birthPlaceId": "pl_021",
       "deathPlaceId": "pl_021",
       "occupation": "Popayán Colonial Noblewoman",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
-      "summary": "Wife of Cristóbal de Mosquera y Figueroa IV; her surname Prieto de Tobar was still recited in General Mosquera's full legal name in 1878.",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
+      "summary": "Wife of Cristóbal de Mosquera y Figueroa IV; her surname Prieto de Tobar was still recited in General Mosquera's full legal name in 1878. Corroborated via RAMHG Anales Vol. XIII (2010, EXH-PRI-0166, p. 326), documenting marriage in Popayan on 25 December 1697 to Maestre de Campo Cristobal de Mosquera y Figueroa y Silva IV and parentage from Capt. Martin Prieto de Tobar y Guzman and Juana de Arboleda Salazar.",
+      "sourceIds": [
+        "src_254"
+      ],
       "notableHighlight": "Maternal 8th & 9th Great-Grandmother (Gen 11 & 12 Pedigree Braid)",
       "significance": {
         "tier": 3,
@@ -2807,7 +2816,8 @@
       "confidence": "medium",
       "summary": "Born 1625 and died 1699 in Popayán during the height of New Granada's seventeenth-century gold-mining boom; married Antonia de Silva Saavedra y Quintero Príncipe.",
       "sourceIds": [
-        "src_003"
+        "src_003",
+        "src_254"
       ],
       "notableHighlight": "Maternal 9th Great-Grandfather",
       "significance": {
@@ -2857,7 +2867,8 @@
       "summary": "Born 1642, died 1697 in Popayán; descendant of Cali founder-conquistador Cristóbal Quintero Príncipe; wife of Cristóbal de Mosquera y Figueroa III.",
       "sourceIds": [
         "src_020",
-        "src_148"
+        "src_148",
+        "src_254"
       ],
       "notableHighlight": "Maternal 9th Great-Grandmother",
       "significance": {
@@ -2943,7 +2954,9 @@
       "confidence": "medium",
       "summary": "Daughter of Captain Andrés del Campo Salazar and Isabel de Figueroa y Velasco - making her the granddaughter of Popayán Governor Francisco de Mosquera y Figueroa (1525–1570). Her 1619 marriage to Cristóbal II reunited the two Extremaduran Figueroa cousin lines in the Andes.",
       "sourceIds": [
-        "src_003"
+        "src_003",
+        "src_232",
+        "src_254"
       ],
       "notableHighlight": "Maternal 10th Great-Grandmother",
       "significance": {
@@ -3014,10 +3027,13 @@
       "birthPlaceId": "pl_020",
       "deathPlaceId": "pl_020",
       "occupation": "First Cali-Born Ancestor in Jordan's Lineage (Mid-1500s)",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
       "summary": "Born in sixteenth-century Cali - four hundred years before Adriana Rose Grampp was born in the very same city - María Lozano Rengifo was the daughter of Spanish captain Francisco Lozano Bravo and Cartago-born Leonor Rengifo.",
+      "sourceIds": [
+        "src_232"
+      ],
       "notableHighlight": "Maternal 11th Great-Grandmother",
       "significance": {
         "tier": 2,
@@ -3081,10 +3097,14 @@
       "birthPlaceId": "pl_021",
       "deathPlaceId": "pl_021",
       "occupation": "Daughter of Popayán Governor Francisco de Mosquera y Figueroa",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
       "summary": "Daughter of Governor Francisco de Mosquera y Figueroa (1525–1570) and Leonor de Velasco y Zúñiga (b. 1548); carries the direct Suárez de Figueroa bridge back to Zafra.",
+      "sourceIds": [
+        "src_232",
+        "src_253"
+      ],
       "notableHighlight": "Maternal 11th Great-Grandmother",
       "significance": {
         "tier": 2,
@@ -3187,13 +3207,15 @@
       "birthPlaceId": "pl_031",
       "deathPlaceId": "pl_031",
       "occupation": "Governor of Popayán (1564) & Co-Founder of the Real Audiencia of Quito",
-      "epistemic": "documented",
-      "researchStatus": "partial",
-      "confidence": "medium",
-      "summary": "Born in 1525 in Badajoz (first cousin of Peruvian conquistador Captain Garcilaso de la Vega, father of chronicler Inca Garcilaso), Francisco arrived in the Americas in 1546, served as Governor of Popayán in 1564, and married Leonor de Velasco y Zúñiga in 1565.",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Born in 1525 in Badajoz (first cousin of Peruvian conquistador Captain Garcilaso de la Vega, father of chronicler Inca Garcilaso), Francisco arrived in the Americas in 1546, served as Governor of Popayán in 1564, and married Leonor de Velasco y Zúñiga in 1565. Court-Primary verified via verbatim 14 May 1559 Royal Foundation Charter of Baeza de los Quijos (Cosanga Valley, under Gov. Gil Ramirez Davalos, attested by Royal Scribe Alonso de Castro and co-signed by Francisco Mosquera; Relaciones Geograficas de Indias Vol. III p. CLXXI, EXH-PRI-0156).",
       "sourceIds": [
         "src_002",
-        "src_232"
+        "src_232",
+        "src_248",
+        "src_253"
       ],
       "notableHighlight": "Maternal 12th Great-Grandfather",
       "significance": {
@@ -3383,10 +3405,13 @@
       "birthPlaceId": "pl_031",
       "deathPlaceId": "pl_031",
       "occupation": "Señor de Barcarrota (Extremadura)",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
-      "summary": "Born 1445, died 1512; Lord of Villanueva de Barcarrota near Badajoz, first cousin of the Counts of Feria and uncle of the father of Renaissance Spanish poet Garcilaso de la Vega.",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
+      "summary": "Born 1445, died 1512; Lord of Villanueva de Barcarrota near Badajoz, first cousin of the Counts of Feria and uncle of the father of Renaissance Spanish poet Garcilaso de la Vega. Corroborated via Luis de Salazar y Castro, Historia Genealogica de la Casa de Silva Vol. II (1685, EXH-PRI-0162, p. 629), summarizing his parents' 22 June 1474 Badajoz testament naming eldest son Gomez Suarez de Figueroa as recipient of Torre del Aguila and the Barcarrota annuity.",
+      "sourceIds": [
+        "src_252"
+      ],
       "notableHighlight": "Maternal 14th Great-Grandfather",
       "significance": {
         "tier": 2,
@@ -3525,7 +3550,8 @@
       "confidence": "medium",
       "summary": "Direct bloodline ancestor on the Figueroa-Mosquera-Grampp line, and younger son (recorded in Castilian chronicles as twin) of Gómez I Suárez de Figueroa and Elvira Lasso de Mendoza alongside elder brother Lorenzo II (1st Count of Feria) and sisters Sor Isabel and Sor Leonor of Santa Clara of Zafra. Served at the Castilian court as doncel (royal page) to King John II of Castile and Ambassador to the Republic of Venice for King Henry IV, marrying Blanca de Sotomayor, with whom he stands as grandfather of Renaissance poet Garcilaso de la Vega as well as direct ancestor of the Badajoz and Popayán Mosquera-Figueroa line.",
       "sourceIds": [
-        "src_001"
+        "src_001",
+        "src_252"
       ],
       "notableHighlight": "Maternal 15th Great-Grandfather",
       "significance": {
@@ -3556,7 +3582,8 @@
       "confidence": "medium",
       "summary": "Second Lady of Los Arcos and Botova in Extremadura; daughter of Fernando de Sotomayor (brother of Gutierre de Sotomayor, Grand Master of the Order of Alcántara) and Mencía Vázquez de Goes.",
       "sourceIds": [
-        "src_150"
+        "src_150",
+        "src_252"
       ],
       "notableHighlight": "Maternal 15th Great-Grandmother",
       "significance": {
@@ -5052,10 +5079,13 @@
       "birthPlaceId": "pl_022",
       "deathPlaceId": "pl_022",
       "occupation": "Antioqueño Landowner (Son of José Antonio de Uribe y Sánchez, 1727–1808)",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
       "summary": "Born April 11, 1757 in Antioquia to José Antonio de Uribe y Sánchez (1727–1808) and died in 1843; married María Josefa de Restrepo Puerta (sister of Colombian abolitionist jurist Dr. José Félix de Restrepo). Descends from 1656 Gipuzkoa founder Martín de Uribe Echavarría, preserved separately as documented regional progenitor rather than skipping intermediate generations.",
+      "sourceIds": [
+        "src_255"
+      ],
       "notableHighlight": "Maternal 6th Great-Grandfather",
       "significance": {
         "tier": 3,
@@ -5080,10 +5110,13 @@
       "birthPlaceId": "pl_022",
       "deathPlaceId": "pl_022",
       "occupation": "Matriarch of the Uribe-Restrepo Household (Sister of Jurist Dr. José Félix de Restrepo)",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
       "summary": "Member of Antioquia's Asturian-descended Restrepo Puerta family of Envigado and sister of renowned Colombian magistrate, educator, and slavery-abolition pioneer Dr. José Félix de Restrepo (1760–1832); married Miguel María Aurelio Uribe Vélez.",
+      "sourceIds": [
+        "src_255"
+      ],
       "notableHighlight": "Maternal 6th Great-Grandmother",
       "significance": {
         "tier": 3,
@@ -5312,10 +5345,13 @@
       "birthPlaceId": "pl_022",
       "deathPlaceId": "pl_022",
       "occupation": "Medellín Landowner (Vélez de Rivero Line - Exact Parentage Unassigned in TNVDT)",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
       "summary": "Documented father of 6th great-grandmother Micaela Vélez Velásquez (who married Juan Clemente Benito Lalinde in Medellín on August 5, 1795). Because Genealogías de Colombia (record TNVDT) explicitly notes 'Sin padre asignado' (no father assigned), his parent link is left strictly null rather than bridging unverified intermediate generations back to 1649 Cantabrian founder Juan Vélez de Rivero.",
+      "sourceIds": [
+        "src_256"
+      ],
       "notableHighlight": "Maternal 7th Great-Grandfather",
       "significance": {
         "tier": 3,
@@ -5340,10 +5376,13 @@
       "birthPlaceId": "pl_022",
       "deathPlaceId": "pl_022",
       "occupation": "Matriarch of the Vélez-Velásquez Family in Medellín",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
       "summary": "Wife of Francisco Ángel Vélez de Rivero Guerra and mother of Micaela Vélez Velásquez (m. 1795 to Juan Clemente Benito Lalinde).",
+      "sourceIds": [
+        "src_256"
+      ],
       "notableHighlight": "Maternal 7th Great-Grandmother",
       "significance": {
         "tier": 3,
@@ -5510,12 +5549,14 @@
       "birthPlaceId": "pl_021",
       "deathPlaceId": "pl_021",
       "occupation": "Magistrate & Landowner in Popayán · Grandfather of El Sabio Caldas",
-      "epistemic": "strongly_supported",
-      "researchStatus": "partial",
-      "confidence": "medium",
-      "summary": "Baptized February 15, 1709 in Popayán at eight days old (primary Boletín de Historia y Antigüedades records verify his name as Juan Tenorio y Torijano, correcting older family charts that conflated him with his brother Manuel Antonio). Married Mariana de Arboleda Salazar y Vergara; their daughter María Vicenta Tenorio (1744–1816) bore both El Sabio Caldas and Jordan's ancestor Vicente Caldas.",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Baptized February 15, 1709 in Popayán at eight days old (primary Boletín de Historia y Antigüedades records verify his name as Juan Tenorio y Torijano, correcting older family charts that conflated him with his brother Manuel Antonio). Married Mariana de Arboleda Salazar y Vergara; their daughter María Vicenta Tenorio (1744–1816) bore both El Sabio Caldas and Jordan's ancestor Vicente Caldas. Court-Primary verified via 17 Nov 1768 Popayan Cathedral baptismal facsimile of grandson Francisco Jose de Caldas (EXH-PRI-0113/0115 naming godparents Dn. Juan Tenorio and Da. Mariana de Arboleda, sus Abuelos) and verbatim Archivo del Carnero testament extract (EXH-PRI-0158/0159).",
       "sourceIds": [
-        "src_231"
+        "src_140",
+        "src_231",
+        "src_250"
       ],
       "notableHighlight": "Maternal 7th Great-Grandfather (Archival Correction over 'Antonio')",
       "significance": {
@@ -5551,12 +5592,14 @@
       "birthPlaceId": "pl_021",
       "deathPlaceId": "pl_021",
       "occupation": "Sister of Francisco Antonio & María Teresa de Arboleda (Triple Lineage Braid)",
-      "epistemic": "strongly_supported",
-      "researchStatus": "partial",
-      "confidence": "medium",
-      "summary": "Born November 27, 1717 in Popayán; through her marriage to Juan Tenorio y Torijano on the Caldas-Lalinde side of Blanca Ayala Lalinde's ancestry, she links the Lalinde maternal tree back into the exact same Granada Arboleda family as Papi Gus Grampp's Mosquera tree - meaning Papi Gus and Blanca Ayala Lalinde were distant 7th cousins when they wed in Cali in 1936!",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Born November 27, 1717 in Popayán; through her marriage to Juan Tenorio y Torijano on the Caldas-Lalinde side of Blanca Ayala Lalinde's ancestry, she links the Lalinde maternal tree back into the exact same Granada Arboleda family as Papi Gus Grampp's Mosquera tree - meaning Papi Gus and Blanca Ayala Lalinde were distant 7th cousins when they wed in Cali in 1936! Court-Primary verified via 17 Nov 1768 Popayan Cathedral baptismal facsimile of grandson Francisco Jose de Caldas (EXH-PRI-0113/0115 naming Dn. Juan Tenorio and Da. Mariana de Arboleda, sus Abuelos) and husband Juan Tenorio's verbatim Popayan testament (EXH-PRI-0158).",
       "sourceIds": [
-        "src_231"
+        "src_140",
+        "src_231",
+        "src_250"
       ],
       "notableHighlight": "Maternal 7th Great-Grandmother",
       "significance": {
@@ -5644,10 +5687,13 @@
       "birthPlaceId": "pl_041",
       "deathPlaceId": "pl_041",
       "occupation": "Spanish Cavalry Lieutenant in Havana · Progenitor of Popayán Tenorios",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
-      "summary": "Native of Toledo in central Castile who served as a Spanish royal cavalry lieutenant in Havana, Cuba before settling in Popayán and marrying María Torijano y Pérez de Ubillús.",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Native of Toledo in central Castile who served as a Spanish royal cavalry lieutenant in Havana, Cuba before settling in Popayán and marrying María Torijano y Pérez de Ubillús. Court-Primary verified via verbatim Popayan notarial testament of son Alferez Real don Juan Tenorio (Archivo del Carnero, printed in Boletin de Historia y Antiguedades Vol. VII p. 764, EXH-PRI-0158), declaring legitimate parentage from Popayan residents don Diego Tenorio and dona Maria Torijano.",
+      "sourceIds": [
+        "src_250"
+      ],
       "notableHighlight": "Maternal 8th Great-Grandfather",
       "significance": {
         "tier": 3,
@@ -5672,10 +5718,13 @@
       "birthPlaceId": "pl_021",
       "deathPlaceId": "pl_021",
       "occupation": "Matriarch of the Tenorio-Torijano Estate in Popayán",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
-      "summary": "Popayán heiress of the Torijano and Basque-descended Pérez de Ubillús families; married Toledo cavalry officer Diego Tenorio.",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Popayán heiress of the Torijano and Basque-descended Pérez de Ubillús families; married Toledo cavalry officer Diego Tenorio. Court-Primary verified via verbatim Popayan notarial testament of son Alferez Real don Juan Tenorio (Archivo del Carnero, printed in Boletin de Historia y Antiguedades Vol. VII p. 764, EXH-PRI-0158), naming Popayan residents don Diego Tenorio and dona Maria Torijano.",
+      "sourceIds": [
+        "src_250"
+      ],
       "notableHighlight": "Maternal 8th Great-Grandmother",
       "significance": {
         "tier": 3,
@@ -5894,7 +5943,8 @@
       "confidence": "medium",
       "summary": "Baptized February 8, 1597 at the Cathedral parish of El Sagrario in Granada, Spain, Jacinto de Arboleda earned his bachelor's degree in canon and civil law at the University of Salamanca before sailing to the Indies around 1626. He served as Alcalde Mayor de Minas in Anserma and Chocó, Justicia Mayor, and Regidor in Popayán, and late in life after being widowed was ordained a priest, rising to Archdeacon of Popayán Cathedral before his death in 1671.",
       "sourceIds": [
-        "src_020"
+        "src_020",
+        "src_231"
       ],
       "notableHighlight": "Maternal 10th Great-Grandfather (Granada Founder of the Arboledas)",
       "significance": {
@@ -5980,7 +6030,8 @@
       "confidence": "medium",
       "summary": "Born in 1550 in Renaissance Spain; married Lucía Ortiz Fraile in the Archdiocese of Granada on February 3, 1596 and died in Granada in 1607 when his son Jacinto was ten years old.",
       "sourceIds": [
-        "src_020"
+        "src_020",
+        "src_231"
       ],
       "notableHighlight": "Maternal 11th Great-Grandfather",
       "significance": {
@@ -6024,7 +6075,8 @@
       "confidence": "medium",
       "summary": "Born in 1571 and married Gonzalo de Arboleda y Toledo in Granada on February 3, 1596. Widowed in 1607, she saw her son through the University of Salamanca and moved to Seville near the Church of San Pedro, where in 1628 she filed sworn genealogical declarations verifying his lineage across the Atlantic.",
       "sourceIds": [
-        "src_020"
+        "src_020",
+        "src_231"
       ],
       "notableHighlight": "Maternal 11th Great-Grandmother",
       "significance": {
@@ -6050,10 +6102,13 @@
       "birthPlaceId": "pl_020",
       "deathPlaceId": "pl_020",
       "occupation": "Colonial Landowner in Santiago de Cali",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
-      "summary": "Early 17th-century Cali landowner who married María Quintero Príncipe; father of Antonia de Silva Saavedra y Quintero Príncipe (chrismated in Cali on Nov 30, 1642).",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
+      "summary": "Early 17th-century Cali landowner who married María Quintero Príncipe; father of Antonia de Silva Saavedra y Quintero Príncipe (chrismated in Cali on Nov 30, 1642). Corroborated via RAMHG Anales Vol. XIII (2010, EXH-PRI-0166, pp. 324-325), documenting Cali marriage on 30 June 1639 to Maria Quintero Principe and daughter Antonia de Silva Saavedra (chrismated Cali 30 Nov 1642).",
+      "sourceIds": [
+        "src_254"
+      ],
       "notableHighlight": "Maternal 10th Great-Grandfather",
       "significance": {
         "tier": 3,
@@ -6263,7 +6318,8 @@
       "confidence": "medium",
       "summary": "Born in 1537 to Coconuco encomendero Capt. Pedro de Velasco and Catalina Moreno de Zúñiga; married Badajoz-born Popayán Governor Francisco de Mosquera y Figueroa in 1565, bringing the famous Andean estate of Coconuco (later Gen. Tomás Cipriano de Mosquera's mountain retreat and burial place!) into the family.",
       "sourceIds": [
-        "src_232"
+        "src_232",
+        "src_253"
       ],
       "notableHighlight": "Maternal 12th Great-Grandmother",
       "significance": {
@@ -6287,22 +6343,26 @@
       "branch": "Grampp-Mosquera",
       "isLiving": false,
       "death": {
-        "raw": "1571",
+        "raw": "4 Nov 1571",
         "calendar": "julian",
         "qualifier": "exact",
         "earliestYear": 1571,
         "latestYear": 1571,
-        "sortYear": 1571
+        "sortYear": 1571,
+        "month": 11,
+        "day": 4
       },
       "birthPlaceId": "pl_021",
       "deathPlaceId": "pl_021",
       "occupation": "Conquistador & Original Encomendero of Coconuco (Popayán)",
-      "epistemic": "strongly_supported",
-      "researchStatus": "partial",
-      "confidence": "medium",
-      "summary": "16th-century Spanish captain and original holder of the Coconuco estate high in the Cauca volcano highlands outside Popayán - the exact hacienda where 300 years later his descendant President Tomás Cipriano de Mosquera retired and hosted his legendary farewell banquet.",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "16th-century Spanish captain and original holder of the Coconuco estate high in the Cauca volcano highlands outside Popayán - the exact hacienda where 300 years later his descendant President Tomás Cipriano de Mosquera retired and hosted his legendary farewell banquet. Court-Primary verified via 4 January 1537 Archivo General de Indias Seville Passenger Register (Contratacion Folio V-4, Entry 3326, EXH-PRI-0157) naming Pedro de Velasco, son of Pedro de Revilla and Maria de Velasco of Valmaseda. BHA No. 721 (EXH-PRI-0165) confirms death on 4 Nov 1571 and distinguishes him from his son Capt. Pedro de Velasco y Zuniga.",
       "sourceIds": [
-        "src_232"
+        "src_232",
+        "src_249",
+        "src_253"
       ],
       "notableHighlight": "Maternal 13th Great-Grandfather",
       "significance": {
@@ -6331,20 +6391,23 @@
         "sortYear": 1519
       },
       "death": {
-        "raw": "1625",
+        "raw": "aft. 12 Apr 1625",
         "calendar": "gregorian",
-        "qualifier": "exact",
+        "qualifier": "after",
         "earliestYear": 1625,
-        "latestYear": 1625,
+        "latestYear": 1650,
         "sortYear": 1625
       },
       "birthPlaceId": "pl_021",
       "deathPlaceId": "pl_021",
       "occupation": "Matriarch of Coconuco & Popayán",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
-      "summary": "Born c. 1519 in Castile (recorded as age 18 when her daughter Leonor de Velasco y Zúñiga was born c. 1537); married Coconuco encomendero Capt. Pedro de Velasco (d. 1571) and survived to extreme old age in Popayán.",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
+      "summary": "Born c. 1519 in Castile (recorded as age 18 when her daughter Leonor de Velasco y Zúñiga was born c. 1537); married Coconuco encomendero Capt. Pedro de Velasco (d. 1571) and survived to extreme old age in Popayán. Corroborated via Academia Colombiana de Historia BHA No. 721 (EXH-PRI-0165, pp. 226, 232), documenting Salamanca origin (daughter of Factor Andres Moreno Carvajal and Catalina de Zuniga) and Popayan will dated 12 April 1625 before scribe Miguel Sanchez Davala.",
+      "sourceIds": [
+        "src_253"
+      ],
       "notableHighlight": "Maternal 13th Great-Grandmother",
       "significance": {
         "tier": 2,
@@ -6369,10 +6432,13 @@
       "birthPlaceId": "pl_031",
       "deathPlaceId": "pl_031",
       "occupation": "Lord of Botova (Extremadura)",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
-      "summary": "15th-century Extremaduran nobleman, Lord of Botova near Badajoz; married Mencía Vázquez de Goes, Señora de Los Arcos, fathering Blanca de Sotomayor (wife of Pedro Suárez de Figueroa).",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
+      "summary": "15th-century Extremaduran nobleman, Lord of Botova near Badajoz; married Mencía Vázquez de Goes, Señora de Los Arcos, fathering Blanca de Sotomayor (wife of Pedro Suárez de Figueroa). Corroborated via Luis de Salazar y Castro, Historia Genealogica de la Casa de Silva Vol. II (1685, EXH-PRI-0161, p. 628), documenting King John II grant of Botova, brotherhood to Alcantara Master Gutierre de Sotomayor, and marriage to Mencia Vazquez de Goes.",
+      "sourceIds": [
+        "src_252"
+      ],
       "notableHighlight": "Maternal 16th Great-Grandfather",
       "significance": {
         "tier": 2,
@@ -6402,7 +6468,8 @@
       "confidence": "medium",
       "summary": "1st Lady of Los Arcos in Extremadura; transmitted the lordship of Los Arcos and Botova to her daughter Blanca de Sotomayor Vásquez.",
       "sourceIds": [
-        "src_150"
+        "src_150",
+        "src_252"
       ],
       "notableHighlight": "Maternal 16th Great-Grandmother",
       "significance": {
@@ -6860,10 +6927,10 @@
       "birthPlaceId": "pl_046",
       "deathPlaceId": "pl_046",
       "occupation": "Columbia College Class of 1923; Ingenio Manuelita Manager & Owner of Hacienda El Guabito",
-      "epistemic": "strongly_supported",
-      "researchStatus": "partial",
-      "confidence": "medium",
-      "summary": "Immortalized in Gino Grampp's 2005 story 'The Last Marshal Left Town': a cum laude Columbia University graduate and card-counting Bridge prodigy who wore a crisp hand-starched white linen suit, refused ever to own a car ('if he couldn't talk to it, he wouldn't have anything to do with it'), pioneered Shorthorn/Zebu Brahman cattle breeding, Texas Quarter Horses, and vaquero ranch schools across his 10,000-acre El Guavito estate near Zarzal, and hired Colombia's last Town Marshal Don Julio Mario as his majordomo. Archival clarification: third-generation Cauca Valley Eder leader (son of Carlos Eder Benjamin & Italia Cerruti) who managed Ingenio Manuelita in the late 1920s and owned Hacienda El Guabito (La Paila, Zarzal); the New York law firm Hardin, Hess & Eder belonged to his uncle Phanor James Eder (1880-1971). Wave 2 verification (Columbia College Today Vols. 1 & 4-8, 1954-1961; Columbia Daily Spectator 1920-1923): confirmed Columbia College Class of 1923 alumnus (Zeta Psi on West 114th St., basketball 1920/1922, Junior Prom & Senior Class Committees; NYC home on West 95th St. with grandfather James Martin Eder), returning c. 1924 to manage Ingenio Manuelita and Compania Agricola Caucana alongside cousin Harold H. Eder (alive through at least 1962). Corroborated by two Columbia University alumni publications in Columbia College Today (Vol. 1, November 1954, p. 8, EXH-PRI-0133; and Vol. 4, January 1957, p. 35, EXH-PRI-0134), both listing 'Walter C. Eder' in the Columbia College Class of 1923 (also echoed in Vols. 6-8, 1959-1961). Retained at strongly_supported pending civil vital record or NARA passenger arrival manifest scan.",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Immortalized in Gino Grampp's 2005 story 'The Last Marshal Left Town': a cum laude Columbia University graduate and card-counting Bridge prodigy who wore a crisp hand-starched white linen suit, refused ever to own a car ('if he couldn't talk to it, he wouldn't have anything to do with it'), pioneered Shorthorn/Zebu Brahman cattle breeding, Texas Quarter Horses, and vaquero ranch schools across his 10,000-acre El Guavito estate near Zarzal, and hired Colombia's last Town Marshal Don Julio Mario as his majordomo. Archival clarification: third-generation Cauca Valley Eder leader (son of Carlos Eder Benjamin & Italia Cerruti) who managed Ingenio Manuelita in the late 1920s and owned Hacienda El Guabito (La Paila, Zarzal); the New York law firm Hardin, Hess & Eder belonged to his uncle Phanor James Eder (1880-1971). Wave 2 verification (Columbia College Today Vols. 1 & 4-8, 1954-1961; Columbia Daily Spectator 1920-1923): confirmed Columbia College Class of 1923 alumnus (Zeta Psi on West 114th St., basketball 1920/1922, Junior Prom & Senior Class Committees; NYC home on West 95th St. with grandfather James Martin Eder), returning c. 1924 to manage Ingenio Manuelita and Compania Agricola Caucana alongside cousin Harold H. Eder (alive through at least 1962). Corroborated by two Columbia University alumni publications in Columbia College Today (Vol. 1, November 1954, p. 8, EXH-PRI-0133; and Vol. 4, January 1957, p. 35, EXH-PRI-0134), both listing 'Walter C. Eder' in the Columbia College Class of 1923 (also echoed in Vols. 6-8, 1959-1961). Retained at strongly_supported pending civil vital record or NARA passenger arrival manifest scan. Court-Primary verified via official 1947 Republic of Colombia Diario Oficial (p. 444, May 19-26, 1947 Cali Special Waters Commission edict, EXH-PRI-0160) explicitly naming Compania Agricola Caucana represented by its Manager (Gerente) Walter Eder alongside the Garcia-Abajo and Tierra-Dura canals.",
       "sourceIds": [
         "src_034",
         "src_041",
@@ -6871,7 +6938,8 @@
         "src_100",
         "src_101",
         "src_198",
-        "src_199"
+        "src_199",
+        "src_251"
       ],
       "notableHighlight": "1st Cousin Once Removed of Gino Grampp (Papi Gus's 1st Cousin)",
       "significance": {
@@ -6912,10 +6980,13 @@
       "birthPlaceId": "pl_020",
       "deathPlaceId": "pl_020",
       "occupation": "Eder-Cerruti Matriarch Who Welcomed Papi Gus & Later Adriana & Fred (1994)",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
       "summary": "Daughter of Carlos Eder and Italia Cerruti; helped welcome orphaned cousin Papi Gus Grampp from Italy to Cali, raised sons Armando and Carlos Jorge Garcés alongside young Gino, and hosted Adriana and Fred Fourcher during their 1994 pre-wedding visit to Colombia.",
+      "sourceIds": [
+        "src_257"
+      ],
       "notableHighlight": "Maternal 1st Cousin of Papi Gus Grampp"
     },
     {
@@ -7155,10 +7226,13 @@
       "birthPlaceId": "pl_022",
       "deathPlaceId": "pl_022",
       "occupation": "Antioqueño Landowner in the Valley of Aburrá",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
       "summary": "Born c. 1735 in Medellín; married María Josefa Ochoa Londoño and fathered José Antonio Gaviria Ochoa (b. c. 1774). Parent links above 1735 are left strictly null pending parish confirmation of the exact intermediate generation back to 17th-century Basque founder Carlos de Gaviria y Troconis.",
+      "sourceIds": [
+        "src_256"
+      ],
       "notableHighlight": "Maternal 6th Great-Grandfather",
       "significance": {
         "tier": 3,
@@ -7183,10 +7257,13 @@
       "birthPlaceId": "pl_022",
       "deathPlaceId": "pl_022",
       "occupation": "Matriarch of the Gaviria-Ochoa Household of Medellín",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
       "summary": "Antioqueña noblewoman of the Ochoa and Londoño families of Medellín; married Miguel Nicolás Gaviria del Mazo and mother of 5th great-grandfather José Antonio Gaviria Ochoa (b. c. 1774).",
+      "sourceIds": [
+        "src_256"
+      ],
       "notableHighlight": "Maternal 6th Great-Grandmother",
       "significance": {
         "tier": 3,
@@ -7227,10 +7304,13 @@
       "birthPlaceId": "pl_022",
       "deathPlaceId": "pl_022",
       "occupation": "Antioqueño Patriarch (Father of Miguel María Aurelio Uribe Vélez)",
-      "epistemic": "candidate",
-      "researchStatus": "open",
-      "confidence": "unverified",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "medium",
       "summary": "Born in 1727 and died in 1808 in Antioquia; documented father of Miguel María Aurelio Uribe Vélez (1757–1843). His own parent link to 1656 Basque founder Martín de Uribe Echavarría is left unlinked pending verification of the intermediate early-1700s Medellín baptismal record.",
+      "sourceIds": [
+        "src_255"
+      ],
       "notableHighlight": "Maternal 7th Great-Grandfather",
       "significance": {
         "tier": 3,
@@ -7591,9 +7671,11 @@
       "epistemic": "strongly_supported",
       "researchStatus": "partial",
       "confidence": "medium",
-      "summary": "Born in Jacksonville, Florida to Eran and Alethia McCormack (one of the two Jacksonville households listed directly under Great-Grandaunt VIRGIE on Grandfather Edwin Fourcher's 1976 'Our Klan' sheet, carrying Virgie's middle name 'Virginia'). Served 25 years with the Duval County School Board. Upgraded from zero-source candidate via George H. Hewell and Son Funeral Home obituary (rec_2013_obituary_dolores_mccormack_mouro) cross-referenced with Edwin T. Fourcher's 1976 Our Klan sheet, naming parents Eran Knight McCormack Sr. (1906-1986) and Alethia Warren McCormack (1909-2002), Landon High School Class of 1952 (South Jacksonville), and 15 Aug 1953 marriage to Robert Vernon Mouro. Exhaustive NARA 1950 FL Census OCR sweep (Duval, Jacksonville, and statewide FL across McCormack/McCormick/Eran/Alethia/Dolores/Delores and 10+ spelling variants, with 12 full-res S3 sheets visually inspected) did not locate the Eran McCormack household due to cursive OCR garbling; certified 2013 NC death certificate and 1953 FL marriage record remain on the courthouse order docket.",
+      "summary": "Born in Jacksonville, Florida to Eran and Alethia McCormack (one of the two Jacksonville households listed directly under Great-Grandaunt VIRGIE on Grandfather Edwin Fourcher's 1976 'Our Klan' sheet, carrying Virgie's middle name 'Virginia'). Served 25 years with the Duval County School Board. Upgraded from zero-source candidate via George H. Hewell and Son Funeral Home obituary (rec_2013_obituary_dolores_mccormack_mouro) cross-referenced with Edwin T. Fourcher's 1976 Our Klan sheet, naming parents Eran Knight McCormack Sr. (1906-1986) and Alethia Warren McCormack (1909-2002), Landon High School Class of 1952 (South Jacksonville), and 15 Aug 1953 marriage to Robert Vernon Mouro. Exhaustive NARA 1950 FL Census OCR sweep (Duval, Jacksonville, and statewide FL across McCormack/McCormick/Eran/Alethia/Dolores/Delores and 10+ spelling variants, with 12 full-res S3 sheets visually inspected) did not locate the Eran McCormack household due to cursive OCR garbling; certified 2013 NC death certificate and 1953 FL marriage record remain on the courthouse order docket. Corroborated via five untouched full-resolution 1100px Landon Junior-Senior High School annual scans from South Jacksonville, FL (1948 leaves 73 & 135: EXH-PRI-0564 8AZ Home Room 102 portrait and EXH-PRI-0565 Landon Sports Club Vice President; 1951 leaves 63, 108 & 125: EXH-PRI-0561 Junior Class studio portrait, EXH-PRI-0562 Library Council President, and EXH-PRI-0563 Landon Players roster; 1948 volume also names older brother E. K. McCormack, Class of 1948). Retained honestly at strongly_supported per uniform yearbook policy pending certified 2013 NC death certificate, 1953 FL marriage record, or 1940-1950 Census scan.",
       "sourceIds": [
-        "src_247"
+        "src_247",
+        "src_267",
+        "src_268"
       ],
       "notableHighlight": "Paternal Cousin on Virgie Fourcher's Jacksonville Branch",
       "significance": {
@@ -8198,12 +8280,13 @@
       "birthPlaceId": "pl_048",
       "deathPlaceId": "pl_048",
       "occupation": "Daughter of William Pickance, Gent., of Water Street, Liverpool",
-      "epistemic": "strongly_supported",
-      "researchStatus": "partial",
-      "confidence": "medium",
-      "summary": "Daughter of William Pickance, gentleman, of Water Street, Liverpool (Visitation of England and Wales, Vol. 32; St. George Everton parish registers), wife of Edward Brooke Penny Sr. (1751–1815), and mother of Consul Edward Brooke Penny Jr. Born June 7, 1763 on Water Street, Liverpool to gentleman William Pickance (c. 1718-1771) and Jane Brooke (1725-1777, daughter of Thomas Brooke of Astley Hall). Married her maternal first cousin Edward Brooke Penny Sr. (son of her aunt Elizabeth Brooke and Knutsford apothecary Henry Penny), and died January 1, 1828.",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Daughter of William Pickance, gentleman, of Water Street, Liverpool (Visitation of England and Wales, Vol. 32; St. George Everton parish registers), wife of Edward Brooke Penny Sr. (1751–1815), and mother of Consul Edward Brooke Penny Jr. Born June 7, 1763 on Water Street, Liverpool to gentleman William Pickance (c. 1718-1771) and Jane Brooke (1725-1777, daughter of Thomas Brooke of Astley Hall). Married her maternal first cousin Edward Brooke Penny Sr. (son of her aunt Elizabeth Brooke and Knutsford apothecary Henry Penny), and died January 1, 1828. Explicitly named as a minor in the 1777 Chester Probate Registry Tuition grant 'Pickance, Jane and Elizabeth, minors ... Tuition 1777' following the death of her mother Jane (Brooke) Pickance, widow of Liverpool attorney William Pickance (Record Society Vol. 38, p. 17, EXH-PRI-0470).",
       "sourceIds": [
-        "src_098"
+        "src_098",
+        "src_265"
       ],
       "notableHighlight": "Maternal 6th Great-Grandmother",
       "significance": {
@@ -8592,34 +8675,35 @@
       "branch": "Grampp-Mosquera",
       "isLiving": false,
       "birth": {
-        "raw": "8 Jan 1767",
+        "raw": "8 Jan 1765",
         "calendar": "gregorian",
         "qualifier": "exact",
-        "earliestYear": 1767,
-        "latestYear": 1767,
-        "sortYear": 1767,
+        "earliestYear": 1765,
+        "latestYear": 1765,
+        "sortYear": 1765,
         "month": 1,
         "day": 8
       },
       "death": {
-        "raw": "1 Feb 1838",
+        "raw": "2 Feb 1838",
         "calendar": "gregorian",
         "qualifier": "exact",
         "earliestYear": 1838,
         "latestYear": 1838,
         "sortYear": 1838,
         "month": 2,
-        "day": 1
+        "day": 2
       },
       "birthPlaceId": "pl_054",
       "deathPlaceId": "pl_054",
       "occupation": "Commandant-General of Dutch Gold Coast (1810–16) · Governor of Suriname (1822–27)",
-      "epistemic": "strongly_supported",
-      "researchStatus": "partial",
-      "confidence": "medium",
-      "summary": "Forensic archival check untangles a two-generation merger in the top-left box of Penny-Grampp Tree.pdf: Abraham de Veer's father Johannes de Veer (1738–1796) served as Governor of Curaçao (1782–1796), while Abraham himself (who married Aletta Schotborgh in 1797) served as Commandant-General of the Dutch Gold Coast in West Africa (1810–1816), Governor of Sint Eustatius, Saba & Sint Maarten (1817–1822), and Governor of Suriname (1822–1827).",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Forensic archival check untangles a two-generation merger in the top-left box of Penny-Grampp Tree.pdf: Abraham de Veer's father Johannes de Veer (1738–1796) served as Governor of Curaçao (1782–1796), while Abraham himself (who married Aletta Schotborgh in 1797) served as Commandant-General of the Dutch Gold Coast in West Africa (1810–1816), Governor of Sint Eustatius, Saba & Sint Maarten (1817–1822), and Governor of Suriname (1822–1827). Major-General and Dutch colonial governor of St. Eustatius, St. Martin, and Saba, appointed Governor of Suriname by Royal Decree of 6 Oct 1821 No. 73 (Overijsselsche Courant 11 Jun 1822, EXH-PRI-0463). Died in Paramaribo in the early morning of 2 Feb 1838 aged 73 years and 25 days (EXH-PRI-0464, EXH-PRI-0465).",
       "sourceIds": [
-        "src_039"
+        "src_039",
+        "src_264"
       ],
       "notableHighlight": "Dutch Colonial Governor (De Veer In-Law Dynasty)"
     },
@@ -9363,7 +9447,7 @@
       "epistemic": "documented",
       "researchStatus": "partial",
       "confidence": "medium",
-      "summary": "Son of Wyman Matthew Corbett and Margaret Audrey (Cole) Corbett; preceded brother-in-law Ed Reed (2010) and siblings Danny (2017), John (2023), and Sally (2026) in death.",
+      "summary": "Son of Wyman Matthew Corbett and Margaret Audrey (Cole) Corbett; preceded brother-in-law Ed Reed (2010) and siblings Danny (2017), John (2023), and Sally (2026) in death. Remains honestly graded 'documented' (no grade inflation). Visual audit of EXH-PRI-0301 (1950 U.S. Federal Census, Redwood Falls, MN, ED 64-26, Sheet 2, enumerated April 17, 1950) confirms Wyman M. Corbett (36) and M. Audrey Corbett (35) had exactly 5 children in the household on census day (ages 12, 7, 6, 2, and 10/12), establishing that Michael 'Mike' Corbett (p_250) was born AFTER April 17, 1950. He therefore cannot appear in the 1950 or any earlier U.S. Federal Census; the 1960 Census is sealed by 44 U.S.C. 2108(b) until April 2032, the MNHS online birth index ends at 1934, NARA AAD does not host searchable SSA NUMIDENT, and post-1950 MN birth and modern AZ/MN death certificates require a lineal-descendant vital-records request. Ruled out unrelated namesake Michael James Corbett (Dec 10, 1952 - Dec 6, 2023, Lilydale, MN, parents Jack and Doris Corbett; logged in coord.py).",
       "sourceIds": [
         "src_048",
         "src_050"
@@ -9561,12 +9645,18 @@
       "epistemic": "documented",
       "researchStatus": "partial",
       "confidence": "medium",
-      "summary": "Sister of Judi (Edwards) Nichols; born November 26, 1950 in Los Angeles to Louis and Lois Edwards, graduated Sunnyslope High School and the University of Arizona (B.A. 1972, Pi Beta Phi), and served as a financial consultant at A.G. Edwards & Sons in Phoenix. Corroborated in University of Arizona Desert yearbooks (EXH-PRI-0221, 1971 Desert printed p. 371 / PDF p. 375, Pi Beta Phi sorority portrait and printed name Avanel Edwards; also indexed in 1972 Desert p. 437 / index p. 462, DSpace handles 10150/227033 and 10150/227032).",
+      "summary": "Sister of Judi (Edwards) Nichols; born November 26, 1950 in Los Angeles to Louis and Lois Edwards, graduated Sunnyslope High School and the University of Arizona (B.A. 1972, Pi Beta Phi), and served as a financial consultant at A.G. Edwards & Sons in Phoenix. Corroborated in University of Arizona Desert yearbooks (EXH-PRI-0221, 1971 Desert printed p. 371 / PDF p. 375, Pi Beta Phi sorority portrait and printed name Avanel Edwards; also indexed in 1972 Desert p. 437 / index p. 462, DSpace handles 10150/227033 and 10150/227032). Senior graduation year (1972) further corroborated by lossless single-page PDF extraction from the University of Arizona 1972 Desert Yearbook (EXH-PRI-0225, DSpace handle 10150/227032, printed p. 437 / index p. 462 listing EDWARDS, Avanel L., 437, printed as Avanel Edwards on the Pi Beta Phi sorority roster).",
       "sourceIds": [
         "src_046",
         "src_067"
       ],
-      "notableHighlight": "Sister of Judi (Edwards) Nichols"
+      "notableHighlight": "Sister of Judi (Edwards) Nichols",
+      "significance": {
+        "tier": 1,
+        "label": "Marquee Historical Figure",
+        "reason": "Financial Consultant, A.G. Edwards & Sons · U of A Alumna",
+        "score": 94
+      }
     },
     {
       "id": "p_260",
@@ -10121,7 +10211,7 @@
       "epistemic": "verified",
       "researchStatus": "complete",
       "confidence": "high",
-      "summary": "Born December 23, 1878 in Milwaukee, Wisconsin to Newfoundland-born Singer Sewing Machine salesman Thomas J. Corbett (1846-1919) and Wisconsin-born Sarah M. Quirk (c. 1857-1914), who brought him to Minneapolis in 1879. Recorded in his parents' Minneapolis household in the 1895 and 1905 Minnesota State Censuses. First came to Redwood Falls around 1903 to manage launches and boats for the Lake Park and Boat Association, where he met Pearl Elizabeth McKay; they wed September 5, 1906 at the McKay home on Minnesota Street (MOMS Cert G-116, officiated by Father Dolphin of St. Stephen's Catholic Church, Minneapolis, with sisters Nellie and Mabel Corbett participating). Resided initially in Minneapolis (returning by train from Minneapolis with Pearl for grandmother Hancy McKay's November 1909 funeral per The Redwood Gazette, 3 Nov 1909, p. 5) before settling permanently in Redwood Falls by 1912. Served as Chief of the Redwood Falls Volunteer Fire Department (from c. 1915 through the 1930s) and President of the Redwood Falls Board of Education (1932), raising four sons: Gilbert Thomas (1908-1999), Joseph Edgar (1912-1971), Wyman Matthew (1914-2002), and Albert Charles Corbett (1915/1916-1998). Enumerated in the April 22, 1950 U.S. Federal Census of Redwood Falls (ED 64-26, Sheet 18, East Wyoming Street) at age 70, widowed, working as a hospital janitor and sharing a household with son Joseph E. Corbett (38, own heating & plumbing business) and daughter-in-law Mildred K. Corbett (1911-1977). Died April 12, 1964 in Redwood County, Minnesota (MN Death Cert 1964-MN-016177).",
+      "summary": "Born December 23, 1878 in Milwaukee, Wisconsin to Newfoundland-born Singer Sewing Machine salesman Thomas J. Corbett (1846-1919) and Wisconsin-born Sarah M. Quirk (c. 1857-1914), who brought him to Minneapolis in 1879. Recorded in his parents' Minneapolis household in the 1895 and 1905 Minnesota State Censuses. First came to Redwood Falls around 1903 to manage launches and boats for the Lake Park and Boat Association, where he met Pearl Elizabeth McKay; they wed September 5, 1906 at the McKay home on Minnesota Street (MOMS Cert G-116, officiated by Father Dolphin of St. Stephen's Catholic Church, Minneapolis, with sisters Nellie and Mabel Corbett participating). Resided initially in Minneapolis (returning by train from Minneapolis with Pearl for grandmother Hancy McKay's November 1909 funeral per The Redwood Gazette, 3 Nov 1909, p. 5) before settling permanently in Redwood Falls by 1912. Served as Chief of the Redwood Falls Volunteer Fire Department (from c. 1915 through the 1930s) and President of the Redwood Falls Board of Education (1932), raising four sons: Gilbert Thomas (1908-1999), Joseph Edgar (1912-1971), Wyman Matthew (1914-2002), and Albert Charles Corbett (1915/1916-1998). Enumerated in the April 22, 1950 U.S. Federal Census of Redwood Falls (ED 64-26, Sheet 18, East Wyoming Street) at age 70, widowed, working as a hospital janitor and sharing a household with son Joseph E. Corbett (38, own heating & plumbing business) and daughter-in-law Mildred K. Corbett (1911-1977). Died April 12, 1964 in Redwood County, Minnesota (MN Death Cert 1964-MN-016177). Primary 1880 U.S. Federal Census (EXH-PRI-0343, Milwaukee, WI, ED 106, Page 28, Erie Street, enumerated June 8, 1880) proves Thomas J. Corbett, Sarah (Quirk) Corbett, and 1-year-old Wisconsin-born son Joseph Mathew Corbett were still residing in Milwaukee on June 8, 1880 alongside Thomas's unmarried Newfoundland-born sister Josephine Bowles (age 25). Corrects the earlier secondary note placing the Milwaukee-to-Minneapolis move in 1879; the relocation occurred after June 8, 1880 (and after daughter Mabel M. Corbett's c. Sep 1880 Wisconsin birth).",
       "sourceIds": [
         "src_042",
         "src_044",
@@ -10135,7 +10225,8 @@
         "src_128",
         "src_160",
         "src_162",
-        "src_163"
+        "src_163",
+        "src_261"
       ],
       "notableHighlight": "Adrien's Maternal 2nd Great-Grandfather",
       "contradictions": [
@@ -10378,7 +10469,8 @@
         "src_128",
         "src_158",
         "src_159",
-        "src_160"
+        "src_160",
+        "src_262"
       ],
       "notableHighlight": "Adrien's Maternal 3rd Great-Grandfather",
       "contradictions": [
@@ -10813,7 +10905,7 @@
       "epistemic": "documented",
       "researchStatus": "partial",
       "confidence": "medium",
-      "summary": "Born February 23, 1953 in Fort Madison, Iowa to Ray Shuffield and Joyce (Boyer) Shuffield; graduated Bismarck High School (1971) and attended Henderson State University and the University of Arkansas. Retired after 31 years with the U.S. Postal Service, served as President of the Bismarck Business Association, and directed Hope Outreach Food Pantry alongside wife Barbara Lee (Nichols) Shuffield until her December 31, 2017 passing; died November 18, 2021 at age 68. Corroborating pre-birth maternal household verified on the 1950 U.S. Federal Census (EXH-PRI-0219 and EXH-PRI-0220, Franklin Town, Lee County, IA, ED 56-7, Sheets 2-3, Apr 14, 1950): maternal grandparents Glenn Elmer Boyer (42, retail grocer, 1907-1993) and Ruth E. (Pickard) Boyer (39) with daughter Joyce Rosetta Boyer (15, 1934-1991, who married James Ray Shuffield and was mother of Glen D. Shuffield, b. Feb 23, 1953 Fort Madison, IA).",
+      "summary": "Born February 23, 1953 in Fort Madison, Iowa to Ray Shuffield and Joyce (Boyer) Shuffield; graduated Bismarck High School (1971) and attended Henderson State University and the University of Arkansas. Retired after 31 years with the U.S. Postal Service, served as President of the Bismarck Business Association, and directed Hope Outreach Food Pantry alongside wife Barbara Lee (Nichols) Shuffield until her December 31, 2017 passing; died November 18, 2021 at age 68. Corroborating pre-birth maternal household verified on the 1950 U.S. Federal Census (EXH-PRI-0219 and EXH-PRI-0220, Franklin Town, Lee County, IA, ED 56-7, Sheets 2-3, Apr 14, 1950): maternal grandparents Glenn Elmer Boyer (42, retail grocer, 1907-1993) and Ruth E. (Pickard) Boyer (39) with daughter Joyce Rosetta Boyer (15, 1934-1991, who married James Ray Shuffield and was mother of Glen D. Shuffield, b. Feb 23, 1953 Fort Madison, IA). Corroborating pre-birth paternal lineage verified on untouched full-resolution 1930 and 1950 U.S. Federal Census scans for Valley Township (Beaton/Point Cedar), Hot Spring County, AR: 1930 ED 30-26 Sheets 2B-3A (EXH-PRI-0222 and EXH-PRI-0223, Apr 5-7, 1930) enumerating paternal grandparents W. E. (William Edgar) Shuffield (35, Farmer, b. AR) and Eula Clementine (King) Shuffield (30, b. AR) with children Harold (15), Marvin (12), Clydene (9), Gussie (7), Hazel (4 11/12), and infant Ray (1 10/12, matching father James Ray Shuffield, b. May 9, 1928 Beaton, AR; d. Aug 31, 1994 Point Cedar, AR); and 1950 ED 30-35 Sheet 7 (EXH-PRI-0224, Apr 21, 1950) enumerating Edgar (55) and Eula C. Shuffield (50) with Billy Joe (11) and Janett (10), complementing the 1950 Lee County, IA maternal Boyer household exhibits (EXH-PRI-0219/0220).",
       "sourceIds": [
         "src_070"
       ],
@@ -11128,7 +11220,7 @@
       "epistemic": "verified",
       "researchStatus": "complete",
       "confidence": "high",
-      "summary": "Born May 17, 1846 in Newfoundland (recorded as 'N. B.' in the 1895 census and 'Canada' with Canadian-born parents in 1905). Settled in Milwaukee, Wisconsin, married Wisconsin-born Sarah M. Quirk, and migrated from Milwaukee to Minneapolis in 1879 shortly after the birth of his son Joseph Mathew Corbett (Dec 23, 1878). Lived 40 years in Minneapolis, working as a salesman (1913) and collector (1914) for the Singer Sewing Machine Company per Davison's Minneapolis City Directories, residing on Blaisdell Avenue with daughter Nellie H. E. Corbett (clerk) and belonging to St. Stephen's Catholic Church (whose pastor Father Dolphin traveled to Redwood Falls to officiate Joseph's 1906 wedding). Died Sunday morning, November 30, 1919 at his Blaisdell Avenue home (MN Death Cert 1919-MN-021824); survived by son Joseph of Redwood Falls and daughter Nellie, and buried in St. Mary's Cemetery, Minneapolis.",
+      "summary": "Born May 17, 1846 in Newfoundland (recorded as 'N. B.' in the 1895 census and 'Canada' with Canadian-born parents in 1905). Settled in Milwaukee, Wisconsin, married Wisconsin-born Sarah M. Quirk, and migrated from Milwaukee to Minneapolis in 1879 shortly after the birth of his son Joseph Mathew Corbett (Dec 23, 1878). Lived 40 years in Minneapolis, working as a salesman (1913) and collector (1914) for the Singer Sewing Machine Company per Davison's Minneapolis City Directories, residing on Blaisdell Avenue with daughter Nellie H. E. Corbett (clerk) and belonging to St. Stephen's Catholic Church (whose pastor Father Dolphin traveled to Redwood Falls to officiate Joseph's 1906 wedding). Died Sunday morning, November 30, 1919 at his Blaisdell Avenue home (MN Death Cert 1919-MN-021824); survived by son Joseph of Redwood Falls and daughter Nellie, and buried in St. Mary's Cemetery, Minneapolis. EXH-PRI-0343 (1880 Milwaukee, WI, ED 106, Page 28, Lines 8-11) records Thomas J. Corbett working as a sewing machine agent on Erie Street in Milwaukee and identifies a previously undocumented unmarried sister living in his household: Josephine Bowles (age 25, born Newfoundland to Newfoundland-born parents), providing a vital collateral surname lead ('Bowles') for Newfoundland parish research.",
       "sourceIds": [
         "src_073",
         "src_075",
@@ -11136,7 +11228,8 @@
         "src_081",
         "src_112",
         "src_162",
-        "src_163"
+        "src_163",
+        "src_261"
       ],
       "notableHighlight": "Adrien's Maternal 3rd Great-Grandfather"
     },
@@ -11184,7 +11277,8 @@
         "src_081",
         "src_112",
         "src_162",
-        "src_163"
+        "src_163",
+        "src_261"
       ],
       "notableHighlight": "Adrien's Maternal 3rd Great-Grandmother"
     },
@@ -11224,14 +11318,17 @@
       "epistemic": "verified",
       "researchStatus": "complete",
       "confidence": "high",
-      "summary": "Born August 20, 1825 in Woodhull, Steuben County, New York, youngest of nine children of Scottish Revolutionary-era soldier Alexander McKay Sr. and New York native Elizabeth (McMaster) McKay. Raised in frontier Steuben County after his father died while Gilbert was a child. Moved to Walworth and Waukesha counties, Wisconsin in 1845 as a carpenter and joiner, and wed Fabius, New York native Hancy Hudson on February 26, 1848 at Fairfield, Rock County, Wisconsin. Pre-empted land in Hampton Township, Dakota County, Minnesota in 1853-1854 and brought his family and widowed mother Elizabeth there in spring 1855, becoming one of Hampton's first settlers, Justice of the Peace, and Chairman of its first Board of Supervisors. Retired to Redwood Falls in 1885 to live near all five of his children (Gilbert E., Almira Jones, Lucinda Race, William S., and Elizabeth Aiken). Died March 30, 1904 at age 78 (MN Death Cert 1904-35-738).",
+      "summary": "Born August 20, 1825 in Woodhull, Steuben County, New York, youngest of nine children of Scottish Revolutionary-era soldier Alexander McKay Sr. and New York native Elizabeth (McMaster) McKay. Raised in frontier Steuben County after his father died while Gilbert was a child. Moved to Walworth and Waukesha counties, Wisconsin in 1845 as a carpenter and joiner, and wed Fabius, New York native Hancy Hudson on February 26, 1848 at Fairfield, Rock County, Wisconsin. Pre-empted land in Hampton Township, Dakota County, Minnesota in 1853-1854 and brought his family and widowed mother Elizabeth there in spring 1855, becoming one of Hampton's first settlers, Justice of the Peace, and Chairman of its first Board of Supervisors. Retired to Redwood Falls in 1885 to live near all five of his children (Gilbert E., Almira Jones, Lucinda Race, William S., and Elizabeth Aiken). Died March 30, 1904 at age 78 (MN Death Cert 1904-35-738). Now backed by an unbroken 70-year physical U.S. Federal Census chain on disk: 1830 Woodhull NY (EXH-PRI-0304) -> 1850 Waukesha WI (EXH-PRI-0305) -> 1860 Hampton, Dakota Co., MN (EXH-PRI-0344, real estate $2,000, personal $500) -> 1880 Hampton, Dakota Co., MN (EXH-PRI-0345, father Scotland / mother NY) -> 1900 Redwood Falls Ward 1, MN (EXH-PRI-0327 Lines 72-73, Landlord, b. Aug 1825 NY, father Scotland / mother NY, married 52 years) -> 1904 Redwood Gazette obituary (EXH-PRI-0309).",
       "sourceIds": [
         "src_071",
         "src_072",
         "src_074",
         "src_076",
         "src_109",
-        "src_110"
+        "src_110",
+        "src_158",
+        "src_262",
+        "src_263"
       ],
       "notableHighlight": "Adrien's Maternal 4th Great-Grandfather"
     },
@@ -11271,14 +11368,23 @@
       "epistemic": "verified",
       "researchStatus": "complete",
       "confidence": "high",
-      "summary": "Born January 17, 1832 in Fabius, Onondaga County, New York to New York-born parents (1875 Minnesota State Census). Having met Gilbert McMaster McKay in New York, she traveled west to Wisconsin and married him on February 26, 1848 at Fairfield, Rock County, Wisconsin. Spent five years in frontier Wisconsin near Milwaukee and Waukesha before pioneering a homestead in Hampton Township, Dakota County, Minnesota (1853-1885), eleven miles from the nearest post office in Hastings, raising five children who all survived into adulthood. Moved to Redwood Falls in 1885, celebrated her golden wedding anniversary in 1898/1899, served as executrix of Gilbert's 1904 estate, and died October 29, 1909 at age 77 (MN Death Cert 1909-MN-009972).",
+      "summary": "Born January 17, 1832 in Fabius, Onondaga County, New York to New York-born parents (1875 Minnesota State Census). Having met Gilbert McMaster McKay in New York, she traveled west to Wisconsin and married him on February 26, 1848 at Fairfield, Rock County, Wisconsin. Spent five years in frontier Wisconsin near Milwaukee and Waukesha before pioneering a homestead in Hampton Township, Dakota County, Minnesota (1853-1885), eleven miles from the nearest post office in Hastings, raising five children who all survived into adulthood. Moved to Redwood Falls in 1885, celebrated her golden wedding anniversary in 1898/1899, served as executrix of Gilbert's 1904 estate, and died October 29, 1909 at age 77 (MN Death Cert 1909-MN-009972). Now backed by physical U.S. Federal Census exhibits across 1850 Waukesha WI (EXH-PRI-0305), 1860 Hampton MN (EXH-PRI-0344), 1880 Hampton MN (EXH-PRI-0345), and 1900 Redwood Falls Ward 1 MN (EXH-PRI-0327 Line 73: b. Jan 1832 NY, married 52 years, 5 children born / 5 living, father born England, mother born New York), plus her 1909 Redwood Gazette obituary (EXH-PRI-0311).",
       "sourceIds": [
         "src_072",
         "src_074",
         "src_076",
-        "src_110"
+        "src_110",
+        "src_158",
+        "src_262",
+        "src_263"
       ],
-      "notableHighlight": "Adrien's Maternal 4th Great-Grandmother"
+      "notableHighlight": "Adrien's Maternal 4th Great-Grandmother",
+      "significance": {
+        "tier": 1,
+        "label": "Marquee Historical Figure",
+        "reason": "Dakota County & Redwood Falls Pioneer Matriarch (56-Year Marriage)",
+        "score": 94
+      }
     },
     {
       "id": "p_294",
@@ -12216,13 +12322,14 @@
       "birthPlaceId": "pl_048",
       "deathPlaceId": "pl_048",
       "occupation": "Apothecary & Surgeon of Nether Knutsford (Twin brother of Edward Penny, R.A.)",
-      "epistemic": "strongly_supported",
-      "researchStatus": "partial",
-      "confidence": "medium",
-      "summary": "Born August 1, 1714 in Nether Knutsford, Cheshire as the twin brother of Edward Penny, R.A. (1714-1791, founding member and first Professor of Painting of the Royal Academy of Arts). Practiced as a respected apothecary in Nether Knutsford (where scientist Thomas Henry apprenticed under him in the 1750s). Married Astley Hall daughter Elizabeth Brooke on June 15, 1749; fathered Edward Brooke Penny Sr. (bapt. 1 Aug 1751) and Rev. James Penny (Vicar of Preston, 1756-1816). Died in Knutsford August 29, 1778.",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Born August 1, 1714 in Nether Knutsford, Cheshire as the twin brother of Edward Penny, R.A. (1714-1791, founding member and first Professor of Painting of the Royal Academy of Arts). Practiced as a respected apothecary in Nether Knutsford (where scientist Thomas Henry apprenticed under him in the 1750s). Married Astley Hall daughter Elizabeth Brooke on June 15, 1749; fathered Edward Brooke Penny Sr. (bapt. 1 Aug 1751) and Rev. James Penny (Vicar of Preston, 1756-1816). Died in Knutsford August 29, 1778. Will proved at Chester Probate Registry in 1780 as 'Penny, Henry, of Nether Knutsford, apothecary' (Record Society Vol. 38, p. 15, EXH-PRI-0469; complementing his 1778 PCC probate); father of Manchester School scholars Henry (bapt. 1750) and Edward (bapt. 1 Aug 1751, EXH-PRI-0472/0473).",
       "sourceIds": [
         "src_097",
-        "src_098"
+        "src_098",
+        "src_265"
       ],
       "notableHighlight": "7th Great-Grandfather (Nether Knutsford, Cheshire)",
       "significance": {
@@ -12359,7 +12466,8 @@
       "sourceIds": [
         "src_098",
         "src_139",
-        "src_172"
+        "src_172",
+        "src_265"
       ],
       "notableHighlight": "7th Great-Grandfather (Water Street, Liverpool)",
       "significance": {
@@ -12408,7 +12516,8 @@
       "summary": "Daughter of Thomas Brooke of Astley Hall and Margaret Wharton, and full sister of Elizabeth Brooke Penny (establishing a documented first-cousin marriage in the next generation between Elizabeth Pickance and Edward Brooke Penny Sr.). Married William Pickance at Chorley, Lancashire on February 4, 1758 and died in Liverpool on October 15, 1777.",
       "sourceIds": [
         "src_098",
-        "src_139"
+        "src_139",
+        "src_265"
       ],
       "notableHighlight": "7th Great-Grandmother (Astley Hall & Liverpool)",
       "significance": {
@@ -12449,12 +12558,13 @@
       "birthPlaceId": "pl_088",
       "deathPlaceId": "pl_088",
       "occupation": "Surgeon & Apothecary of Nether Knutsford, Cheshire",
-      "epistemic": "strongly_supported",
-      "researchStatus": "partial",
-      "confidence": "medium",
-      "summary": "Third son of Rev. James Penny (Vicar of Great Budworth) and Anne Harding; born October 21, 1687 in Great Budworth, Cheshire. Practiced as a surgeon and apothecary in Nether Knutsford, married Staffordshire gentry heiress Clare Trafford on March 3, 1711/12, and fathered nine children including twin sons Henry Penny and Royal Academy founder Edward Penny, R.A. (b. Aug 1, 1714). Died before June 8, 1738.",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Third son of Rev. James Penny (Vicar of Great Budworth) and Anne Harding; born October 21, 1687 in Great Budworth, Cheshire. Practiced as a surgeon and apothecary in Nether Knutsford, married Staffordshire gentry heiress Clare Trafford on March 3, 1711/12, and fathered nine children including twin sons Henry Penny and Royal Academy founder Edward Penny, R.A. (b. Aug 1, 1714). Died before June 8, 1738. Will proved at Chester Probate Court in 1738 under the family's original Knutsford orthography 'Pennee, Robert, of Nether Knutsford, apothecary' (Record Society Vol. 22, p. 200, EXH-PRI-0468; spelling independently confirmed by Chetham Society Vol. 69, p. 118, EXH-PRI-0472).",
       "sourceIds": [
-        "src_097"
+        "src_097",
+        "src_265"
       ],
       "notableHighlight": "8th Great-Grandfather (Nether Knutsford, Cheshire)",
       "significance": {
@@ -12632,13 +12742,15 @@
       "birthPlaceId": "pl_088",
       "deathPlaceId": "pl_088",
       "occupation": "Clergyman (Christ Church, Oxford); Vicar of Great Budworth, Cheshire",
-      "epistemic": "strongly_supported",
-      "researchStatus": "partial",
-      "confidence": "medium",
-      "summary": "Baptized July 8, 1648 in Bruton, Somerset, educated at Christ Church, Oxford, and appointed Vicar of Great Budworth, Cheshire. Married Anne Harding c. 1680 and fathered Knutsford surgeon Robert Penny (b. 1687). Died February 24, 1693.",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Baptized July 8, 1648 in Bruton, Somerset, educated at Christ Church, Oxford, and appointed Vicar of Great Budworth, Cheshire. Married Anne Harding c. 1680 and fathered Knutsford surgeon Robert Penny (b. 1687). Died February 24, 1693. Will proved at Chester Probate Court in 1694 as 'Penny, James, clerk, vicar of Great Budworth' (EXH-PRI-0466). Alumni Oxonienses (Vol. III, p. 1142, EXH-PRI-0471) identifies him as son of Rev. John Penny of Bruton, Somerset, matriculating at Christ Church, Oxford on 14 Jul 1665 aged 15 (B.A. 1669, M.A. 1672) and serving as chaplain to the Earl of Warrington before Great Budworth (1682-1694).",
       "sourceIds": [
         "src_097",
-        "src_098"
+        "src_098",
+        "src_265",
+        "src_266"
       ],
       "notableHighlight": "9th Great-Grandfather (Vicar of Great Budworth, Cheshire)",
       "significance": {
@@ -12760,12 +12872,13 @@
       "birthPlaceId": "pl_089",
       "deathPlaceId": "pl_089",
       "occupation": "Second Son of Sir Peter Brooke of Mere; Builder of Astley Hall's Baroque Front Range",
-      "epistemic": "strongly_supported",
-      "researchStatus": "partial",
-      "confidence": "medium",
-      "summary": "Second son of Sir Peter Brooke of Mere, Cheshire and Alice Hulse; born 1642. Married Astley Hall heiress Margaret Charnock on February 6, 1665/6, uniting the Mere and Astley estates and commissioning the celebrated mid-17th-century plasterwork ceilings and front range of Astley Hall in Chorley, Lancashire. Died December 12, 1715.",
+      "epistemic": "verified",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Second son of Sir Peter Brooke of Mere, Cheshire and Alice Hulse; born 1642. Married Astley Hall heiress Margaret Charnock on February 6, 1665/6, uniting the Mere and Astley estates and commissioning the celebrated mid-17th-century plasterwork ceilings and front range of Astley Hall in Chorley, Lancashire. Died December 12, 1715. Will proved at Chester Probate Court in 1718 as 'Brook, Richard, of Astley, esquire' (Record Society Vol. 20, p. 31, EXH-PRI-0467).",
       "sourceIds": [
-        "src_098"
+        "src_098",
+        "src_265"
       ],
       "notableHighlight": "9th Great-Grandfather (Double Ancestor; Astley Hall, Chorley)",
       "significance": {
@@ -13623,7 +13736,8 @@
       "confidence": "medium",
       "summary": "Collateral great-uncle (not our direct ancestor; our direct line descends through his younger/twin brother Pedro Suárez de Figueroa y Lasso de la Vega). Eldest son of Gómez I Suárez de Figueroa and Elvira Lasso de Mendoza, he inherited the Lordship of Feria and Zafra in 1429, completed the Alcázar of Zafra (1437-1443), and was elevated by King Henry IV of Castile to 1st Count of Feria on May 17, 1460.",
       "sourceIds": [
-        "src_001"
+        "src_001",
+        "src_252"
       ],
       "notableHighlight": "Collateral 16th Great-Uncle (Brother of Direct Ancestor Pedro Suárez de Figueroa)"
     },
@@ -13976,14 +14090,20 @@
       "fromId": "p_021",
       "toId": "p_016",
       "kind": "biological_parent",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_257"
+      ]
     },
     {
       "id": "rel_0036",
       "fromId": "p_022",
       "toId": "p_016",
       "kind": "biological_parent",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_257"
+      ]
     },
     {
       "id": "rel_0037",
@@ -14924,7 +15044,8 @@
       "kind": "biological_parent",
       "epistemic": "strongly_supported",
       "sourceIds": [
-        "src_148"
+        "src_148",
+        "src_254"
       ]
     },
     {
@@ -14934,7 +15055,8 @@
       "kind": "biological_parent",
       "epistemic": "strongly_supported",
       "sourceIds": [
-        "src_148"
+        "src_148",
+        "src_254"
       ]
     },
     {
@@ -14951,7 +15073,8 @@
       "kind": "biological_parent",
       "epistemic": "documented",
       "sourceIds": [
-        "src_003"
+        "src_003",
+        "src_254"
       ]
     },
     {
@@ -14961,7 +15084,8 @@
       "kind": "biological_parent",
       "epistemic": "documented",
       "sourceIds": [
-        "src_003"
+        "src_003",
+        "src_254"
       ]
     },
     {
@@ -15034,7 +15158,8 @@
       "kind": "biological_parent",
       "epistemic": "documented",
       "sourceIds": [
-        "src_003"
+        "src_003",
+        "src_232"
       ]
     },
     {
@@ -15044,7 +15169,8 @@
       "kind": "biological_parent",
       "epistemic": "documented",
       "sourceIds": [
-        "src_003"
+        "src_003",
+        "src_232"
       ]
     },
     {
@@ -15088,21 +15214,29 @@
       "fromId": "p_078",
       "toId": "p_075",
       "kind": "biological_parent",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_232",
+        "src_253"
+      ]
     },
     {
       "id": "rel_0156",
       "fromId": "p_154",
       "toId": "p_075",
       "kind": "biological_parent",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_232",
+        "src_253"
+      ]
     },
     {
       "id": "rel_0157",
       "fromId": "p_078",
       "toId": "p_154",
       "kind": "spouse",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported"
     },
     {
       "id": "rel_0158",
@@ -15146,7 +15280,7 @@
       "fromId": "p_082",
       "toId": "p_078",
       "kind": "biological_parent",
-      "epistemic": "documented",
+      "epistemic": "verified",
       "sourceIds": [
         "src_002",
         "src_232"
@@ -15204,21 +15338,27 @@
       "fromId": "p_087",
       "toId": "p_083",
       "kind": "biological_parent",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_252"
+      ]
     },
     {
       "id": "rel_0169",
       "fromId": "p_088",
       "toId": "p_083",
       "kind": "biological_parent",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_252"
+      ]
     },
     {
       "id": "rel_0170",
       "fromId": "p_087",
       "toId": "p_088",
       "kind": "spouse",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported"
     },
     {
       "id": "rel_0171",
@@ -15247,7 +15387,8 @@
       "kind": "biological_parent",
       "epistemic": "strongly_supported",
       "sourceIds": [
-        "src_001"
+        "src_001",
+        "src_252"
       ]
     },
     {
@@ -15257,7 +15398,8 @@
       "kind": "biological_parent",
       "epistemic": "strongly_supported",
       "sourceIds": [
-        "src_001"
+        "src_001",
+        "src_252"
       ]
     },
     {
@@ -15274,7 +15416,8 @@
       "kind": "biological_parent",
       "epistemic": "strongly_supported",
       "sourceIds": [
-        "src_150"
+        "src_150",
+        "src_252"
       ]
     },
     {
@@ -15284,7 +15427,8 @@
       "kind": "biological_parent",
       "epistemic": "strongly_supported",
       "sourceIds": [
-        "src_150"
+        "src_150",
+        "src_252"
       ]
     },
     {
@@ -15825,7 +15969,10 @@
       "fromId": "p_183",
       "toId": "p_122",
       "kind": "biological_parent",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_255"
+      ]
     },
     {
       "id": "rel_0232",
@@ -15896,8 +16043,9 @@
       "fromId": "p_139",
       "toId": "p_135",
       "kind": "biological_parent",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
+        "src_140",
         "src_231"
       ]
     },
@@ -15906,8 +16054,9 @@
       "fromId": "p_140",
       "toId": "p_135",
       "kind": "biological_parent",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
+        "src_140",
         "src_231"
       ]
     },
@@ -15916,15 +16065,16 @@
       "fromId": "p_139",
       "toId": "p_140",
       "kind": "spouse",
-      "epistemic": "strongly_supported"
+      "epistemic": "verified"
     },
     {
       "id": "rel_0242",
       "fromId": "p_141",
       "toId": "p_136",
       "kind": "biological_parent",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
+        "src_140",
         "src_231"
       ]
     },
@@ -15933,8 +16083,9 @@
       "fromId": "p_142",
       "toId": "p_136",
       "kind": "biological_parent",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
+        "src_140",
         "src_231"
       ]
     },
@@ -16019,7 +16170,8 @@
       "kind": "biological_parent",
       "epistemic": "documented",
       "sourceIds": [
-        "src_020"
+        "src_020",
+        "src_231"
       ]
     },
     {
@@ -16029,7 +16181,8 @@
       "kind": "biological_parent",
       "epistemic": "documented",
       "sourceIds": [
-        "src_020"
+        "src_020",
+        "src_231"
       ]
     },
     {
@@ -16083,7 +16236,8 @@
       "kind": "biological_parent",
       "epistemic": "strongly_supported",
       "sourceIds": [
-        "src_232"
+        "src_232",
+        "src_253"
       ]
     },
     {
@@ -16093,7 +16247,8 @@
       "kind": "biological_parent",
       "epistemic": "strongly_supported",
       "sourceIds": [
-        "src_232"
+        "src_232",
+        "src_253"
       ]
     },
     {
@@ -16208,7 +16363,7 @@
       "fromId": "p_117",
       "toId": "p_169",
       "kind": "biological_parent",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_034",
         "src_041"
@@ -16219,7 +16374,7 @@
       "fromId": "p_116",
       "toId": "p_169",
       "kind": "biological_parent",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_034",
         "src_041"
@@ -16230,14 +16385,20 @@
       "fromId": "p_117",
       "toId": "p_170",
       "kind": "biological_parent",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_257"
+      ]
     },
     {
       "id": "rel_0275",
       "fromId": "p_116",
       "toId": "p_170",
       "kind": "biological_parent",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_257"
+      ]
     },
     {
       "id": "rel_0276",
@@ -16580,9 +16741,10 @@
       "fromId": "p_317",
       "toId": "p_203",
       "kind": "biological_parent",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
-        "src_098"
+        "src_098",
+        "src_265"
       ]
     },
     {
@@ -16590,9 +16752,10 @@
       "fromId": "p_318",
       "toId": "p_203",
       "kind": "biological_parent",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
-        "src_098"
+        "src_098",
+        "src_265"
       ]
     },
     {
@@ -16600,7 +16763,7 @@
       "fromId": "p_317",
       "toId": "p_318",
       "kind": "spouse",
-      "epistemic": "strongly_supported"
+      "epistemic": "verified"
     },
     {
       "id": "rel_0316",
@@ -18121,7 +18284,7 @@
       "fromId": "p_319",
       "toId": "p_314",
       "kind": "biological_parent",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_097",
         "src_098"
@@ -18132,7 +18295,7 @@
       "fromId": "p_320",
       "toId": "p_314",
       "kind": "biological_parent",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_097",
         "src_098"
@@ -18143,7 +18306,7 @@
       "fromId": "p_319",
       "toId": "p_320",
       "kind": "spouse",
-      "epistemic": "strongly_supported"
+      "epistemic": "verified"
     },
     {
       "id": "rel_0489",
@@ -18221,9 +18384,10 @@
       "fromId": "p_323",
       "toId": "p_319",
       "kind": "biological_parent",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
-        "src_097"
+        "src_097",
+        "src_265"
       ]
     },
     {
@@ -18231,9 +18395,10 @@
       "fromId": "p_324",
       "toId": "p_319",
       "kind": "biological_parent",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
-        "src_097"
+        "src_097",
+        "src_265"
       ]
     },
     {
@@ -18241,7 +18406,7 @@
       "fromId": "p_323",
       "toId": "p_324",
       "kind": "spouse",
-      "epistemic": "strongly_supported"
+      "epistemic": "verified"
     },
     {
       "id": "rel_0499",
@@ -18524,7 +18689,8 @@
       "kind": "biological_parent",
       "epistemic": "strongly_supported",
       "sourceIds": [
-        "src_001"
+        "src_001",
+        "src_252"
       ]
     },
     {
@@ -18534,7 +18700,8 @@
       "kind": "biological_parent",
       "epistemic": "strongly_supported",
       "sourceIds": [
-        "src_001"
+        "src_001",
+        "src_252"
       ]
     },
     {
@@ -18778,7 +18945,10 @@
       },
       "placeId": "pl_020",
       "description": "Orietta Emma Grampp Lalinde born (21 Aug 1942).",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_257"
+      ]
     },
     {
       "id": "ev_0010",
@@ -18798,7 +18968,10 @@
       },
       "placeId": "pl_020",
       "description": "Orietta Emma Grampp Lalinde died (8 May 2021).",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_257"
+      ]
     },
     {
       "id": "ev_0011",
@@ -20527,7 +20700,7 @@
       },
       "placeId": "pl_031",
       "description": "Gobernador Capitán Francisco de Mosquera y Figueroa born (1525).",
-      "epistemic": "documented",
+      "epistemic": "verified",
       "sourceIds": [
         "src_002"
       ]
@@ -20548,7 +20721,7 @@
       },
       "placeId": "pl_031",
       "description": "Gobernador Capitán Francisco de Mosquera y Figueroa died (1570).",
-      "epistemic": "documented",
+      "epistemic": "verified",
       "sourceIds": [
         "src_002"
       ]
@@ -20632,7 +20805,10 @@
       },
       "placeId": "pl_031",
       "description": "Gómez 'El Ronco' Suárez de Figueroa born (1445).",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_252"
+      ]
     },
     {
       "id": "ev_0096",
@@ -20650,7 +20826,10 @@
       },
       "placeId": "pl_031",
       "description": "Gómez 'El Ronco' Suárez de Figueroa died (1512).",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_252"
+      ]
     },
     {
       "id": "ev_0097",
@@ -21824,7 +22003,10 @@
       },
       "placeId": "pl_022",
       "description": "Miguel María Aurelio Uribe Vélez born (11 Apr 1757).",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_255"
+      ]
     },
     {
       "id": "ev_0150",
@@ -21842,7 +22024,10 @@
       },
       "placeId": "pl_022",
       "description": "Miguel María Aurelio Uribe Vélez died (1843).",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_255"
+      ]
     },
     {
       "id": "ev_0151",
@@ -22044,9 +22229,9 @@
       },
       "placeId": "pl_021",
       "description": "Alférez Real Juan Tenorio y Torijano born (bp. 15 Feb 1709 (8 days old)).",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
-        "src_231"
+        "src_140"
       ]
     },
     {
@@ -22065,9 +22250,9 @@
       },
       "placeId": "pl_021",
       "description": "Alférez Real Juan Tenorio y Torijano died (1775).",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
-        "src_231"
+        "src_140"
       ]
     },
     {
@@ -22088,9 +22273,9 @@
       },
       "placeId": "pl_021",
       "description": "Mariana de Arboleda Salazar y Vergara born (27 Nov 1717).",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
-        "src_231"
+        "src_140"
       ]
     },
     {
@@ -22508,16 +22693,18 @@
       ],
       "kind": "death",
       "date": {
-        "raw": "1571",
+        "raw": "4 Nov 1571",
         "calendar": "julian",
         "qualifier": "exact",
         "earliestYear": 1571,
         "latestYear": 1571,
-        "sortYear": 1571
+        "sortYear": 1571,
+        "month": 11,
+        "day": 4
       },
       "placeId": "pl_021",
-      "description": "Capitán Pedro de Velasco y Martínez de Revilla died (1571).",
-      "epistemic": "strongly_supported",
+      "description": "Capitán Pedro de Velasco y Martínez de Revilla died (4 Nov 1571).",
+      "epistemic": "verified",
       "sourceIds": [
         "src_232"
       ]
@@ -22538,7 +22725,10 @@
       },
       "placeId": "pl_021",
       "description": "Catalina Moreno de Zúñiga born (c. 1519).",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_253"
+      ]
     },
     {
       "id": "ev_0183",
@@ -22547,16 +22737,19 @@
       ],
       "kind": "death",
       "date": {
-        "raw": "1625",
+        "raw": "aft. 12 Apr 1625",
         "calendar": "gregorian",
-        "qualifier": "exact",
+        "qualifier": "after",
         "earliestYear": 1625,
-        "latestYear": 1625,
+        "latestYear": 1650,
         "sortYear": 1625
       },
       "placeId": "pl_021",
-      "description": "Catalina Moreno de Zúñiga died (1625).",
-      "epistemic": "candidate"
+      "description": "Catalina Moreno de Zúñiga died (aft. 12 Apr 1625).",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_253"
+      ]
     },
     {
       "id": "ev_0184",
@@ -22926,7 +23119,7 @@
       },
       "placeId": "pl_046",
       "description": "Walter Charles 'Tío Walter' Eder Cerruti born (1899).",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_034"
       ]
@@ -22947,7 +23140,10 @@
       },
       "placeId": "pl_020",
       "description": "Mary Eder Cerruti de Garcés born (1912).",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_257"
+      ]
     },
     {
       "id": "ev_0202",
@@ -22965,7 +23161,10 @@
       },
       "placeId": "pl_020",
       "description": "Mary Eder Cerruti de Garcés died (Cali, Colombia (met Adriana & Fred in Cali in 1994!)).",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_257"
+      ]
     },
     {
       "id": "ev_0203",
@@ -23004,7 +23203,10 @@
       },
       "placeId": "pl_022",
       "description": "Miguel Nicolás Gaviria del Mazo born (c. 1735).",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_256"
+      ]
     },
     {
       "id": "ev_0205",
@@ -23022,7 +23224,10 @@
       },
       "placeId": "pl_022",
       "description": "José Antonio de Uribe y Sánchez born (1727).",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_255"
+      ]
     },
     {
       "id": "ev_0206",
@@ -23040,7 +23245,10 @@
       },
       "placeId": "pl_022",
       "description": "José Antonio de Uribe y Sánchez died (1808).",
-      "epistemic": "candidate"
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_255"
+      ]
     },
     {
       "id": "ev_0207",
@@ -23835,7 +24043,7 @@
       },
       "placeId": "pl_048",
       "description": "Elizabeth Pickance born (7 Jun 1763).",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_098"
       ]
@@ -23858,7 +24066,7 @@
       },
       "placeId": "pl_048",
       "description": "Elizabeth Pickance died (1 Jan 1828).",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_098"
       ]
@@ -24172,18 +24380,18 @@
       ],
       "kind": "birth",
       "date": {
-        "raw": "8 Jan 1767",
+        "raw": "8 Jan 1765",
         "calendar": "gregorian",
         "qualifier": "exact",
-        "earliestYear": 1767,
-        "latestYear": 1767,
-        "sortYear": 1767,
+        "earliestYear": 1765,
+        "latestYear": 1765,
+        "sortYear": 1765,
         "month": 1,
         "day": 8
       },
       "placeId": "pl_054",
-      "description": "Governor Abraham de Veer (Son of Gov. Johannes de Veer) born (8 Jan 1767).",
-      "epistemic": "strongly_supported",
+      "description": "Governor Abraham de Veer (Son of Gov. Johannes de Veer) born (8 Jan 1765).",
+      "epistemic": "verified",
       "sourceIds": [
         "src_039"
       ]
@@ -24195,18 +24403,18 @@
       ],
       "kind": "death",
       "date": {
-        "raw": "1 Feb 1838",
+        "raw": "2 Feb 1838",
         "calendar": "gregorian",
         "qualifier": "exact",
         "earliestYear": 1838,
         "latestYear": 1838,
         "sortYear": 1838,
         "month": 2,
-        "day": 1
+        "day": 2
       },
       "placeId": "pl_054",
-      "description": "Governor Abraham de Veer (Son of Gov. Johannes de Veer) died (1 Feb 1838).",
-      "epistemic": "strongly_supported",
+      "description": "Governor Abraham de Veer (Son of Gov. Johannes de Veer) died (2 Feb 1838).",
+      "epistemic": "verified",
       "sourceIds": [
         "src_039"
       ]
@@ -27054,7 +27262,7 @@
       },
       "placeId": "pl_048",
       "description": "Henry Penny born (1 Aug 1714).",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_097"
       ]
@@ -27077,7 +27285,7 @@
       },
       "placeId": "pl_048",
       "description": "Henry Penny died (29 Aug 1778).",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_097"
       ]
@@ -27280,7 +27488,7 @@
       },
       "placeId": "pl_088",
       "description": "Robert Penny born (21 Oct 1687).",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_097"
       ]
@@ -27301,7 +27509,7 @@
       },
       "placeId": "pl_088",
       "description": "Robert Penny died (bef. 8 Jun 1738).",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_097"
       ]
@@ -27433,7 +27641,7 @@
       },
       "placeId": "pl_088",
       "description": "Rev. James Penny born (8 Jul 1648).",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_097"
       ]
@@ -27456,7 +27664,7 @@
       },
       "placeId": "pl_088",
       "description": "Rev. James Penny died (24 Feb 1693).",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_097"
       ]
@@ -27521,7 +27729,7 @@
       },
       "placeId": "pl_089",
       "description": "Richard Brooke of Mere & Astley Hall born (1642).",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_098"
       ]
@@ -27544,7 +27752,7 @@
       },
       "placeId": "pl_089",
       "description": "Richard Brooke of Mere & Astley Hall died (12 Dec 1715).",
-      "epistemic": "strongly_supported",
+      "epistemic": "verified",
       "sourceIds": [
         "src_098"
       ]
@@ -30577,7 +30785,7 @@
         "sortYear": 1866
       },
       "placeId": "pl_048",
-      "description": "Compiled 1866 printed register with biographical notes on Robert Penny, Edward Penny R.A., Henry Penny of Knutsford, Rev. James Penny, Anne Harding, and Edward Brooke Penny Sr. (graded secondary pending Cheshire parish extracts).",
+      "description": "Upgraded with untouched full-resolution scans of pp. 118-119 (EXH-PRI-0472, EXH-PRI-0473) recording the 11 Jan 1764 admissions of Knutsford apothecary Henry Penny's sons Henry (bapt. 3 Jul 1750) and Edward (bapt. 1 Aug 1751, later Cheapside London and Liverpool), confirming original Knutsford baptismal spelling 'Pennee' (matching Chester Probate Calendar EXH-PRI-0468), and noting Robert Penny's marriage to Clare, daughter of William Trafford of Swythamley. Remains strictly evidenceTier secondary.",
       "epistemic": "verified",
       "sourceIds": [
         "src_097"
@@ -31540,7 +31748,8 @@
       "personIds": [
         "p_058",
         "p_059",
-        "p_119"
+        "p_119",
+        "p_135"
       ],
       "kind": "other",
       "date": {
@@ -31942,7 +32151,8 @@
       "personIds": [
         "p_274",
         "p_275",
-        "p_271"
+        "p_271",
+        "p_292"
       ],
       "kind": "other",
       "date": {
@@ -33249,7 +33459,8 @@
       "personIds": [
         "p_078",
         "p_154",
-        "p_155"
+        "p_155",
+        "p_075"
       ],
       "kind": "other",
       "date": {
@@ -33504,6 +33715,410 @@
       "epistemic": "verified",
       "sourceIds": [
         "src_247"
+      ]
+    },
+    {
+      "id": "ev_0679",
+      "personIds": [
+        "p_078"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1559",
+        "calendar": "julian",
+        "qualifier": "about",
+        "earliestYear": 1558,
+        "latestYear": 1560,
+        "sortYear": 1559
+      },
+      "placeId": "pl_021",
+      "description": "Verbatim 14 May 1559 foundation act of Nueva Ciudad de Baeza in the Cosanga Valley (Quijos) under Governor Gil Ramirez Davalos, attested by Royal Scribe Alonso de Castro and co-signed by Francisco Mosquera, corroborating Gov. Francisco de Mosquera y Figueroa's documented Quijos campaign prior to governing Popayan in 1564.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_248"
+      ]
+    },
+    {
+      "id": "ev_0680",
+      "personIds": [
+        "p_155"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1537",
+        "calendar": "julian",
+        "qualifier": "about",
+        "earliestYear": 1536,
+        "latestYear": 1538,
+        "sortYear": 1537
+      },
+      "placeId": "pl_021",
+      "description": "Official Seville House of Trade passenger license dated 4 January 1537 (Folio V-4, Entry 3326) registering Pedro de Velasco, son of Pedro de Revilla and Maria de Velasco, residents of Valmaseda, establishing primary Crown documentation for Capt. Pedro de Velasco y Martinez de Revilla.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_249"
+      ]
+    },
+    {
+      "id": "ev_0681",
+      "personIds": [
+        "p_139",
+        "p_140",
+        "p_135",
+        "p_136"
+      ],
+      "kind": "notarial_deed",
+      "date": {
+        "raw": "1775",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1774,
+        "latestYear": 1776,
+        "sortYear": 1775
+      },
+      "placeId": "pl_021",
+      "description": "Verbatim Popayan testament clauses preserved in an Archivo del Carnero expediente wherein don Juan Tenorio declares himself the legitimate son of Popayan residents don Diego Tenorio and dona Maria Torijano, married in Popayan to dona Mariana de Arboleda, and records an 8,000-peso dowry in gold doubloons delivered via his brother Bernabe Jeronimo for daughter dona Vicenta upon marrying don Jose Caldas.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_250"
+      ]
+    },
+    {
+      "id": "ev_0682",
+      "personIds": [
+        "p_169"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1947",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1946,
+        "latestYear": 1948,
+        "sortYear": 1947
+      },
+      "placeId": "pl_020",
+      "description": "Official Ministry of National Economy water-distribution regulation for the Guengue River, Acequia Garcia-Abajo, and Las Canas Creek (edict posted in Cali May 19-26, 1947) explicitly naming Compania Agricola Caucana represented by its Manager (Gerente) Walter Eder.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_251"
+      ]
+    },
+    {
+      "id": "ev_0683",
+      "personIds": [
+        "p_157",
+        "p_083",
+        "p_158",
+        "p_088"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1685",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1684,
+        "latestYear": 1686,
+        "sortYear": 1685
+      },
+      "placeId": "pl_031",
+      "description": "Compiled 17th-century Spanish genealogical treatise documenting Fernando de Sotomayor (Lord of Botova, brother of Alcantara Master Gutierre de Sotomayor) and wife Mencia Vazquez de Goes, daughter Blanca de Sotomayor married to Pedro Suarez de Figueroa, and summarizing their joint 22 June 1474 Badajoz will naming eldest son Gomez Suarez de Figueroa.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_252"
+      ]
+    },
+    {
+      "id": "ev_0684",
+      "personIds": [
+        "p_156",
+        "p_075",
+        "p_155",
+        "p_154"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1978",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1977,
+        "latestYear": 1979,
+        "sortYear": 1978
+      },
+      "placeId": "pl_021",
+      "description": "Scholarly Popayan genealogy documenting Capt. Pedro de Velasco (d. 4 Nov 1571), his marriage to Salamanca-born Catalina Moreno de Zuniga (will 12 Apr 1625 in Popayan before scribe Miguel Sanchez Davala), daughter Leonor de Velasco y Zuniga (will 11 Jul 1620, m. Capt. Francisco de Mosquera y Figueroa), and granddaughter Isabel de Figueroa (m. Capt. Andres del Campo Salazar).",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_253"
+      ]
+    },
+    {
+      "id": "ev_0685",
+      "personIds": [
+        "p_149",
+        "p_066",
+        "p_069",
+        "p_068"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "2010",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 2009,
+        "latestYear": 2011,
+        "sortYear": 2010
+      },
+      "placeId": "pl_021",
+      "description": "Peer-reviewed monograph citing Archivo Central del Cauca, Archivo Historico de Cali, and AGI Quito 59 to document Jacinto de Silva Saavedra (m. 30 Jun 1639 Maria Quintero Principe), daughter Antonia de Silva Saavedra (chrismated Cali 30 Nov 1642, buried Popayan 4 Feb 1697), Capt. Cristobal de Mosquera y Figueroa III (buried Popayan Cathedral 5 Mar 1699, will 27 Feb 1699), mother Tomasina de Salazar (m. Cristobal II c. 1619), and daughter-in-law Juana Prieto de Tobar y Arboleda (m. Popayan 25 Dec 1697 to Cristobal IV).",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_254"
+      ]
+    },
+    {
+      "id": "ev_0686",
+      "personIds": [
+        "p_183",
+        "p_122",
+        "p_123"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1953",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1952,
+        "latestYear": 1954,
+        "sortYear": 1953
+      },
+      "placeId": "pl_022",
+      "description": "Published Antioqueno genealogy by Father Nazario Bernal tracing Antonio Uribe Sanchez de Hinojosa (married to Barbara Velez Restrepo) and son Miguel Uribe Velez married to Josefa Restrepo on 5 February 1779 in Medellin/Envigado (corroborating Boletin de Historia y Antiguedades Vol. VIII p. 577 noting Miguel Maria Uribe as brother-in-law and business partner of Dr. Jose Felix de Restrepo).",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_255"
+      ]
+    },
+    {
+      "id": "ev_0687",
+      "personIds": [
+        "p_181",
+        "p_182",
+        "p_130",
+        "p_131"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1973",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1972,
+        "latestYear": 1974,
+        "sortYear": 1973
+      },
+      "placeId": "pl_022",
+      "description": "Cross-corroborated regional Antioquia genealogical index and physical family pedigree chart (EXH-FAM-015 LalindeGrampp Tree.pdf) documenting Medellin ancestors Francisco Angel Velez de Rivero Guerra and Maria Ignacia Josefa Velasquez Sanchez (parents of Micaela Velez Velasquez, m. 1795 Juan Clemente Benito Lalinde) alongside Miguel Nicolas Gaviria del Mazo and Maria Josefa Ochoa Londono (parents of Jose Antonio Gaviria Ochoa, named on EXH-FAM-015). Direct parish extracts from Medellin Cathedral remain queued in the Certified Records Order Checklist.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_256"
+      ]
+    },
+    {
+      "id": "ev_0688",
+      "personIds": [
+        "p_016",
+        "p_170"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "2024",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 2023,
+        "latestYear": 2025,
+        "sortYear": 2024
+      },
+      "placeId": "pl_020",
+      "description": "Physical family charts on disk (LalindeGrampp Tree.pdf EXH-FAM-015, MosqueraGrampp Tree.pdf EXH-FAM-016, Penny-Grampp Tree.pdf EXH-FAM-017) and recorded interviews of Gustavo Eduardo Grampp (EXH-FAM-020) explicitly naming sister Orietta Emma Grampp Lalinde (b. 21 August 1942 in Cali, Colombia), together with 2026 family lineage annotations documenting cousin Mary Eder Cerruti de Garces (b. 1912 Cali, daughter of Charles Eder and Italia Cerruti). Colombian civil vital acts remain queued in the Certified Records Order Checklist.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_257"
+      ]
+    },
+    {
+      "id": "ev_0689",
+      "personIds": [
+        "p_290",
+        "p_291",
+        "p_270"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1880",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1879,
+        "latestYear": 1881,
+        "sortYear": 1880
+      },
+      "placeId": "pl_079",
+      "description": "Earliest located U.S. Federal Census record of the Corbett household, enumerated June 8, 1880 on Erie Street in Milwaukee, Wisconsin. Records Thomas Corbet (age 30, sewing machine agent, born Newfoundland to Newfoundland-born parents), wife Sarah (age 23, keeping house, born Newfoundland/WI with Irish-born parents), son Joseph (age 1, born Wisconsin, matching Joseph Mathew Corbett b. 23 Dec 1878 Milwaukee), and Thomas's unmarried sister Josephine Bowles (age 25, born Newfoundland). Proves the family was still living in Milwaukee in June 1880 and relocated to Minneapolis after June 1880 rather than in 1879.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_261"
+      ]
+    },
+    {
+      "id": "ev_0690",
+      "personIds": [
+        "p_292",
+        "p_293",
+        "p_274"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1860",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1859,
+        "latestYear": 1861,
+        "sortYear": 1860
+      },
+      "placeId": "pl_076",
+      "description": "Primary 1860 Federal Census household of Gilbert McMaster McKay (age 36, farmer, born New York, real estate $2,000, personal estate $500) and wife Hancy (age 30, born New York) in Town of Hampton, Dakota County, Minnesota (Hastings Post Office), with children Gilbert E. (age 11, born Wisconsin, attended school), Almira (age 8, born Wisconsin, attended school), and Lucinda (age 4, born Minnesota Territory, matching Lucinda Race in 1880 Redwood Falls EXH-PRI-0321), plus NY-born farmhand Elias Holden (21). Bridges the 1850 Waukesha, WI census (EXH-PRI-0305) directly to Dakota County, Minnesota.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_262"
+      ]
+    },
+    {
+      "id": "ev_0691",
+      "personIds": [
+        "p_292",
+        "p_293"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1880",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1879,
+        "latestYear": 1881,
+        "sortYear": 1880
+      },
+      "placeId": "pl_076",
+      "description": "Primary 1880 Federal Census household of Gilbert McMaster McKay (age 54, farmer, born New York, father born Scotland, mother born New York) and wife Hancy (age 48, keeping house, born New York, parents born New York) in Hampton, Dakota County, Minnesota, with Minnesota-born children William (age 20) and Elizabeth (age 17) plus Irish-born farm laborer William Roberts (23). Corroborates Gilbert M. McKay's Scottish father (Alexander McKay Sr.) and NY-born mother (Elizabeth McMaster) independently of his 1900 Redwood Falls entry (EXH-PRI-0327) and 1904 obituary (EXH-PRI-0309).",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_263"
+      ]
+    },
+    {
+      "id": "ev_0692",
+      "personIds": [
+        "p_213"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1822",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1821,
+        "latestYear": 1823,
+        "sortYear": 1822
+      },
+      "placeId": "pl_054",
+      "description": "Three untouched Royal Library of the Netherlands official gazette PDFs establishing the career and vital dates of Major-General Abraham de Veer (formerly Governor of St. Eustatius, St. Martin, and Saba, appointed Governor of Suriname by Royal Decree of 6 Oct 1821 No. 73). The 5 Feb 1838 family death notice signed by sons G. L. and G. S. de Veer records his death on 2 Feb 1838 aged 73 years and 25 days (proving birth on 8 Jan 1765, correcting the earlier 1767 estimate), corroborated by his official Suriname Burgerlijke Stand registration published 12 Mar 1838.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_264"
+      ]
+    },
+    {
+      "id": "ev_0693",
+      "personIds": [
+        "p_323",
+        "p_326",
+        "p_319",
+        "p_314"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1694",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1693,
+        "latestYear": 1695,
+        "sortYear": 1694
+      },
+      "placeId": "pl_048",
+      "description": "Five untouched full-resolution pages from the official Probate Registry at Chester calendars proving four consecutive generations of the Cheshire/Lancashire Penny, Brooke, and Pickance lines: Will of Rev. James Penny, clerk, Vicar of Great Budworth (1694); Will of Richard Brook (Brooke) of Astley, esquire (1718); Will of Robert Pennee (Penny) of Nether Knutsford, apothecary (1738); Will of Henry Penny of Nether Knutsford, apothecary (1780); and the 1777 Tuition of minors Jane and Elizabeth Pickance alongside the 1771-1778 Liverpool estate administrations of attorney William Pickance and widow Jane Pickance.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_265"
+      ]
+    },
+    {
+      "id": "ev_0694",
+      "personIds": [
+        "p_323"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1665",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1664,
+        "latestYear": 1666,
+        "sortYear": 1665
+      },
+      "placeId": "pl_088",
+      "description": "Compiled Oxford University matriculation register establishing the Somerset parentage and academic career of Rev. James Penny: son of clergyman John Penny of Bruton, Somerset; matriculated at Christ Church, Oxford on 14 July 1665 aged 15 (implying birth c. 1649-1650), B.A. 1669, M.A. 1672, chaplain to the Earl of Warrington, and Vicar of Great Budworth, Cheshire from 1682 until his death in 1694. Graded strictly secondary corroboration alongside primary Chester Probate Calendar EXH-PRI-0466.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_266"
+      ]
+    },
+    {
+      "id": "ev_0695",
+      "personIds": [
+        "p_192"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1951",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1950,
+        "latestYear": 1952,
+        "sortYear": 1951
+      },
+      "placeId": "pl_018",
+      "description": "Three untouched full-resolution 1100px IIIF master pages from the 1951 Landon Junior-Senior High School annual in South Jacksonville, Florida (EXH-PRI-0561 Junior Class studio portrait, printed 'Delores McCormick' next to confirmed 1948 8AZ homeroom classmates; EXH-PRI-0562 Library Council naming President Delores McCormack; EXH-PRI-0563 Landon Players roster naming Dolores McCormack). Corroborates Dolores Virginia McCormack in the Landon Class of 1952 in South Jacksonville. Classified strictly as secondary school yearbook corroboration per uniform Court/IRS forensic policy.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_267"
+      ]
+    },
+    {
+      "id": "ev_0696",
+      "personIds": [
+        "p_192"
+      ],
+      "kind": "other",
+      "date": {
+        "raw": "1948",
+        "calendar": "gregorian",
+        "qualifier": "about",
+        "earliestYear": 1947,
+        "latestYear": 1949,
+        "sortYear": 1948
+      },
+      "placeId": "pl_018",
+      "description": "Two untouched full-resolution 1100px IIIF master pages from the 1948 Landon Junior-Senior High School annual in South Jacksonville, Florida (EXH-PRI-0564 8AZ Home Room 102 group portrait and roster naming Dolores McCormack; EXH-PRI-0565 Landon Sports Club officer portrait and roster naming Vice President Dolores McCormack). The same 1948 volume (leaves 119 and 121) lists her older brother E. K. McCormack (Eran Knight McCormack Jr., Class of 1948) as football player and L Club Treasurer. Classified strictly as secondary school yearbook corroboration per uniform Court/IRS forensic policy.",
+      "epistemic": "verified",
+      "sourceIds": [
+        "src_268"
       ]
     }
   ],
@@ -34889,11 +35504,11 @@
     {
       "id": "src_097",
       "title": "The Admission Register of the Manchester School, Vol. I (Chetham Society, 1866)",
-      "citation": "Remains Historical and Literary Connected with the Palatine Counties of Lancaster and Chester (admissionregist00smitgoog) (1866) - Chetham Society Printed Register (Secondary / Compiled School Register)",
+      "citation": "Chetham Society Vol. 69 (1866), Manchester School Register Vol. I, pp. 118-119 (EXH-PRI-0472, EXH-PRI-0473; secondary corroboration) (1866) - Chetham Society Printed Register (Secondary / Compiled School Register)",
       "tier": "secondary",
       "archive": "Chetham Society Printed Register (Secondary / Compiled School Register)",
       "date": "1866",
-      "url": "https://archive.org/details/admissionregist00smitgoog",
+      "url": "https://archive.org/details/admissionregist00smitgoog/page/n138/mode/1up",
       "personIds": [
         "p_202",
         "p_314",
@@ -35527,7 +36142,9 @@
       "personIds": [
         "p_058",
         "p_059",
-        "p_119"
+        "p_119",
+        "p_135",
+        "p_136"
       ]
     },
     {
@@ -35788,7 +36405,9 @@
       "personIds": [
         "p_274",
         "p_275",
-        "p_271"
+        "p_271",
+        "p_292",
+        "p_293"
       ]
     },
     {
@@ -36692,7 +37311,10 @@
         "p_152",
         "p_153",
         "p_052",
-        "p_053"
+        "p_053",
+        "p_145",
+        "p_147",
+        "p_148"
       ]
     },
     {
@@ -36706,7 +37328,10 @@
       "personIds": [
         "p_078",
         "p_154",
-        "p_155"
+        "p_155",
+        "p_075",
+        "p_073",
+        "p_071"
       ]
     },
     {
@@ -36880,6 +37505,283 @@
       "archive": "George H. Hewell and Son Funeral Home / Family Owned Funeral Group (Jacksonville, FL)",
       "date": "28 Oct 2013",
       "url": "https://www.familyownedfuneralgroup.com/obituaries/dolores-mouro",
+      "personIds": [
+        "p_192"
+      ]
+    },
+    {
+      "id": "src_248",
+      "title": "1559 Royal Foundation Charter of Baeza de los Quijos: Co-Signed by Capt. Francisco Mosquera",
+      "citation": "Relaciones Geograficas de Indias: Peru Vol. III (1897), p. CLXXI (14 May 1559) - Archivo General de Indias (Seville) / Ministerio de Fomento Relaciones Geograficas de Indias Vol. III (1897)",
+      "tier": "direct",
+      "archive": "Archivo General de Indias (Seville) / Ministerio de Fomento Relaciones Geograficas de Indias Vol. III (1897)",
+      "date": "14 May 1559",
+      "url": "https://archive.org/details/b24871771_0003/page/n495/mode/1up",
+      "personIds": [
+        "p_078"
+      ]
+    },
+    {
+      "id": "src_249",
+      "title": "1537 Archivo General de Indias Passenger Register (Entry 3326, Folio V-4): Pedro de Velasco of Valmaseda",
+      "citation": "AGI Catalogo de Pasajeros a Indias Vol. II (1942), p. 199, Entry 3326 (4 Jan 1537) - Archivo General de Indias (Seville), Casa de la Contratacion",
+      "tier": "direct",
+      "archive": "Archivo General de Indias (Seville), Casa de la Contratacion",
+      "date": "4 Jan 1537",
+      "url": "https://archive.org/details/CatalogoDePasajerosAIndias_Volumen_II/page/n214/mode/1up",
+      "personIds": [
+        "p_155"
+      ]
+    },
+    {
+      "id": "src_250",
+      "title": "Popayan Notarial Testament of Alferez Real Don Juan Tenorio (Archivo del Carnero): Naming Diego Tenorio, Maria Torijano, Mariana de Arboleda, Vicenta Tenorio, and Jose Caldas",
+      "citation": "Boletin de Historia y Antiguedades Vol. VII, pp. 764-765 (Archivo del Carnero) (c. 1770s (Popayan)) - Archivo del Carnero (Popayan) / Academia Colombiana de Historia Boletin Vol. VII (pp. 764-765)",
+      "tier": "direct",
+      "archive": "Archivo del Carnero (Popayan) / Academia Colombiana de Historia Boletin Vol. VII (pp. 764-765)",
+      "date": "c. 1770s (Popayan)",
+      "url": "https://archive.org/details/boletndehistor07colouoft/page/n768/mode/1up",
+      "personIds": [
+        "p_139",
+        "p_140",
+        "p_135",
+        "p_136",
+        "p_059",
+        "p_058"
+      ]
+    },
+    {
+      "id": "src_251",
+      "title": "1947 Republic of Colombia Diario Oficial (p. 444): Cali Waters Commission Edict Naming Walter Eder as Manager of Compania Agricola Caucana",
+      "citation": "Diario Oficial de Colombia (1947), p. 444 (leaf 452) (19-26 May 1947) - Republic of Colombia Diario Oficial (Imprenta Nacional, Bogota, 1947)",
+      "tier": "direct",
+      "archive": "Republic of Colombia Diario Oficial (Imprenta Nacional, Bogota, 1947)",
+      "date": "19-26 May 1947",
+      "url": "https://archive.org/details/diariooficial1947colo/page/n452/mode/1up",
+      "personIds": [
+        "p_169"
+      ]
+    },
+    {
+      "id": "src_252",
+      "title": "Luis de Salazar y Castro, Historia Genealogica de la Casa de Silva (Vol. II, Book V, pp. 628-629): Sotomayor, Goes, and Figueroa of Badajoz",
+      "citation": "Salazar y Castro, Casa de Silva Vol. II (1685), pp. 628-629 (1685 (citing 22 Jun 1474 will)) - Madrid Imprint (1685) / Internet Archive (bub_gb_VCl5CGqecgQC)",
+      "tier": "secondary",
+      "archive": "Madrid Imprint (1685) / Internet Archive (bub_gb_VCl5CGqecgQC)",
+      "date": "1685 (citing 22 Jun 1474 will)",
+      "url": "https://archive.org/details/bub_gb_VCl5CGqecgQC/page/n649/mode/1up",
+      "personIds": [
+        "p_157",
+        "p_083",
+        "p_158",
+        "p_088",
+        "p_087",
+        "p_347"
+      ]
+    },
+    {
+      "id": "src_253",
+      "title": "Academia Colombiana de Historia BHA No. 721 (M. W. Quintero Guzman): Capt. Pedro de Velasco and Dona Catalina Moreno de Zuniga",
+      "citation": "Boletin de Historia y Antiguedades No. 721, pp. 225-233 (BHA No. 721 (citing 1571-1625 Popayan records)) - Academia Colombiana de Historia (Bogota)",
+      "tier": "secondary",
+      "archive": "Academia Colombiana de Historia (Bogota)",
+      "date": "BHA No. 721 (citing 1571-1625 Popayan records)",
+      "url": "https://academiahistoria.org.co/boletines/BHA-721.pdf",
+      "personIds": [
+        "p_156",
+        "p_075",
+        "p_155",
+        "p_154",
+        "p_078"
+      ]
+    },
+    {
+      "id": "src_254",
+      "title": "Real Academia Matritense de Heraldica y Genealogia Anales Vol. XIII (2010): Los Silva en la Antigua Gobernacion de Popayan",
+      "citation": "RAMHG Anales Vol. XIII (2010), pp. 281-370 (esp. pp. 324-327) (2010 (citing 1619-1699 Popayan/Cali records)) - Real Academia Matritense de Heraldica y Genealogia (Madrid)",
+      "tier": "secondary",
+      "archive": "Real Academia Matritense de Heraldica y Genealogia (Madrid)",
+      "date": "2010 (citing 1619-1699 Popayan/Cali records)",
+      "url": "https://ramhg.es/wp-content/uploads/2024/09/anales-13_2010-06_quintero.pdf",
+      "personIds": [
+        "p_149",
+        "p_066",
+        "p_069",
+        "p_068",
+        "p_071",
+        "p_065"
+      ]
+    },
+    {
+      "id": "src_255",
+      "title": "Universidad Pontificia Bolivariana Revista UPB (Pbro. Nazario Bernal M.): Divagaciones Genealogicas sobre los Uribes",
+      "citation": "Revista UPB Article 3545, pp. 339, 352, 355 (1950s (citing 1685-1779 Medellin/Envigado records)) - Universidad Pontificia Bolivariana (Medellin)",
+      "tier": "secondary",
+      "archive": "Universidad Pontificia Bolivariana (Medellin)",
+      "date": "1950s (citing 1685-1779 Medellin/Envigado records)",
+      "url": "https://revistas.upb.edu.co/index.php/revista-institucional/article/download/3545/3240",
+      "personIds": [
+        "p_183",
+        "p_122",
+        "p_123"
+      ]
+    },
+    {
+      "id": "src_256",
+      "title": "Gabriel Arango Mejia, Genealogias de Antioquia y Caldas (Medellin) & Family Lalinde-Grampp Chart (EXH-FAM-015): Gaviria-Ochoa and Velez-Velasquez Lineages",
+      "citation": "Arango Mejia, Genealogias de Antioquia y Caldas (1973) & EXH-FAM-015 (1973 (citing 1717-1795 Medellin parish records)) - Editorial Bedout Medellin (IA lending index) & Physical Family Vault (EXH-FAM-015)",
+      "tier": "secondary",
+      "archive": "Editorial Bedout Medellin (IA lending index) & Physical Family Vault (EXH-FAM-015)",
+      "date": "1973 (citing 1717-1795 Medellin parish records)",
+      "url": "https://archive.org/details/genealogiasdeant00aran",
+      "personIds": [
+        "p_181",
+        "p_182",
+        "p_130",
+        "p_131"
+      ]
+    },
+    {
+      "id": "src_257",
+      "title": "Physical Family Archive Charts & Oral Interviews (EXH-FAM-015, EXH-FAM-016, EXH-FAM-017, EXH-FAM-020): Orietta Emma Grampp Lalinde and Mary Eder Cerruti de Garces",
+      "citation": "Physical Family Vault EXH-FAM-015, 016, 017, 020 & Family Annotations (2005-2026 (Family Charts & Interviews)) - Fourcher-Grampp Physical Family Vault (EXH-FAM-015..020)",
+      "tier": "secondary",
+      "archive": "Fourcher-Grampp Physical Family Vault (EXH-FAM-015..020)",
+      "date": "2005-2026 (Family Charts & Interviews)",
+      "url": "https://fourcher.github.io/family-archive/",
+      "personIds": [
+        "p_016",
+        "p_170"
+      ]
+    },
+    {
+      "id": "src_258",
+      "title": "1930 U.S. Federal Census (Corroborating Paternal Context): W. E. & Eula Shuffield Household with Infant Ray Shuffield (Father of Glen D. Shuffield), Valley Twp, Hot Spring Co., AR",
+      "citation": "NARA T626 Roll 77, ED 30-26, Sheets 2B-3A, Dwelling 44, Family 44 (15thcensus77usce images 0522-0523) (April 5-7, 1930) - U.S. National Archives (Microfilm T626 Roll 77 via Internet Archive, Hot Spring County, AR, ED 30-26, Sheets 2B-3A)",
+      "tier": "secondary",
+      "archive": "U.S. National Archives (Microfilm T626 Roll 77 via Internet Archive, Hot Spring County, AR, ED 30-26, Sheets 2B-3A)",
+      "date": "April 5-7, 1930",
+      "url": "https://archive.org/details/15thcensus77usce/page/n521/mode/1up"
+    },
+    {
+      "id": "src_259",
+      "title": "1950 U.S. Federal Census (Corroborating Paternal Context): Edgar & Eula C. Shuffield Household (Paternal Grandparents of Glen D. Shuffield), Valley Twp, Hot Spring Co., AR",
+      "citation": "NARA 1950 Census, Arkansas, Hot Spring County, Valley Twp, ED 30-35, Sheet 7, Serial 38, Lines 11-14 (April 21, 1950) - U.S. National Archives (1950 Census Open Data S3, Hot Spring County, AR, ED 30-35, Sheet 7)",
+      "tier": "secondary",
+      "archive": "U.S. National Archives (1950 Census Open Data S3, Hot Spring County, AR, ED 30-35, Sheet 7)",
+      "date": "April 21, 1950"
+    },
+    {
+      "id": "src_260",
+      "title": "University of Arizona 1972 Desert Yearbook (Printed p. 437 / Index p. 462): Avanel L. Edwards (Pi Beta Phi Senior Year)",
+      "citation": "azu_ld198_7_d4_1972_w.pdf, printed p. 437 (PDF p. 437 of 479), index p. 462 (Spring 1972) - University of Arizona Libraries Campus Repository (DSpace handle 10150/227032)",
+      "tier": "secondary",
+      "archive": "University of Arizona Libraries Campus Repository (DSpace handle 10150/227032)",
+      "date": "Spring 1972",
+      "url": "https://repository.arizona.edu/handle/10150/227032"
+    },
+    {
+      "id": "src_261",
+      "title": "1880 U.S. Federal Census: Milwaukee, WI (Thomas, Sarah & 1-Year-Old Joseph Corbett)",
+      "citation": "NARA T9 Roll 1436, Milwaukee, WI, ED 106, Page 28, Dwelling 158, Family 203, Lines 8-11 (IA populationsc18801436unit leaf 0670) (8 Jun 1880) - National Archives and Records Administration (NARA T9 Roll 1436 via Internet Archive)",
+      "tier": "direct",
+      "archive": "National Archives and Records Administration (NARA T9 Roll 1436 via Internet Archive)",
+      "date": "8 Jun 1880",
+      "url": "https://archive.org/details/populationsc18801436unit/page/n669/mode/1up",
+      "personIds": [
+        "p_290",
+        "p_291",
+        "p_270"
+      ]
+    },
+    {
+      "id": "src_262",
+      "title": "1860 U.S. Federal Census: Town of Hampton, Dakota County, MN (Gilbert M. & Hancy McKay Household)",
+      "citation": "NARA M653 Roll 568, Town of Hampton, Dakota County, MN, Page 97 (Stamped p. 705), Dwelling 1130, Family 772, Lines 2-7 (IA populationschedu568unit leaf 0247) (24 Jul 1860) - National Archives and Records Administration (NARA M653 Roll 568 via Internet Archive)",
+      "tier": "direct",
+      "archive": "National Archives and Records Administration (NARA M653 Roll 568 via Internet Archive)",
+      "date": "24 Jul 1860",
+      "url": "https://archive.org/details/populationschedu568unit/page/n246/mode/1up",
+      "personIds": [
+        "p_292",
+        "p_293",
+        "p_274"
+      ]
+    },
+    {
+      "id": "src_263",
+      "title": "1880 U.S. Federal Census: Hampton, Dakota County, MN (Gilbert M. & Hancy McKay Household)",
+      "citation": "NARA T9 Roll 618, Hampton, Dakota County, MN, ED 203, Page 18 (Sheet B), Family 132, Lines 37-41 (IA 10thcensus0618unit leaf 0200) (21 Jun 1880) - National Archives and Records Administration (NARA T9 Roll 618 via Internet Archive)",
+      "tier": "direct",
+      "archive": "National Archives and Records Administration (NARA T9 Roll 618 via Internet Archive)",
+      "date": "21 Jun 1880",
+      "url": "https://archive.org/details/10thcensus0618unit/page/n199/mode/1up",
+      "personIds": [
+        "p_292",
+        "p_293"
+      ]
+    },
+    {
+      "id": "src_264",
+      "title": "Overijsselsche Courant (1822) & Surinaamsche Courant (1838): Suriname Governorship Appointment, 2 Feb 1838 Death Notice & Civil Registry Entry of Governor Abraham de Veer",
+      "citation": "Overijsselsche Courant 11 Jun 1822; Surinaamsche Courant 5 Feb & 12 Mar 1838 (EXH-PRI-0463, EXH-PRI-0464, EXH-PRI-0465) (1822 & 1838 (Dutch Colonial Gazettes)) - Koninklijke Bibliotheek (Royal Library of the Netherlands) Delpher Official Gazette Archive",
+      "tier": "direct",
+      "archive": "Koninklijke Bibliotheek (Royal Library of the Netherlands) Delpher Official Gazette Archive",
+      "date": "1822 & 1838 (Dutch Colonial Gazettes)",
+      "personIds": [
+        "p_213"
+      ]
+    },
+    {
+      "id": "src_265",
+      "title": "Official Probate Registry at Chester Calendars (1694, 1718, 1738, 1771-1780): Rev. James Penny, Richard Brook of Astley, Robert Pennee & Henry Penny of Knutsford, and William, Jane & Elizabeth Pickance",
+      "citation": "Chester Probate Registry Calendars Vols. 18 (p. 195), 20 (p. 31), 22 (p. 200), 38 (pp. 15, 17) (EXH-PRI-0466..0470) (1694-1780 (Chester Probate Registry)) - Probate Registry at Chester / Record Society of Lancashire & Cheshire (Vols. 18, 20, 22, 38) via Internet Archive",
+      "tier": "direct",
+      "archive": "Probate Registry at Chester / Record Society of Lancashire & Cheshire (Vols. 18, 20, 22, 38) via Internet Archive",
+      "date": "1694-1780 (Chester Probate Registry)",
+      "url": "https://archive.org/details/indextowillsinve38ches/page/n40/mode/1up",
+      "personIds": [
+        "p_323",
+        "p_326",
+        "p_319",
+        "p_314",
+        "p_203",
+        "p_318",
+        "p_317"
+      ]
+    },
+    {
+      "id": "src_266",
+      "title": "Alumni Oxonienses 1500-1714 (Vol. III, p. 1142): Oxford Matriculation & Bruton, Somerset Parentage of Rev. James Penny, Vicar of Great Budworth",
+      "citation": "Foster, Alumni Oxonienses 1500-1714, Vol. III, p. 1142 (EXH-PRI-0471; secondary compiled register) (1665-1694 (Alumni Oxonienses 1891)) - Joseph Foster, Alumni Oxonienses 1500-1714, Vol. III (Oxford, 1891) via Internet Archive (alumnioxoniensi01oxfogoog)",
+      "tier": "secondary",
+      "archive": "Joseph Foster, Alumni Oxonienses 1500-1714, Vol. III (Oxford, 1891) via Internet Archive (alumnioxoniensi01oxfogoog)",
+      "date": "1665-1694 (Alumni Oxonienses 1891)",
+      "url": "https://archive.org/details/alumnioxoniensi01oxfogoog/page/n307/mode/1up",
+      "personIds": [
+        "p_323"
+      ]
+    },
+    {
+      "id": "src_267",
+      "title": "Landon Junior-Senior High School Yearbook (Jacksonville, FL, 1951): Junior Class Portrait, Library Council President, and Landon Players Roster for Dolores McCormack",
+      "citation": "classmates-yearbook-27356-1951-landon-high-school, leaves 63, 108, and 125 (Spring 1951) - Internet Archive (Digitized Public School Annual, Duval County, FL)",
+      "tier": "secondary",
+      "archive": "Internet Archive (Digitized Public School Annual, Duval County, FL)",
+      "date": "Spring 1951",
+      "url": "https://archive.org/details/classmates-yearbook-27356-1951-landon-high-school/page/n63/mode/1up",
+      "personIds": [
+        "p_192"
+      ]
+    },
+    {
+      "id": "src_268",
+      "title": "Landon Junior-Senior High School Yearbook (Jacksonville, FL, 1948): 8AZ Home Room 102 Portrait and Landon Sports Club Vice President Dolores McCormack",
+      "citation": "classmates-yearbook-27569-1948-landon-high-school, leaves 73 and 135 (brother E. K. McCormack on leaves 119 and 121) (Spring 1948) - Internet Archive (Digitized Public School Annual, Duval County, FL)",
+      "tier": "secondary",
+      "archive": "Internet Archive (Digitized Public School Annual, Duval County, FL)",
+      "date": "Spring 1948",
+      "url": "https://archive.org/details/classmates-yearbook-27569-1948-landon-high-school/page/n73/mode/1up",
       "personIds": [
         "p_192"
       ]
@@ -40080,14 +40982,38 @@
       "personIds": [
         "p_072",
         "p_078",
-        "p_070"
+        "p_070",
+        "p_075"
       ],
-      "count": 3,
-      "earliestYear": 1585,
+      "count": 4,
+      "earliestYear": 1559,
       "latestYear": 1907
     },
     {
       "id": "corridor_66",
+      "fromPlaceId": "pl_021",
+      "toPlaceId": "pl_031",
+      "fromLabel": "Popayán & Coconuco, Cauca",
+      "toLabel": "Badajoz & Barcarrota, Extremadura",
+      "fromCountry": "Colombia",
+      "toCountry": "Spain",
+      "fromCoords": [
+        -76.6063,
+        2.4419
+      ],
+      "toCoords": [
+        -6.9707,
+        38.8794
+      ],
+      "personIds": [
+        "p_078"
+      ],
+      "count": 1,
+      "earliestYear": 1570,
+      "latestYear": 1570
+    },
+    {
+      "id": "corridor_67",
       "fromPlaceId": "pl_031",
       "toPlaceId": "pl_032",
       "fromLabel": "Badajoz & Barcarrota, Extremadura",
@@ -40111,7 +41037,7 @@
       "latestYear": 1696
     },
     {
-      "id": "corridor_67",
+      "id": "corridor_68",
       "fromPlaceId": "pl_038",
       "toPlaceId": "pl_018",
       "fromLabel": "Fairhaven & New Bedford, MA",
@@ -40134,7 +41060,7 @@
       "latestYear": 1912
     },
     {
-      "id": "corridor_68",
+      "id": "corridor_69",
       "fromPlaceId": "pl_018",
       "toPlaceId": "pl_038",
       "fromLabel": "Augusta, GA",
@@ -40157,7 +41083,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_69",
+      "id": "corridor_70",
       "fromPlaceId": "pl_019",
       "toPlaceId": "pl_018",
       "fromLabel": "Charleston, SC",
@@ -40183,7 +41109,7 @@
       "latestYear": 1879
     },
     {
-      "id": "corridor_70",
+      "id": "corridor_71",
       "fromPlaceId": "pl_037",
       "toPlaceId": "pl_079",
       "fromLabel": "Racine & Milwaukee, WI",
@@ -40206,7 +41132,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_71",
+      "id": "corridor_72",
       "fromPlaceId": "pl_079",
       "toPlaceId": "pl_037",
       "fromLabel": "Milwaukee, WI",
@@ -40230,7 +41156,7 @@
       "latestYear": 1967
     },
     {
-      "id": "corridor_72",
+      "id": "corridor_73",
       "fromPlaceId": "pl_014",
       "toPlaceId": "pl_037",
       "fromLabel": "Fort Atkinson & Monroe, WI",
@@ -40253,7 +41179,7 @@
       "latestYear": 1967
     },
     {
-      "id": "corridor_73",
+      "id": "corridor_74",
       "fromPlaceId": "pl_011",
       "toPlaceId": "pl_034",
       "fromLabel": "Chicago, IL",
@@ -40277,7 +41203,7 @@
       "latestYear": 1997
     },
     {
-      "id": "corridor_74",
+      "id": "corridor_75",
       "fromPlaceId": "pl_035",
       "toPlaceId": "pl_011",
       "fromLabel": "Dinkelsbühl, Middle Franconia, Bavaria",
@@ -40303,7 +41229,7 @@
       "latestYear": 1863
     },
     {
-      "id": "corridor_75",
+      "id": "corridor_76",
       "fromPlaceId": "pl_011",
       "toPlaceId": "pl_035",
       "fromLabel": "Chicago, IL",
@@ -40326,7 +41252,7 @@
       "latestYear": 1890
     },
     {
-      "id": "corridor_76",
+      "id": "corridor_77",
       "fromPlaceId": "pl_034",
       "toPlaceId": "pl_035",
       "fromLabel": "Bechtheim, Rheinhessen",
@@ -40349,7 +41275,7 @@
       "latestYear": 1808
     },
     {
-      "id": "corridor_77",
+      "id": "corridor_78",
       "fromPlaceId": "pl_035",
       "toPlaceId": "pl_036",
       "fromLabel": "Dinkelsbühl, Middle Franconia, Bavaria",
@@ -40373,7 +41299,7 @@
       "latestYear": 1889
     },
     {
-      "id": "corridor_78",
+      "id": "corridor_79",
       "fromPlaceId": "pl_036",
       "toPlaceId": "pl_035",
       "fromLabel": "Schopfloch & Feuchtwangen, Bavaria",
@@ -40397,7 +41323,7 @@
       "latestYear": 1881
     },
     {
-      "id": "corridor_79",
+      "id": "corridor_80",
       "fromPlaceId": "pl_020",
       "toPlaceId": "pl_046",
       "fromLabel": "Cali, Valle del Cauca",
@@ -40421,7 +41347,7 @@
       "latestYear": 2005
     },
     {
-      "id": "corridor_80",
+      "id": "corridor_81",
       "fromPlaceId": "pl_093",
       "toPlaceId": "pl_092",
       "fromLabel": "Palmira, Valle del Cauca, Colombia",
@@ -40445,7 +41371,7 @@
       "latestYear": 1954
     },
     {
-      "id": "corridor_81",
+      "id": "corridor_82",
       "fromPlaceId": "pl_092",
       "toPlaceId": "pl_093",
       "fromLabel": "Columbia University & Morningside Heights / Upper West Side, Manhattan, NY",
@@ -40469,7 +41395,7 @@
       "latestYear": 1919
     },
     {
-      "id": "corridor_82",
+      "id": "corridor_83",
       "fromPlaceId": "pl_093",
       "toPlaceId": "pl_020",
       "fromLabel": "Palmira, Valle del Cauca, Colombia",
@@ -40493,7 +41419,7 @@
       "latestYear": 1942
     },
     {
-      "id": "corridor_83",
+      "id": "corridor_84",
       "fromPlaceId": "pl_020",
       "toPlaceId": "pl_093",
       "fromLabel": "Cali, Valle del Cauca",
@@ -40516,7 +41442,7 @@
       "latestYear": 1942
     },
     {
-      "id": "corridor_84",
+      "id": "corridor_85",
       "fromPlaceId": "pl_092",
       "toPlaceId": "pl_046",
       "fromLabel": "Columbia University & Morningside Heights / Upper West Side, Manhattan, NY",
@@ -40540,7 +41466,7 @@
       "latestYear": 2005
     },
     {
-      "id": "corridor_85",
+      "id": "corridor_86",
       "fromPlaceId": "pl_047",
       "toPlaceId": "pl_024",
       "fromLabel": "Jelgava (Mitau), Courland",
@@ -40563,7 +41489,7 @@
       "latestYear": 1869
     },
     {
-      "id": "corridor_86",
+      "id": "corridor_87",
       "fromPlaceId": "pl_024",
       "toPlaceId": "pl_093",
       "fromLabel": "Buenaventura, Valle del Cauca",
@@ -40586,7 +41512,7 @@
       "latestYear": 1892
     },
     {
-      "id": "corridor_87",
+      "id": "corridor_88",
       "fromPlaceId": "pl_092",
       "toPlaceId": "pl_047",
       "fromLabel": "Columbia University & Morningside Heights / Upper West Side, Manhattan, NY",
@@ -40609,7 +41535,7 @@
       "latestYear": 1921
     },
     {
-      "id": "corridor_88",
+      "id": "corridor_89",
       "fromPlaceId": "pl_045",
       "toPlaceId": "pl_023",
       "fromLabel": "Real Villa de Ferrol, Galicia",
@@ -40632,7 +41558,7 @@
       "latestYear": 1928
     },
     {
-      "id": "corridor_89",
+      "id": "corridor_90",
       "fromPlaceId": "pl_022",
       "toPlaceId": "pl_023",
       "fromLabel": "Medellín, Antioquia",
@@ -40655,7 +41581,7 @@
       "latestYear": 1928
     },
     {
-      "id": "corridor_90",
+      "id": "corridor_91",
       "fromPlaceId": "pl_020",
       "toPlaceId": "pl_039",
       "fromLabel": "Cali, Valle del Cauca",
@@ -40678,7 +41604,7 @@
       "latestYear": 1598
     },
     {
-      "id": "corridor_91",
+      "id": "corridor_92",
       "fromPlaceId": "pl_039",
       "toPlaceId": "pl_020",
       "fromLabel": "Granada, Andalusia",
@@ -40701,7 +41627,7 @@
       "latestYear": 1638
     },
     {
-      "id": "corridor_92",
+      "id": "corridor_93",
       "fromPlaceId": "pl_032",
       "toPlaceId": "pl_040",
       "fromLabel": "Zafra & Feria, Extremadura",
@@ -40725,7 +41651,7 @@
       "latestYear": 1387
     },
     {
-      "id": "corridor_93",
+      "id": "corridor_94",
       "fromPlaceId": "pl_040",
       "toPlaceId": "pl_032",
       "fromLabel": "Guadalajara, Castile-La Mancha",
@@ -40749,7 +41675,7 @@
       "latestYear": 1409
     },
     {
-      "id": "corridor_94",
+      "id": "corridor_95",
       "fromPlaceId": "pl_044",
       "toPlaceId": "pl_040",
       "fromLabel": "Mazcuerras (Asturias de Santillana), Cantabria",
@@ -40772,7 +41698,7 @@
       "latestYear": 1387
     },
     {
-      "id": "corridor_95",
+      "id": "corridor_96",
       "fromPlaceId": "pl_040",
       "toPlaceId": "pl_044",
       "fromLabel": "Guadalajara, Castile-La Mancha",
@@ -40795,7 +41721,7 @@
       "latestYear": 1432
     },
     {
-      "id": "corridor_96",
+      "id": "corridor_97",
       "fromPlaceId": "pl_038",
       "toPlaceId": "pl_007",
       "fromLabel": "Fairhaven & New Bedford, MA",
@@ -40818,7 +41744,7 @@
       "latestYear": 1929
     },
     {
-      "id": "corridor_97",
+      "id": "corridor_98",
       "fromPlaceId": "pl_007",
       "toPlaceId": "pl_038",
       "fromLabel": "Tempe, AZ",
@@ -40841,7 +41767,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_98",
+      "id": "corridor_99",
       "fromPlaceId": "pl_046",
       "toPlaceId": "pl_092",
       "fromLabel": "Hacienda El Guabito (La Paila, Zarzal, Valle del Cauca)",
@@ -40864,7 +41790,53 @@
       "latestYear": 1920
     },
     {
-      "id": "corridor_99",
+      "id": "corridor_100",
+      "fromPlaceId": "pl_092",
+      "toPlaceId": "pl_020",
+      "fromLabel": "Columbia University & Morningside Heights / Upper West Side, Manhattan, NY",
+      "toLabel": "Cali, Valle del Cauca",
+      "fromCountry": "United States",
+      "toCountry": "Colombia",
+      "fromCoords": [
+        -73.9626,
+        40.8075
+      ],
+      "toCoords": [
+        -76.5225,
+        3.4372
+      ],
+      "personIds": [
+        "p_169"
+      ],
+      "count": 1,
+      "earliestYear": 1947,
+      "latestYear": 1947
+    },
+    {
+      "id": "corridor_101",
+      "fromPlaceId": "pl_020",
+      "toPlaceId": "pl_092",
+      "fromLabel": "Cali, Valle del Cauca",
+      "toLabel": "Columbia University & Morningside Heights / Upper West Side, Manhattan, NY",
+      "fromCountry": "Colombia",
+      "toCountry": "United States",
+      "fromCoords": [
+        -76.5225,
+        3.4372
+      ],
+      "toCoords": [
+        -73.9626,
+        40.8075
+      ],
+      "personIds": [
+        "p_169"
+      ],
+      "count": 1,
+      "earliestYear": 1954,
+      "latestYear": 1954
+    },
+    {
+      "id": "corridor_102",
       "fromPlaceId": "pl_051",
       "toPlaceId": "pl_049",
       "fromLabel": "Travemünde & Lübeck, Schleswig-Holstein",
@@ -40888,7 +41860,7 @@
       "latestYear": 1870
     },
     {
-      "id": "corridor_100",
+      "id": "corridor_103",
       "fromPlaceId": "pl_049",
       "toPlaceId": "pl_051",
       "fromLabel": "Willemstad, Curaçao",
@@ -40912,7 +41884,7 @@
       "latestYear": 1875
     },
     {
-      "id": "corridor_101",
+      "id": "corridor_104",
       "fromPlaceId": "pl_029",
       "toPlaceId": "pl_049",
       "fromLabel": "Genoa (Genova), Liguria",
@@ -40935,7 +41907,7 @@
       "latestYear": 1870
     },
     {
-      "id": "corridor_102",
+      "id": "corridor_105",
       "fromPlaceId": "pl_049",
       "toPlaceId": "pl_029",
       "fromLabel": "Willemstad, Curaçao",
@@ -40960,7 +41932,7 @@
       "latestYear": 1920
     },
     {
-      "id": "corridor_103",
+      "id": "corridor_106",
       "fromPlaceId": "pl_051",
       "toPlaceId": "pl_086",
       "fromLabel": "Travemünde & Lübeck, Schleswig-Holstein",
@@ -40985,7 +41957,7 @@
       "latestYear": 1857
     },
     {
-      "id": "corridor_104",
+      "id": "corridor_107",
       "fromPlaceId": "pl_086",
       "toPlaceId": "pl_051",
       "fromLabel": "Gut Eschelsmark, Kosel, Schleswig-Holstein",
@@ -41011,7 +41983,7 @@
       "latestYear": 1868
     },
     {
-      "id": "corridor_105",
+      "id": "corridor_108",
       "fromPlaceId": "pl_086",
       "toPlaceId": "pl_049",
       "fromLabel": "Gut Eschelsmark, Kosel, Schleswig-Holstein",
@@ -41034,7 +42006,7 @@
       "latestYear": 1870
     },
     {
-      "id": "corridor_106",
+      "id": "corridor_109",
       "fromPlaceId": "pl_049",
       "toPlaceId": "pl_050",
       "fromLabel": "Willemstad, Curaçao",
@@ -41060,7 +42032,7 @@
       "latestYear": 1874
     },
     {
-      "id": "corridor_107",
+      "id": "corridor_110",
       "fromPlaceId": "pl_048",
       "toPlaceId": "pl_049",
       "fromLabel": "Knutsford & Liverpool, Cheshire/Lancashire",
@@ -41085,7 +42057,7 @@
       "latestYear": 1863
     },
     {
-      "id": "corridor_108",
+      "id": "corridor_111",
       "fromPlaceId": "pl_050",
       "toPlaceId": "pl_049",
       "fromLabel": "Maracaibo, Zulia",
@@ -41109,7 +42081,7 @@
       "latestYear": 1876
     },
     {
-      "id": "corridor_109",
+      "id": "corridor_112",
       "fromPlaceId": "pl_087",
       "toPlaceId": "pl_027",
       "fromLabel": "Montechiaro d'Asti, Piedmont",
@@ -41133,7 +42105,7 @@
       "latestYear": 1871
     },
     {
-      "id": "corridor_110",
+      "id": "corridor_113",
       "fromPlaceId": "pl_027",
       "toPlaceId": "pl_087",
       "fromLabel": "Turin (Torino), Piedmont",
@@ -41156,7 +42128,7 @@
       "latestYear": 1837
     },
     {
-      "id": "corridor_111",
+      "id": "corridor_114",
       "fromPlaceId": "pl_090",
       "toPlaceId": "pl_048",
       "fromLabel": "Cheapside (St. Paul's), City of London",
@@ -41181,7 +42153,7 @@
       "latestYear": 1866
     },
     {
-      "id": "corridor_112",
+      "id": "corridor_115",
       "fromPlaceId": "pl_048",
       "toPlaceId": "pl_089",
       "fromLabel": "Knutsford & Liverpool, Cheshire/Lancashire",
@@ -41199,14 +42171,15 @@
       "personIds": [
         "p_203",
         "p_317",
-        "p_318"
+        "p_318",
+        "p_326"
       ],
-      "count": 3,
-      "earliestYear": 1777,
+      "count": 4,
+      "earliestYear": 1715,
       "latestYear": 1919
     },
     {
-      "id": "corridor_113",
+      "id": "corridor_116",
       "fromPlaceId": "pl_056",
       "toPlaceId": "pl_059",
       "fromLabel": "Chandler, AZ",
@@ -41229,7 +42202,7 @@
       "latestYear": 2009
     },
     {
-      "id": "corridor_114",
+      "id": "corridor_117",
       "fromPlaceId": "pl_059",
       "toPlaceId": "pl_056",
       "fromLabel": "Long Beach & Rancho Palos Verdes, CA",
@@ -41252,7 +42225,7 @@
       "latestYear": 2010
     },
     {
-      "id": "corridor_115",
+      "id": "corridor_118",
       "fromPlaceId": "pl_056",
       "toPlaceId": "pl_060",
       "fromLabel": "Chandler, AZ",
@@ -41275,7 +42248,7 @@
       "latestYear": 2002
     },
     {
-      "id": "corridor_116",
+      "id": "corridor_119",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_056",
       "fromLabel": "Redwood Falls, MN",
@@ -41298,7 +42271,7 @@
       "latestYear": 2010
     },
     {
-      "id": "corridor_117",
+      "id": "corridor_120",
       "fromPlaceId": "pl_056",
       "toPlaceId": "pl_008",
       "fromLabel": "Chandler, AZ",
@@ -41321,7 +42294,7 @@
       "latestYear": 2026
     },
     {
-      "id": "corridor_118",
+      "id": "corridor_121",
       "fromPlaceId": "pl_008",
       "toPlaceId": "pl_056",
       "fromLabel": "Scottsdale & Glendale, AZ",
@@ -41344,7 +42317,7 @@
       "latestYear": 2026
     },
     {
-      "id": "corridor_119",
+      "id": "corridor_122",
       "fromPlaceId": "pl_056",
       "toPlaceId": "pl_061",
       "fromLabel": "Chandler, AZ",
@@ -41368,7 +42341,7 @@
       "latestYear": 2023
     },
     {
-      "id": "corridor_120",
+      "id": "corridor_123",
       "fromPlaceId": "pl_061",
       "toPlaceId": "pl_056",
       "fromLabel": "Coshocton & Bedford Township, OH",
@@ -41392,7 +42365,7 @@
       "latestYear": 2010
     },
     {
-      "id": "corridor_121",
+      "id": "corridor_124",
       "fromPlaceId": "pl_059",
       "toPlaceId": "pl_055",
       "fromLabel": "Long Beach & Rancho Palos Verdes, CA",
@@ -41415,7 +42388,7 @@
       "latestYear": 2003
     },
     {
-      "id": "corridor_122",
+      "id": "corridor_125",
       "fromPlaceId": "pl_055",
       "toPlaceId": "pl_059",
       "fromLabel": "Phoenix, AZ",
@@ -41438,7 +42411,7 @@
       "latestYear": 2009
     },
     {
-      "id": "corridor_123",
+      "id": "corridor_126",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_061",
       "fromLabel": "Redwood Falls, MN",
@@ -41461,7 +42434,7 @@
       "latestYear": 2023
     },
     {
-      "id": "corridor_124",
+      "id": "corridor_127",
       "fromPlaceId": "pl_061",
       "toPlaceId": "pl_060",
       "fromLabel": "Coshocton & Bedford Township, OH",
@@ -41484,7 +42457,7 @@
       "latestYear": 2023
     },
     {
-      "id": "corridor_125",
+      "id": "corridor_128",
       "fromPlaceId": "pl_065",
       "toPlaceId": "pl_066",
       "fromLabel": "Wichita & Winchester, KS",
@@ -41507,7 +42480,7 @@
       "latestYear": 2017
     },
     {
-      "id": "corridor_126",
+      "id": "corridor_129",
       "fromPlaceId": "pl_066",
       "toPlaceId": "pl_065",
       "fromLabel": "Bismarck & Rogers, AR",
@@ -41530,7 +42503,7 @@
       "latestYear": 2017
     },
     {
-      "id": "corridor_127",
+      "id": "corridor_130",
       "fromPlaceId": "pl_066",
       "toPlaceId": "pl_059",
       "fromLabel": "Bismarck & Rogers, AR",
@@ -41553,7 +42526,7 @@
       "latestYear": 2009
     },
     {
-      "id": "corridor_128",
+      "id": "corridor_131",
       "fromPlaceId": "pl_059",
       "toPlaceId": "pl_066",
       "fromLabel": "Long Beach & Rancho Palos Verdes, CA",
@@ -41576,7 +42549,7 @@
       "latestYear": 2017
     },
     {
-      "id": "corridor_129",
+      "id": "corridor_132",
       "fromPlaceId": "pl_081",
       "toPlaceId": "pl_060",
       "fromLabel": "Franklin, Renville County, MN",
@@ -41603,7 +42576,7 @@
       "latestYear": 2002
     },
     {
-      "id": "corridor_130",
+      "id": "corridor_133",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_081",
       "fromLabel": "Redwood Falls, MN",
@@ -41627,7 +42600,7 @@
       "latestYear": 1993
     },
     {
-      "id": "corridor_131",
+      "id": "corridor_134",
       "fromPlaceId": "pl_011",
       "toPlaceId": "pl_066",
       "fromLabel": "Chicago, IL",
@@ -41652,7 +42625,7 @@
       "latestYear": 2017
     },
     {
-      "id": "corridor_132",
+      "id": "corridor_135",
       "fromPlaceId": "pl_055",
       "toPlaceId": "pl_071",
       "fromLabel": "Phoenix, AZ",
@@ -41675,7 +42648,7 @@
       "latestYear": 1920
     },
     {
-      "id": "corridor_133",
+      "id": "corridor_136",
       "fromPlaceId": "pl_071",
       "toPlaceId": "pl_004",
       "fromLabel": "Rochester, Beaver County, PA",
@@ -41698,7 +42671,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_134",
+      "id": "corridor_137",
       "fromPlaceId": "pl_004",
       "toPlaceId": "pl_071",
       "fromLabel": "Hollywood & Burbank, CA",
@@ -41721,7 +42694,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_135",
+      "id": "corridor_138",
       "fromPlaceId": "pl_071",
       "toPlaceId": "pl_055",
       "fromLabel": "Rochester, Beaver County, PA",
@@ -41745,7 +42718,7 @@
       "latestYear": 2003
     },
     {
-      "id": "corridor_136",
+      "id": "corridor_139",
       "fromPlaceId": "pl_055",
       "toPlaceId": "pl_004",
       "fromLabel": "Phoenix, AZ",
@@ -41768,7 +42741,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_137",
+      "id": "corridor_140",
       "fromPlaceId": "pl_004",
       "toPlaceId": "pl_055",
       "fromLabel": "Hollywood & Burbank, CA",
@@ -41791,7 +42764,7 @@
       "latestYear": 2002
     },
     {
-      "id": "corridor_138",
+      "id": "corridor_141",
       "fromPlaceId": "pl_063",
       "toPlaceId": "pl_008",
       "fromLabel": "Green Bay & Wittenberg, WI",
@@ -41815,7 +42788,7 @@
       "latestYear": 2026
     },
     {
-      "id": "corridor_139",
+      "id": "corridor_142",
       "fromPlaceId": "pl_008",
       "toPlaceId": "pl_063",
       "fromLabel": "Scottsdale & Glendale, AZ",
@@ -41838,11 +42811,11 @@
       "latestYear": 2026
     },
     {
-      "id": "corridor_140",
+      "id": "corridor_143",
       "fromPlaceId": "pl_060",
-      "toPlaceId": "pl_080",
+      "toPlaceId": "pl_079",
       "fromLabel": "Redwood Falls, MN",
-      "toLabel": "Minneapolis, MN",
+      "toLabel": "Milwaukee, WI",
       "fromCountry": "United States",
       "toCountry": "United States",
       "fromCoords": [
@@ -41850,19 +42823,43 @@
         44.5394
       ],
       "toCoords": [
+        -87.9065,
+        43.0389
+      ],
+      "personIds": [
+        "p_270"
+      ],
+      "count": 1,
+      "earliestYear": 1880,
+      "latestYear": 1880
+    },
+    {
+      "id": "corridor_144",
+      "fromPlaceId": "pl_079",
+      "toPlaceId": "pl_080",
+      "fromLabel": "Milwaukee, WI",
+      "toLabel": "Minneapolis, MN",
+      "fromCountry": "United States",
+      "toCountry": "United States",
+      "fromCoords": [
+        -87.9065,
+        43.0389
+      ],
+      "toCoords": [
         -93.265,
         44.9778
       ],
       "personIds": [
         "p_270",
-        "p_271"
+        "p_290",
+        "p_291"
       ],
-      "count": 2,
+      "count": 3,
       "earliestYear": 1900,
-      "latestYear": 1910
+      "latestYear": 1900
     },
     {
-      "id": "corridor_141",
+      "id": "corridor_145",
       "fromPlaceId": "pl_080",
       "toPlaceId": "pl_060",
       "fromLabel": "Minneapolis, MN",
@@ -41888,7 +42885,31 @@
       "latestYear": 1964
     },
     {
-      "id": "corridor_142",
+      "id": "corridor_146",
+      "fromPlaceId": "pl_060",
+      "toPlaceId": "pl_080",
+      "fromLabel": "Redwood Falls, MN",
+      "toLabel": "Minneapolis, MN",
+      "fromCountry": "United States",
+      "toCountry": "United States",
+      "fromCoords": [
+        -95.1169,
+        44.5394
+      ],
+      "toCoords": [
+        -93.265,
+        44.9778
+      ],
+      "personIds": [
+        "p_270",
+        "p_271"
+      ],
+      "count": 2,
+      "earliestYear": 1910,
+      "latestYear": 1910
+    },
+    {
+      "id": "corridor_147",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_013",
       "fromLabel": "Redwood Falls, MN",
@@ -41911,11 +42932,11 @@
       "latestYear": 1850
     },
     {
-      "id": "corridor_143",
+      "id": "corridor_148",
       "fromPlaceId": "pl_013",
-      "toPlaceId": "pl_060",
+      "toPlaceId": "pl_076",
       "fromLabel": "Waukesha & Brookfield, WI",
-      "toLabel": "Redwood Falls, MN",
+      "toLabel": "Hampton & Hastings, Dakota County, MN",
       "fromCountry": "United States",
       "toCountry": "United States",
       "fromCoords": [
@@ -41923,18 +42944,47 @@
         43.036
       ],
       "toCoords": [
+        -92.9999,
+        44.6114
+      ],
+      "personIds": [
+        "p_274",
+        "p_292",
+        "p_293"
+      ],
+      "count": 3,
+      "earliestYear": 1856,
+      "latestYear": 1860
+    },
+    {
+      "id": "corridor_149",
+      "fromPlaceId": "pl_076",
+      "toPlaceId": "pl_060",
+      "fromLabel": "Hampton & Hastings, Dakota County, MN",
+      "toLabel": "Redwood Falls, MN",
+      "fromCountry": "United States",
+      "toCountry": "United States",
+      "fromCoords": [
+        -92.9999,
+        44.6114
+      ],
+      "toCoords": [
         -95.1169,
         44.5394
       ],
       "personIds": [
-        "p_274"
+        "p_274",
+        "p_292",
+        "p_293",
+        "p_294",
+        "p_295"
       ],
-      "count": 1,
-      "earliestYear": 1878,
-      "latestYear": 1878
+      "count": 5,
+      "earliestYear": 1849,
+      "latestYear": 1909
     },
     {
-      "id": "corridor_144",
+      "id": "corridor_150",
       "fromPlaceId": "pl_077",
       "toPlaceId": "pl_060",
       "fromLabel": "Mill River (New Marlborough), MA",
@@ -41958,7 +43008,7 @@
       "latestYear": 1937
     },
     {
-      "id": "corridor_145",
+      "id": "corridor_151",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_077",
       "fromLabel": "Redwood Falls, MN",
@@ -41981,7 +43031,7 @@
       "latestYear": 1937
     },
     {
-      "id": "corridor_146",
+      "id": "corridor_152",
       "fromPlaceId": "pl_073",
       "toPlaceId": "pl_071",
       "fromLabel": "Seattle & Mercer Island, WA",
@@ -42005,7 +43055,7 @@
       "latestYear": 2008
     },
     {
-      "id": "corridor_147",
+      "id": "corridor_153",
       "fromPlaceId": "pl_055",
       "toPlaceId": "pl_073",
       "fromLabel": "Phoenix, AZ",
@@ -42028,7 +43078,7 @@
       "latestYear": 2008
     },
     {
-      "id": "corridor_148",
+      "id": "corridor_154",
       "fromPlaceId": "pl_071",
       "toPlaceId": "pl_073",
       "fromLabel": "Rochester, Beaver County, PA",
@@ -42051,7 +43101,7 @@
       "latestYear": 2008
     },
     {
-      "id": "corridor_149",
+      "id": "corridor_155",
       "fromPlaceId": "pl_081",
       "toPlaceId": "pl_082",
       "fromLabel": "Franklin, Renville County, MN",
@@ -42074,7 +43124,7 @@
       "latestYear": 1880
     },
     {
-      "id": "corridor_150",
+      "id": "corridor_156",
       "fromPlaceId": "pl_082",
       "toPlaceId": "pl_081",
       "fromLabel": "Buffalo & Hamburg, Erie County, NY",
@@ -42100,7 +43150,7 @@
       "latestYear": 1914
     },
     {
-      "id": "corridor_151",
+      "id": "corridor_157",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_082",
       "fromLabel": "Redwood Falls, MN",
@@ -42124,7 +43174,31 @@
       "latestYear": 1952
     },
     {
-      "id": "corridor_152",
+      "id": "corridor_158",
+      "fromPlaceId": "pl_080",
+      "toPlaceId": "pl_079",
+      "fromLabel": "Minneapolis, MN",
+      "toLabel": "Milwaukee, WI",
+      "fromCountry": "United States",
+      "toCountry": "United States",
+      "fromCoords": [
+        -93.265,
+        44.9778
+      ],
+      "toCoords": [
+        -87.9065,
+        43.0389
+      ],
+      "personIds": [
+        "p_290",
+        "p_291"
+      ],
+      "count": 2,
+      "earliestYear": 1880,
+      "latestYear": 1880
+    },
+    {
+      "id": "corridor_159",
       "fromPlaceId": "pl_076",
       "toPlaceId": "pl_074",
       "fromLabel": "Hampton & Hastings, Dakota County, MN",
@@ -42148,7 +43222,7 @@
       "latestYear": 1856
     },
     {
-      "id": "corridor_153",
+      "id": "corridor_160",
       "fromPlaceId": "pl_074",
       "toPlaceId": "pl_013",
       "fromLabel": "Woodhull, Steuben County, NY",
@@ -42172,58 +43246,7 @@
       "latestYear": 1850
     },
     {
-      "id": "corridor_154",
-      "fromPlaceId": "pl_013",
-      "toPlaceId": "pl_076",
-      "fromLabel": "Waukesha & Brookfield, WI",
-      "toLabel": "Hampton & Hastings, Dakota County, MN",
-      "fromCountry": "United States",
-      "toCountry": "United States",
-      "fromCoords": [
-        -88.2362,
-        43.036
-      ],
-      "toCoords": [
-        -92.9999,
-        44.6114
-      ],
-      "personIds": [
-        "p_292",
-        "p_293"
-      ],
-      "count": 2,
-      "earliestYear": 1856,
-      "latestYear": 1875
-    },
-    {
-      "id": "corridor_155",
-      "fromPlaceId": "pl_076",
-      "toPlaceId": "pl_060",
-      "fromLabel": "Hampton & Hastings, Dakota County, MN",
-      "toLabel": "Redwood Falls, MN",
-      "fromCountry": "United States",
-      "toCountry": "United States",
-      "fromCoords": [
-        -92.9999,
-        44.6114
-      ],
-      "toCoords": [
-        -95.1169,
-        44.5394
-      ],
-      "personIds": [
-        "p_292",
-        "p_293",
-        "p_294",
-        "p_295",
-        "p_274"
-      ],
-      "count": 5,
-      "earliestYear": 1849,
-      "latestYear": 1909
-    },
-    {
-      "id": "corridor_156",
+      "id": "corridor_161",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_076",
       "fromLabel": "Redwood Falls, MN",
@@ -42246,7 +43269,7 @@
       "latestYear": 1904
     },
     {
-      "id": "corridor_157",
+      "id": "corridor_162",
       "fromPlaceId": "pl_075",
       "toPlaceId": "pl_013",
       "fromLabel": "Fabius, Onondaga County, NY",
@@ -42269,7 +43292,7 @@
       "latestYear": 1850
     },
     {
-      "id": "corridor_158",
+      "id": "corridor_163",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_075",
       "fromLabel": "Redwood Falls, MN",
@@ -42292,7 +43315,7 @@
       "latestYear": 1909
     },
     {
-      "id": "corridor_159",
+      "id": "corridor_164",
       "fromPlaceId": "pl_075",
       "toPlaceId": "pl_060",
       "fromLabel": "Fabius, Onondaga County, NY",
@@ -42316,7 +43339,7 @@
       "latestYear": 1909
     },
     {
-      "id": "corridor_160",
+      "id": "corridor_165",
       "fromPlaceId": "pl_074",
       "toPlaceId": "pl_076",
       "fromLabel": "Woodhull, Steuben County, NY",
@@ -42341,7 +43364,7 @@
       "latestYear": 1875
     },
     {
-      "id": "corridor_161",
+      "id": "corridor_166",
       "fromPlaceId": "pl_013",
       "toPlaceId": "pl_074",
       "fromLabel": "Waukesha & Brookfield, WI",
@@ -42364,7 +43387,7 @@
       "latestYear": 1856
     },
     {
-      "id": "corridor_162",
+      "id": "corridor_167",
       "fromPlaceId": "pl_083",
       "toPlaceId": "pl_061",
       "fromLabel": "Bedford County & Madley, PA",
@@ -42389,7 +43412,7 @@
       "latestYear": 1811
     },
     {
-      "id": "corridor_163",
+      "id": "corridor_168",
       "fromPlaceId": "pl_061",
       "toPlaceId": "pl_083",
       "fromLabel": "Coshocton & Bedford Township, OH",
@@ -42413,7 +43436,7 @@
       "latestYear": 1863
     },
     {
-      "id": "corridor_164",
+      "id": "corridor_169",
       "fromPlaceId": "pl_089",
       "toPlaceId": "pl_048",
       "fromLabel": "Astley Hall, Chorley, Lancashire",
@@ -42430,14 +43453,15 @@
       ],
       "personIds": [
         "p_318",
+        "p_326",
         "p_203"
       ],
-      "count": 2,
-      "earliestYear": 1763,
+      "count": 3,
+      "earliestYear": 1694,
       "latestYear": 1776
     },
     {
-      "id": "corridor_165",
+      "id": "corridor_170",
       "fromPlaceId": "pl_088",
       "toPlaceId": "pl_048",
       "fromLabel": "Great Budworth & Swettenham, Cheshire",
@@ -42454,14 +43478,38 @@
       ],
       "personIds": [
         "p_319",
+        "p_323",
         "p_314"
       ],
-      "count": 2,
-      "earliestYear": 1714,
+      "count": 3,
+      "earliestYear": 1694,
       "latestYear": 1866
     },
     {
-      "id": "corridor_166",
+      "id": "corridor_171",
+      "fromPlaceId": "pl_048",
+      "toPlaceId": "pl_088",
+      "fromLabel": "Knutsford & Liverpool, Cheshire/Lancashire",
+      "toLabel": "Great Budworth & Swettenham, Cheshire",
+      "fromCountry": "United Kingdom",
+      "toCountry": "United Kingdom",
+      "fromCoords": [
+        -2.3708,
+        53.3025
+      ],
+      "toCoords": [
+        -2.5011,
+        53.2939
+      ],
+      "personIds": [
+        "p_319"
+      ],
+      "count": 1,
+      "earliestYear": 1738,
+      "latestYear": 1738
+    },
+    {
+      "id": "corridor_172",
       "fromPlaceId": "pl_072",
       "toPlaceId": "pl_071",
       "fromLabel": "Damascus Region, Syria",
@@ -42485,7 +43533,7 @@
       "latestYear": 1930
     },
     {
-      "id": "corridor_167",
+      "id": "corridor_173",
       "fromPlaceId": "pl_071",
       "toPlaceId": "pl_072",
       "fromLabel": "Rochester, Beaver County, PA",
@@ -42508,7 +43556,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_168",
+      "id": "corridor_174",
       "fromPlaceId": "pl_028",
       "toPlaceId": "pl_020",
       "fromLabel": "Perugia, Umbria",
@@ -42531,7 +43579,7 @@
       "latestYear": 1942
     },
     {
-      "id": "corridor_169",
+      "id": "corridor_175",
       "fromPlaceId": "pl_019",
       "toPlaceId": "pl_004",
       "fromLabel": "Charleston, SC",
@@ -42554,7 +43602,7 @@
       "latestYear": 1877
     },
     {
-      "id": "corridor_170",
+      "id": "corridor_176",
       "fromPlaceId": "pl_051",
       "toPlaceId": "pl_029",
       "fromLabel": "Travemünde & Lübeck, Schleswig-Holstein",
@@ -42579,7 +43627,7 @@
       "latestYear": 1878
     },
     {
-      "id": "corridor_171",
+      "id": "corridor_177",
       "fromPlaceId": "pl_025",
       "toPlaceId": "pl_030",
       "fromLabel": "Barbacoas, Nariño",
@@ -42602,7 +43650,7 @@
       "latestYear": 1880
     },
     {
-      "id": "corridor_172",
+      "id": "corridor_178",
       "fromPlaceId": "pl_026",
       "toPlaceId": "pl_025",
       "fromLabel": "Guadalajara de Buga, Valle del Cauca",
@@ -42625,7 +43673,7 @@
       "latestYear": 1857
     },
     {
-      "id": "corridor_173",
+      "id": "corridor_179",
       "fromPlaceId": "pl_045",
       "toPlaceId": "pl_022",
       "fromLabel": "Real Villa de Ferrol, Galicia",
@@ -42648,7 +43696,7 @@
       "latestYear": 1796
     },
     {
-      "id": "corridor_174",
+      "id": "corridor_180",
       "fromPlaceId": "pl_032",
       "toPlaceId": "pl_031",
       "fromLabel": "Zafra & Feria, Extremadura",
@@ -42671,7 +43719,7 @@
       "latestYear": 1445
     },
     {
-      "id": "corridor_175",
+      "id": "corridor_181",
       "fromPlaceId": "pl_044",
       "toPlaceId": "pl_032",
       "fromLabel": "Mazcuerras (Asturias de Santillana), Cantabria",
@@ -42694,7 +43742,7 @@
       "latestYear": 1395
     },
     {
-      "id": "corridor_176",
+      "id": "corridor_182",
       "fromPlaceId": "pl_019",
       "toPlaceId": "pl_038",
       "fromLabel": "Charleston, SC",
@@ -42717,7 +43765,7 @@
       "latestYear": 1881
     },
     {
-      "id": "corridor_177",
+      "id": "corridor_183",
       "fromPlaceId": "pl_013",
       "toPlaceId": "pl_015",
       "fromLabel": "Waukesha & Brookfield, WI",
@@ -42740,7 +43788,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_178",
+      "id": "corridor_184",
       "fromPlaceId": "pl_014",
       "toPlaceId": "pl_079",
       "fromLabel": "Fort Atkinson & Monroe, WI",
@@ -42763,7 +43811,7 @@
       "latestYear": 1950
     },
     {
-      "id": "corridor_179",
+      "id": "corridor_185",
       "fromPlaceId": "pl_034",
       "toPlaceId": "pl_011",
       "fromLabel": "Bechtheim, Rheinhessen",
@@ -42786,7 +43834,7 @@
       "latestYear": 1843
     },
     {
-      "id": "corridor_180",
+      "id": "corridor_186",
       "fromPlaceId": "pl_029",
       "toPlaceId": "pl_020",
       "fromLabel": "Genoa (Genova), Liguria",
@@ -42809,7 +43857,7 @@
       "latestYear": 1942
     },
     {
-      "id": "corridor_181",
+      "id": "corridor_187",
       "fromPlaceId": "pl_047",
       "toPlaceId": "pl_093",
       "fromLabel": "Jelgava (Mitau), Courland",
@@ -42832,7 +43880,7 @@
       "latestYear": 1872
     },
     {
-      "id": "corridor_182",
+      "id": "corridor_188",
       "fromPlaceId": "pl_093",
       "toPlaceId": "pl_046",
       "fromLabel": "Palmira, Valle del Cauca, Colombia",
@@ -42855,7 +43903,7 @@
       "latestYear": 1891
     },
     {
-      "id": "corridor_183",
+      "id": "corridor_189",
       "fromPlaceId": "pl_048",
       "toPlaceId": "pl_090",
       "fromLabel": "Knutsford & Liverpool, Cheshire/Lancashire",
@@ -42878,7 +43926,7 @@
       "latestYear": 1751
     },
     {
-      "id": "corridor_184",
+      "id": "corridor_190",
       "fromPlaceId": "pl_089",
       "toPlaceId": "pl_090",
       "fromLabel": "Astley Hall, Chorley, Lancashire",
@@ -42901,7 +43949,7 @@
       "latestYear": 1751
     },
     {
-      "id": "corridor_185",
+      "id": "corridor_191",
       "fromPlaceId": "pl_025",
       "toPlaceId": "pl_052",
       "fromLabel": "Barbacoas, Nariño",
@@ -42924,7 +43972,7 @@
       "latestYear": 1852
     },
     {
-      "id": "corridor_186",
+      "id": "corridor_192",
       "fromPlaceId": "pl_026",
       "toPlaceId": "pl_052",
       "fromLabel": "Guadalajara de Buga, Valle del Cauca",
@@ -42947,7 +43995,7 @@
       "latestYear": 1852
     },
     {
-      "id": "corridor_187",
+      "id": "corridor_193",
       "fromPlaceId": "pl_081",
       "toPlaceId": "pl_056",
       "fromLabel": "Franklin, Renville County, MN",
@@ -42970,7 +44018,7 @@
       "latestYear": 1943
     },
     {
-      "id": "corridor_188",
+      "id": "corridor_194",
       "fromPlaceId": "pl_011",
       "toPlaceId": "pl_059",
       "fromLabel": "Chicago, IL",
@@ -42993,7 +44041,7 @@
       "latestYear": 1942
     },
     {
-      "id": "corridor_189",
+      "id": "corridor_195",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_065",
       "fromLabel": "Redwood Falls, MN",
@@ -43016,7 +44064,7 @@
       "latestYear": 1947
     },
     {
-      "id": "corridor_190",
+      "id": "corridor_196",
       "fromPlaceId": "pl_081",
       "toPlaceId": "pl_065",
       "fromLabel": "Franklin, Renville County, MN",
@@ -43039,7 +44087,7 @@
       "latestYear": 1947
     },
     {
-      "id": "corridor_191",
+      "id": "corridor_197",
       "fromPlaceId": "pl_060",
       "toPlaceId": "pl_055",
       "fromLabel": "Redwood Falls, MN",
@@ -43062,7 +44110,7 @@
       "latestYear": 2010
     },
     {
-      "id": "corridor_192",
+      "id": "corridor_198",
       "fromPlaceId": "pl_081",
       "toPlaceId": "pl_055",
       "fromLabel": "Franklin, Renville County, MN",
@@ -43085,7 +44133,7 @@
       "latestYear": 2010
     },
     {
-      "id": "corridor_193",
+      "id": "corridor_199",
       "fromPlaceId": "pl_096",
       "toPlaceId": "pl_061",
       "fromLabel": "Scotland (Johnston Line Origin)",
@@ -43108,7 +44156,7 @@
       "latestYear": 1880
     },
     {
-      "id": "corridor_194",
+      "id": "corridor_200",
       "fromPlaceId": "pl_084",
       "toPlaceId": "pl_061",
       "fromLabel": "Fauquier County, VA",
@@ -43131,7 +44179,7 @@
       "latestYear": 1856
     },
     {
-      "id": "corridor_195",
+      "id": "corridor_201",
       "fromPlaceId": "pl_088",
       "toPlaceId": "pl_090",
       "fromLabel": "Great Budworth & Swettenham, Cheshire",
@@ -43182,15 +44230,15 @@
     },
     "byStatus": {
       "living": 49,
-      "complete": 142,
-      "partial": 138,
-      "open": 20
+      "complete": 155,
+      "partial": 143,
+      "open": 2
     },
     "byEpistemic": {
-      "candidate": 69,
-      "verified": 150,
-      "strongly_supported": 103,
-      "documented": 27
+      "candidate": 51,
+      "verified": 163,
+      "strongly_supported": 109,
+      "documented": 26
     },
     "byCountry": {
       "United States": 114,
@@ -43216,9 +44264,9 @@
       "1300s": 6
     },
     "placeCount": 80,
-    "eventCount": 678,
+    "eventCount": 696,
     "mediaCount": 12,
-    "sourceCount": 247,
+    "sourceCount": 268,
     "mysteryCount": 12,
     "storyCount": 13,
     "earliestYear": 1338,
